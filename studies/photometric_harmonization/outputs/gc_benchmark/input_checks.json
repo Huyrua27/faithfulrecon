@@ -1,0 +1,23 @@
+{
+  "checked": [
+    "eligibility",
+    "three fit counts",
+    "transform support",
+    "saturation weight and denominator",
+    "centered RGB and sparse hashes",
+    "source mask and camera fingerprints"
+  ],
+  "historical_mask_pixel_comparisons": 1843200,
+  "historical_masks_recreated_exactly": 24,
+  "new_registered_masks": 72,
+  "original_implementation_simulated": "gc_ila.Alignment.add_camera with exact archived centered RGB, CPU",
+  "scenes": {
+    "105": "70a088184606cba550222f59054ed082032554a8a070ba836c5476b6f1778a4e",
+    "106": "eece7bceeeee1f02035863d098a51816b8f72e99749cca1c362884400cbf3497",
+    "110": "d8d719bdcbea4a011fc16c87727f06855322d482050e6d85cfa7b51bad41b456",
+    "114": "2f90ebae4a0046c723a505cd630b9cc27060ffc44bc81bbf1ee2b3b234bfa7da",
+    "118": "686a6d7cddc70c1bf773db84a28d430895859c090a8cfd863f5ddb5347201504",
+    "122": "6e872d72480b46ef4fdea72b09b3fa168e35c71a068a8253ed8de55f799a098d"
+  },
+  "tested_arm_camera_pairs": 144
+}

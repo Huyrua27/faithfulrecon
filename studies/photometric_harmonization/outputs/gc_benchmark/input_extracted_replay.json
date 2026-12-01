@@ -1,0 +1,9 @@
+{
+  "archive_sha256": "75096e9a05eee0098c37f53cadd190abeacdf196b5b32d5b53645f1fdd833bb8",
+  "matched_original_masks_and_registration": 12,
+  "network_fetches_required": false,
+  "rebuilt_photo_input_cameras": 72,
+  "replayed_from_independent_extracted_root": true,
+  "verified_inventory_members": 500,
+  "verified_same_support_tables": 2
+}

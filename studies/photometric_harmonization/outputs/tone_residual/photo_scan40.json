@@ -1,0 +1,14 @@
+{
+  "scene": 40,
+  "target_sha256": "8e104ac80f39a5adb5b158c1916ba8c555affaab243e4684c32d2f16fc3d4703",
+  "exports_manifest_sha256": "0f0ba05447e1765e34dfd95451feb8df583e03c3e0a4f6aaff8c96cddc41676b",
+  "code_sha256": "5877bdf8d3ed72883ad3ee8fd0ed2f6f0ba9f7e2cb0f72a321ab2caffe93a6e6",
+  "metrics_code_sha256": "10057af9d6c65d0a914eeddb7c56e52260eb20aacd1ef388a32005c4aa46a83e",
+  "torch": "2.8.0+cu129",
+  "device": "cpu",
+  "lpips_version": "0.1.4",
+  "calibration": "v0.1",
+  "net": "vgg",
+  "backbone_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+  "calibration_sha256": "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868"
+}

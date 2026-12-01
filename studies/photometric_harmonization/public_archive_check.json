@@ -1,0 +1,18 @@
+{
+  "historical_archives": 19,
+  "total_members": 10890,
+  "normalized_or_removed_member_occurrences": 1565,
+  "removed": {
+    "outputs/gc_benchmark/gc_benchmark_delta.zip": [
+      "work/teammate-scout/colab_v3_causal.ipynb",
+      "work/teammate-scout/results/v3/v3_final.csv",
+      "work/teammate-scout/results/v5/v5_final.csv"
+    ]
+  },
+  "checks": [
+    "Expected archive SHA-256 and ZIP member sets",
+    "CRC, size and name of unchanged scientific payloads preserved from original archives",
+    "No private source IDs, URLs, account names, credentials or personal home paths in text, including embedded notebook ZIP",
+    "Public upstream CHROMA weights URL retained"
+  ]
+}

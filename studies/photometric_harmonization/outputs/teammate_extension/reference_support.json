@@ -1,0 +1,78 @@
+{
+  "63": {
+    "pseudo_tracks": 307,
+    "views": {
+      "12": {
+        "scan_reference_rays": 51438,
+        "scan_ref_fraction": 0.669765625,
+        "pseudo_scan_overlap": {
+          "coverage": 1.0,
+          "mae_m": 0.0010578375118722961,
+          "reference_n": 289,
+          "rmse_m": 0.0013742779543901113,
+          "signed_bias_m": 0.0009407254058226959
+        }
+      },
+      "19": {
+        "scan_reference_rays": 44845,
+        "scan_ref_fraction": 0.5839192708333333,
+        "pseudo_scan_overlap": {
+          "coverage": 1.0,
+          "mae_m": 0.0012413699655837718,
+          "reference_n": 291,
+          "rmse_m": 0.0015639038640618877,
+          "signed_bias_m": 0.001015476693847838
+        }
+      },
+      "28": {
+        "scan_reference_rays": 41869,
+        "scan_ref_fraction": 0.5451692708333333,
+        "pseudo_scan_overlap": {
+          "coverage": 1.0,
+          "mae_m": 0.0009293984681828733,
+          "reference_n": 290,
+          "rmse_m": 0.0012277318167505363,
+          "signed_bias_m": 0.0007753618060912177
+        }
+      }
+    }
+  },
+  "83": {
+    "pseudo_tracks": 147,
+    "views": {
+      "12": {
+        "scan_reference_rays": 43186,
+        "scan_ref_fraction": 0.5623177083333334,
+        "pseudo_scan_overlap": {
+          "coverage": 1.0,
+          "mae_m": 0.0015966860004257223,
+          "reference_n": 120,
+          "rmse_m": 0.002065994369217282,
+          "signed_bias_m": 0.0013058044190161129
+        }
+      },
+      "19": {
+        "scan_reference_rays": 43325,
+        "scan_ref_fraction": 0.5641276041666666,
+        "pseudo_scan_overlap": {
+          "coverage": 1.0,
+          "mae_m": 0.001818996758503393,
+          "reference_n": 123,
+          "rmse_m": 0.0035169626214320306,
+          "signed_bias_m": 0.0010006121384028908
+        }
+      },
+      "28": {
+        "scan_reference_rays": 36938,
+        "scan_ref_fraction": 0.48096354166666666,
+        "pseudo_scan_overlap": {
+          "coverage": 1.0,
+          "mae_m": 0.001640795406703444,
+          "reference_n": 121,
+          "rmse_m": 0.0020557144788311524,
+          "signed_bias_m": 0.001271013790061563
+        }
+      }
+    }
+  }
+}

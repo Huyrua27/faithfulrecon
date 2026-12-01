@@ -1,0 +1,2742 @@
+{
+  "new": 78,
+  "reused": 36,
+  "trajectories": [
+    {
+      "origin": "new",
+      "scene": 105,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan105/full/fresh/seed_3/full",
+      "training_input": "work/shadow-runs/scan105/direct_two/input",
+      "trajectory_manifest_sha256": "f2fb081e0d7d861f55cc19826bee5e5ab228ec466582335d13619fc711582ede",
+      "training_sha256": "212c74f21135ef7c7340c9c4f9c3012ef856d0e9459a02873142957f1561894b",
+      "checkpoint_sha256": "0326230f07d05a7ef5be045ca33152aa9a774b60c27a64a169e3798a093dd45c",
+      "evaluation_sha256": "649430c29e28d864fb60b6b904a9ec7a20cb8890473dffbab53295a072679b24",
+      "geometry_maps_sha256": {
+        "12": "2e4a2f57a04dc15417c0dd37fd43ea34c44b64b41f808546a0ec7c00cbefffa2",
+        "19": "3167f60a91f41727fd1aea0d14e988496df6a53b07dec2a47c2e0764af1fe418",
+        "28": "5b70523f7c5fa4d97865f457c65d1ca634102a26303c9c8bacdf70cfb950a147"
+      },
+      "renders_sha256": {
+        "12": "1e1eac17c11c6d4be0b3e30b9d202ab437c0eeb939122bba3bbeebf429ffdddc",
+        "19": "3561e0c9c8595524e10aad8f7bc472dc7be0eaee20ea415d441c257077a071a9",
+        "28": "d4fcdc22fd0c29dbbc427121712c7f1f1d730430b5a55c1acdb30edb7bd7aa4f"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 105,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan105/full/fresh/seed_4/full",
+      "training_input": "work/shadow-runs/scan105/direct_two/input",
+      "trajectory_manifest_sha256": "f2fb081e0d7d861f55cc19826bee5e5ab228ec466582335d13619fc711582ede",
+      "training_sha256": "0e88230c02ed7a2a52890b2118bf8a126d77c72391bd6f21d4aa263bac783e42",
+      "checkpoint_sha256": "ddffc8e06a46f4641a43711f52cb9c7ca4280aaac8fb4da0bb74494ff9debc7a",
+      "evaluation_sha256": "0ccd67e5da58ba5b77618d8f7a2d1774e9c81851e45a1a8f299a290863a5d7ea",
+      "geometry_maps_sha256": {
+        "12": "a78af169b4a88a40861c0bb2b44e9ff86eed9da08adb8c442d2e5d473689ddd8",
+        "19": "e1f96aaadcc5baeb40f875a5f711f648cc3cfb155a5e3650321570cbc0adfa3f",
+        "28": "09cdda06097c808c0cdf16649f856cdaac0838edbda7624070ada3a0951c65aa"
+      },
+      "renders_sha256": {
+        "12": "e5cd4867d77f0ec26b73ce336f95979ad00dcc2d4b63b411cff5b5c5e6cc9f20",
+        "19": "a4cd0cbbba88a062988fb8cdb2a8a460b0b288c34b63005cc31ec11cc5b9c5df",
+        "28": "fc54f4cf8e2ab2935456c77ff76eb0a67f8881e880c20995bfa4c2a242671abe"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 105,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan105/full/fresh/seed_5/full",
+      "training_input": "work/shadow-runs/scan105/direct_two/input",
+      "trajectory_manifest_sha256": "f2fb081e0d7d861f55cc19826bee5e5ab228ec466582335d13619fc711582ede",
+      "training_sha256": "fce246ee524505188fe9365036c7619f508a23dcda3349fcc4997fa9c551eb8c",
+      "checkpoint_sha256": "8934d2a583d251d63c64f9c73b21e8890ecd7867238adf1d18633fd2ec9c49b7",
+      "evaluation_sha256": "ed9150e57705dbddfb629bee34fe2deff66d969aa212801423e8b8b3e28f45af",
+      "geometry_maps_sha256": {
+        "12": "0e5b35910943d87c218a7401378f3ca7718949f05f27fa8821dcc992657a7480",
+        "19": "596d8e9001a78f57a8fad0e5a94dd5435f2835e81abd94df95d2ee1b5a56ae69",
+        "28": "db8f10bfd110eb824b516a7e751eebecda9be34119683bdc722d9fcf52f68747"
+      },
+      "renders_sha256": {
+        "12": "99497f03d4fafce2268baa1578c45ca746c3f3d6e47ecd2e75e7698cffcf3db5",
+        "19": "c55d687ed8a1122286467cbb8ed67740aae03bd2c6f40c035b02f1ce44e4f2db",
+        "28": "ef9776eef67640b2508012d5ecce1be79b9fd1cf6621cffd2964a5a4cefbdd7a"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 105,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan105/capped/fresh/seed_3/capped",
+      "training_input": "work/shadow-cap-runs/scan105/capped/fresh/input",
+      "trajectory_manifest_sha256": "328b34222c60ce2451ff4fc198df287e26efe397d7369a7613da6a02048443e7",
+      "training_sha256": "d47fad3c13b5e98583b628253520f2d3842f97d9af8ec1b444477737fb6cc774",
+      "checkpoint_sha256": "ca0ebeb9fa4c19711d8f15dabadc6d057b03c794cc8fd3cb91d1dbe0908b4a6b",
+      "evaluation_sha256": "196d7663c41de6c13abb3cb405f698096913931499cb18b187f2aad3f7b82c27",
+      "geometry_maps_sha256": {
+        "12": "878965df1558c1c87a9fcf81c088f77cd5bffd013a515c3ebe5e2180dae51865",
+        "19": "23274afde416502ec9ac7a1c84652cce954ad810b8671742b300703a3d4fadc3",
+        "28": "0ff8b854d318a7c95e6b4fd2ac630342e2473106b2d6a3897abee79708ad966d"
+      },
+      "renders_sha256": {
+        "12": "4c08ca9a1d95bc904d5011a73fffa90a6f66443926b52ac88daae3b68608a8b4",
+        "19": "40d97c0b239de9c22d25017b0eea49a7ccc8ef610a553400df1feb14a6b63a27",
+        "28": "57a562d065847b6b905a2424d5dcf3005dcec558d9ba3b6ea3555d87a0427b91"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 105,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan105/capped/fresh/seed_4/capped",
+      "training_input": "work/shadow-cap-runs/scan105/capped/fresh/input",
+      "trajectory_manifest_sha256": "328b34222c60ce2451ff4fc198df287e26efe397d7369a7613da6a02048443e7",
+      "training_sha256": "0efbb4731e9b7f659ae6e1a06f519e567f93afdfc331ab6ffb0762754f39f569",
+      "checkpoint_sha256": "b2a8fd36efad26bb5ccdc4d2e6a2d5fda15530d75c9e69f81ebcf404f0b0e1d8",
+      "evaluation_sha256": "a627e2b07679bee2317da9ef048345229a3a5a280178743c3ef55d0342417aa7",
+      "geometry_maps_sha256": {
+        "12": "872068a5c319ea36d189983b0d66cea28d2a0deaec9244089c1873616dbf934a",
+        "19": "4f46a6c3ce293f931f108f83c9e352b44a9d5c01dc00ebc8d9d342ec28a4ca39",
+        "28": "bf0be07b2d4c8f1b32fc65227c8e53794909161a4c83930d3e4bf450ec015117"
+      },
+      "renders_sha256": {
+        "12": "653294e05410f98f0d69ec2ea62a1b261e5b8222c0cceaddde13728cf3ad46e8",
+        "19": "d5901ad914edc1c769aca99822687ebd1baeec1642c94d1ab564b8c454d6bf48",
+        "28": "845b8119f6023354092c5aa42a5be48ea19a08bcdce95207533e1ccaab50d1c6"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 105,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan105/capped/fresh/seed_5/capped",
+      "training_input": "work/shadow-cap-runs/scan105/capped/fresh/input",
+      "trajectory_manifest_sha256": "328b34222c60ce2451ff4fc198df287e26efe397d7369a7613da6a02048443e7",
+      "training_sha256": "5f9aedfd6aa696b1377bee939f2afab914710a92c328c27339c8d0e5030fba2c",
+      "checkpoint_sha256": "0061bfa72a29f12589146a598e464d40120e9468650e192fc92a70ea1600cfe5",
+      "evaluation_sha256": "8468ac136dfb2dc4f36117c15fabeaa35a683dbfdd65ff85933a03b91e0a9232",
+      "geometry_maps_sha256": {
+        "12": "f5221c0e466641ca77dcd6f32652f56a9ef508231b7ae6b3b859ffbae2a8476c",
+        "19": "b213f7d749f052051db4a552377c476e47a53613c296f9562020f819490470e7",
+        "28": "b87e6294e583d1ada060b9ce7040f2d0161bbebd51ccb67118f3fb74a88de21f"
+      },
+      "renders_sha256": {
+        "12": "e192f4cb2af713f4df8f7ac8935239cb3985c07b7d9163f91172f9a6d34d2603",
+        "19": "57005e9078aa4a8090eeb34a34a2734ee80513815c1214d52ef9aa39d4f2247b",
+        "28": "e5b02c22cfa94e1de54e4c64b09fb81a3abfa4313d2bb026a8e5c42bc921dfc8"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 106,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan106/full/fresh/seed_3/full",
+      "training_input": "work/shadow-runs/scan106/direct_two/input",
+      "trajectory_manifest_sha256": "77b01b344bd1d927b07fff31becb33ce4ec5c53396292de52e8c27043453bff1",
+      "training_sha256": "f8c0a8d26c1dc99ca3a2081f8dd9bb83ce62ef8f09a4ed2d3e34f18676fbdfcd",
+      "checkpoint_sha256": "301cefbec735887f6954553e8316c5efedc9f1132b6e6492723c1ec1c0ae09db",
+      "evaluation_sha256": "8802f926cb73acef5346b11e2a5d6728dad0e271f25d78cea41e371916946155",
+      "geometry_maps_sha256": {
+        "12": "6c7ba4f415bf5168e42885cb906eefd5cab427162bb83510c1d88ed259043ee3",
+        "19": "f30d0dc807611530e4362ad55202bee04c1fb1e9f08fcd5dee721ef69851bd2b",
+        "28": "130b9ddd594cb0dfd8c4a3e6cf0e234337a5ce91da8388090f63a2c1da79c887"
+      },
+      "renders_sha256": {
+        "12": "cfea6d2865acc815a494e805f7e9a8c0f1f6b31dea6f8900cafcee27115a002c",
+        "19": "c0b4945b4d5f1ad05e4f8bef372cd77cf5b554fa9aa2ee59445f603788ae2a25",
+        "28": "a56aa547887fcc46e3de0dc86ca430805bcf578f4e9790f238251720334e4647"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 106,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan106/full/fresh/seed_4/full",
+      "training_input": "work/shadow-runs/scan106/direct_two/input",
+      "trajectory_manifest_sha256": "77b01b344bd1d927b07fff31becb33ce4ec5c53396292de52e8c27043453bff1",
+      "training_sha256": "23296566c1b6d9834e34cfb5bdce9cd387aa710fbd953f4ff386e7c392204549",
+      "checkpoint_sha256": "c044eb4b76d2ce3accd4523cf8d779521f6a494741ab48106ef631d583eb18b5",
+      "evaluation_sha256": "7c4418a9bc0c29eff8b9ac257bf5b50b115daaae77e85a34756975df6676aab0",
+      "geometry_maps_sha256": {
+        "12": "1297fd4cc5f511daa0a7edf31cd93ae07edd33500f6746a28d0f8c61e8c87262",
+        "19": "368b19c84c9f81bae63806840dc1535a6cb5742b248892ecb3acd53fde322e68",
+        "28": "9c6189e3358d7f41dc8a234dadd01cede48ca428d3b2e0c0dcf79a0e6beeb260"
+      },
+      "renders_sha256": {
+        "12": "560a600d55ed1c983a395603152981885a2b4db423f1c70a473d6f2fbe882706",
+        "19": "643d64343e3601fa7d5aea694dff68d0b9205006d8cc9027e8b551346cae7300",
+        "28": "04e2e47012be98814fe97d2eca641170cfc5be976351013888d116a9a95fd2ed"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 106,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan106/full/fresh/seed_5/full",
+      "training_input": "work/shadow-runs/scan106/direct_two/input",
+      "trajectory_manifest_sha256": "77b01b344bd1d927b07fff31becb33ce4ec5c53396292de52e8c27043453bff1",
+      "training_sha256": "3edea1b12ea1172ab2931765f66e939f8b4ba8d0535b135cf16dc7b57f93600f",
+      "checkpoint_sha256": "d38bbeb90c31e7dc4bd92d2b776281e7b4038aa5718bc964ac2bad2130e19b4e",
+      "evaluation_sha256": "1e9d95940137d27581e1a91c871b4c4fc7a5cb71e174c4e05f44b5a6839237c7",
+      "geometry_maps_sha256": {
+        "12": "4f5f790e0d61f2342893d1cc19fdaa6f1bd1e68ce63e5e8dfbf3245e3ee9c18b",
+        "19": "85b6c66fc115e56b708a9f771b3b0f9260d184e979c240775556adc02c1a90f6",
+        "28": "f2cd1ca02b2502561d53d2c1e92c3813d7117a7147536e74c84a337c4283846d"
+      },
+      "renders_sha256": {
+        "12": "060e409da3ecd9c63e0d28ebaccbc4f65c67f3c795a2e11f8026a0f0b654b4f1",
+        "19": "3e92123c8209e2e8b20b0d49cc0d1c6f5572608e5bd427a212afe06e7f3ec8f2",
+        "28": "885894b7bb99f6f055a844ad6335b4d43fad692ac421e8c46ece37296807b385"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 106,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan106/capped/fresh/seed_3/capped",
+      "training_input": "work/shadow-cap-runs/scan106/capped/fresh/input",
+      "trajectory_manifest_sha256": "3bc9a7fe28cd83827ef60c8b052ccdc39c781e9ea1d0ca36f5d243bdbc021a3b",
+      "training_sha256": "4cddda7a37e28dd0da461550a81178e704500c3c0bef9d916b909d56067c842f",
+      "checkpoint_sha256": "c817516132b11033313405c84486961e8f5ba3b476999322cc2c13d4f9668fb4",
+      "evaluation_sha256": "14044cb623ddf8c79ac9d62886116c33416e86bdb7177d307d960243129dd90d",
+      "geometry_maps_sha256": {
+        "12": "23611b0031d35de25cda8676786ee655b48e0f39eeb89d257f0e8d9156cf0351",
+        "19": "958d027eac655400a61db79cfa98a1f95d2f4337b8ebce6c22db7a4044780bdb",
+        "28": "16507ba1c6fac09950ecdde5fae3e0e7771a67637fd2bee14aee4fd8ba63cbde"
+      },
+      "renders_sha256": {
+        "12": "e229f26936a392a6573955cae2df88efc0638080dcf0e5e09fb80d0f59c2a617",
+        "19": "ec1f782de1b19c65e3afe0ec1ed085d0eedd9901b700802cca154fcccf1e216d",
+        "28": "22b9d2b2d1c866900fdba9796e3de902ba66d8e36c9f109f6b722e717c0f04ed"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 106,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan106/capped/fresh/seed_4/capped",
+      "training_input": "work/shadow-cap-runs/scan106/capped/fresh/input",
+      "trajectory_manifest_sha256": "3bc9a7fe28cd83827ef60c8b052ccdc39c781e9ea1d0ca36f5d243bdbc021a3b",
+      "training_sha256": "9394a90fa8e5d295fc3864a10c84042bab995b03b8186a34f8ffc0287c91b0e8",
+      "checkpoint_sha256": "dac09feb664f586ea1076c4423bb964a5b422b410a259695674f1572d1cfeb4e",
+      "evaluation_sha256": "a6045baa21e65998a29a9ecd5265dc905398c4679c6e13bd9e96ac35ec0c1c44",
+      "geometry_maps_sha256": {
+        "12": "481c151b2ff371348481093083936f7035d9889777b0b58ff6bbb5acefd2fc47",
+        "19": "75532f87cd45069d06ac3c9270c27601d41933a14ee181831f46f2cc5c7d9d14",
+        "28": "153aa99a2e4168b95d9ae28a240152dcd11fb9a92ae92d930181609d64f7fd0d"
+      },
+      "renders_sha256": {
+        "12": "b583b300e6e707c168cc9a97a4e0bddebffa1dfd268695bc2e1db78c27a78db1",
+        "19": "69bea1a078444b98c4944f852efc387d5e6d19edf021406b54dbd06c16ab1317",
+        "28": "83d7d93bbb876a31c953db6c2a845cafd60b684eccd9f8a3ec4b9604091246b3"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 106,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan106/capped/fresh/seed_5/capped",
+      "training_input": "work/shadow-cap-runs/scan106/capped/fresh/input",
+      "trajectory_manifest_sha256": "3bc9a7fe28cd83827ef60c8b052ccdc39c781e9ea1d0ca36f5d243bdbc021a3b",
+      "training_sha256": "75d4142432fd9d2f3f8c24ebe6546d47b1d2d264531d82d6f50521997d0b17fb",
+      "checkpoint_sha256": "a3e6811039abea684248c16b7559a26fa35130f5a1bd8462d0acfb7dfe017566",
+      "evaluation_sha256": "99adc5990c8db7c65f1776d15d1c72ea5660953953af8ddd5921852cf68e80d8",
+      "geometry_maps_sha256": {
+        "12": "b4fb124f1f3422f2b35477aad862b6b03e9b4f3e8b2897b06676f5293de4a2fe",
+        "19": "a8b7a4d8869935f8d2f704bf279c6d6cdd8d86c03601de6d569dff4734336506",
+        "28": "a9a6475867d0a2025da681198bd864d7622c1565615b438aeb88170ba0dff0e0"
+      },
+      "renders_sha256": {
+        "12": "84b47e3d369f71a66b610051334039b752b9a2944e0c9bd490aca751201fce0b",
+        "19": "0af86cd8de208a4d246eae155550aa08ed3605b58ea60e34f0fc2d34459ecb27",
+        "28": "b0ddf4371f83b898e1551b889faddf87d96057ba355940e76cbc06afd761cd60"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 110,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan110/full/fresh/seed_3/full",
+      "training_input": "work/shadow-runs/scan110/direct_two/input",
+      "trajectory_manifest_sha256": "4ce62559c7166c9807b9c12b72106ba859f5867af1b815a956376ef48d530a05",
+      "training_sha256": "f75a760eec74a0687a754c6809bdd6a6d3f1bd8245027d4e93ce3d444205e334",
+      "checkpoint_sha256": "04b8d4f346420f76c3ff7af74c403556cf5882b382d12aa5ce57e6d0bb60c26e",
+      "evaluation_sha256": "c448e60e3585e319a0ef4d133e40c2ea19ac35a324a68a9e5729075158c02cb8",
+      "geometry_maps_sha256": {
+        "12": "89cc88b6299c21e0ced85b8f8d9797f419c977c0519aed1b8e7ec628bd8390bc",
+        "19": "e6d3ca6a41fd81386b7027a21edb4b397eacae1c1cc247dcecbde4318c9dd945",
+        "28": "1ae36685fe74b281978cd9faf3ec88fcc12ebf1c095bdaa5acc8d1c70b7aa365"
+      },
+      "renders_sha256": {
+        "12": "4cd77931e6297e40c34ee285c19a00ae02a21833862fce77753ef43192c95d16",
+        "19": "7b7b2e31c7efb027cdb844a6bfc66a93b619f19fad825e5270ec408c8431ecf5",
+        "28": "f51f0842ab50396269d63d646b2cec9bfb31b6deac07ef277b1a714a5f0b556a"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 110,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan110/full/fresh/seed_4/full",
+      "training_input": "work/shadow-runs/scan110/direct_two/input",
+      "trajectory_manifest_sha256": "4ce62559c7166c9807b9c12b72106ba859f5867af1b815a956376ef48d530a05",
+      "training_sha256": "dd70a95374e2865535db88a3136a444e94ccee979b2a91d9f132fbc2488af2a0",
+      "checkpoint_sha256": "99f2e7634d1148c3a908fc75a6772b1d6aa73b11fef43b59fc433967c1645223",
+      "evaluation_sha256": "ddb67e7861c8ae5148acc2496ab31d049888a1799fed20e2688bc9bbf0e2fabd",
+      "geometry_maps_sha256": {
+        "12": "48aef3fb2f88eee3a22d7c6cfe4268a58ed1b971aaecb1886565fe6f463c0aaa",
+        "19": "3ca543421ba5b8cea6e27c3b7622929bf855a4d0212bec309f8d9a73198ed12d",
+        "28": "6db5f767bbcf76a112480c0d02736d0e1c02f4820afead933043654529102d53"
+      },
+      "renders_sha256": {
+        "12": "904a32aa13c7396bc811e566c7c64b0c09118b6279e5648e3b0dd535e7b37409",
+        "19": "7be10b9bfcfa6762101158e296568c860006fe11bc23c7b25ec718204286705e",
+        "28": "931a7f9a82ac8ad092e6752db0e75e8615d295ac5a89a9fc925903bbafece9f9"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 110,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan110/full/fresh/seed_5/full",
+      "training_input": "work/shadow-runs/scan110/direct_two/input",
+      "trajectory_manifest_sha256": "4ce62559c7166c9807b9c12b72106ba859f5867af1b815a956376ef48d530a05",
+      "training_sha256": "5194fac7c127b2cc914822bfe90a95c7403e908c55126f0056ced0918ca4e63e",
+      "checkpoint_sha256": "a403513b2bf3bf59e36bd6a49cf24f77b5a266e7e297474a4383ab0e47633aa2",
+      "evaluation_sha256": "1ab55260bfd11ce5df7cfa1263641032110e1bc9999de60ca9ae5c800c9619e5",
+      "geometry_maps_sha256": {
+        "12": "4b89d49fe8973430d31435c27be8177147c3183fcb21b7fe298f591a2dd40226",
+        "19": "4097dcfae2d2937df7a767c9c50c6c68d2f289b436f49b9d957d6874075e5c6a",
+        "28": "2b77181fd0b10d0e8ec3b00fc5a46bcab31a73a64e444dae038ddec2b5f87207"
+      },
+      "renders_sha256": {
+        "12": "5f9560edc4da511d7bc0a4383a3d15d43469f9c1cfbc54208b274a03cd55908d",
+        "19": "6c0025f403db2ff49f2e1fe07c3668278610d1b3b810ed017133893979995c2d",
+        "28": "86b585300072927328ee0473c64065ff661068720bf300f72a323e79caf1e100"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 110,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan110/capped/fresh/seed_3/capped",
+      "training_input": "work/shadow-cap-runs/scan110/capped/fresh/input",
+      "trajectory_manifest_sha256": "ae6d851f7241c1a5e78b258a4a0590133024043cb3c804fb25d8804e09891e52",
+      "training_sha256": "32f5cf641661b3edfe45937b992453481f0a115650ed48fb9570d05119df4160",
+      "checkpoint_sha256": "f2ef30d317de8887455c2bafa41bbda53539ac5c57372093ad8d4ce197ef2025",
+      "evaluation_sha256": "6378ff46dd84131008e4f87511e697db7c5f7b027a5dc7883f07bcf95cd2c8ea",
+      "geometry_maps_sha256": {
+        "12": "a45372057bd0e2d10cb2e877d69a3b54a579b04e8ff6a6f3b9dc0691579ddc8f",
+        "19": "1a88b06fb1c812aa1c35df68c270caca7199b4c2fe201967c7844466321b9340",
+        "28": "36a4ab412952e56c062c3b0ff19175d3012ccc007865b4c6f979830f067ed12b"
+      },
+      "renders_sha256": {
+        "12": "c9cfe5110f252a30fc196892c8fcea7df9e534c0b415b755bb41f92ba1c697f8",
+        "19": "4eca4ec3509ed740c7c0fe65f08ceb446888d78b82bc582efc3a99ba7294b5c3",
+        "28": "7485d48787c6241b2728121265fe642bb253003224ee947ad2648328f62e6843"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 110,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan110/capped/fresh/seed_4/capped",
+      "training_input": "work/shadow-cap-runs/scan110/capped/fresh/input",
+      "trajectory_manifest_sha256": "ae6d851f7241c1a5e78b258a4a0590133024043cb3c804fb25d8804e09891e52",
+      "training_sha256": "1581056d1c0d55ba97d355f9a9d21f1ec1b17fee4d58e1a3f6638b57f7f021f3",
+      "checkpoint_sha256": "6751a4affb93dfdfdbb69757c2e9fe0c0b913d56f5fd6bb75b467f9fa01dd57b",
+      "evaluation_sha256": "860dabb964292f1abfffc10616ade094dff7dc8a2ea3bc85b777e5306d735df7",
+      "geometry_maps_sha256": {
+        "12": "d1b9f131960c0be491145ec8fce4ac2a15c0700a8afb59f2b10647d319c0305a",
+        "19": "cc578d52e88c63c8e6d64bef45b1cd77d2cd50907aba7b5e491690b88717c29f",
+        "28": "4a967d153fdc0b9f49caaf6266400049fc7ef141bfd90a768d8858faefdf818c"
+      },
+      "renders_sha256": {
+        "12": "c26ff48d4355f401d6539df594388ddc1ab7f20c538d0f4db006bf28ba195232",
+        "19": "2a882aa6e2306beb12fa9db841a1c05ffe1f1f5fda3d1836ad4096c66a133eee",
+        "28": "ca0d4a70a2e92e3df00e02ae6fa5a966e6f6c8b57bab914e34540bf34ba7e0bb"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 110,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan110/capped/fresh/seed_5/capped",
+      "training_input": "work/shadow-cap-runs/scan110/capped/fresh/input",
+      "trajectory_manifest_sha256": "ae6d851f7241c1a5e78b258a4a0590133024043cb3c804fb25d8804e09891e52",
+      "training_sha256": "4932a8ba9a648e0ff95436fb538cece5dc70d9ef1d2cf4862d93cda7aed7198f",
+      "checkpoint_sha256": "e42cba70472160ae67f7aa056e7f9cfd3a3847fdf3b4b2e7e39c73db084ea781",
+      "evaluation_sha256": "3a29a0eb9f05f54d7b295a8847b146e045a5ef8a2b18a6b3c07450c121f04040",
+      "geometry_maps_sha256": {
+        "12": "aa875b6c1f242212e60f20f43e7398d621df3f63cef9953c6de5b057bd8336d1",
+        "19": "37108d30d61093be84c9ec4f74a90a1af1766cb956533ad6109d7fcc9b83b9db",
+        "28": "84224747211c0ca8c2224630e03aa55ea31bc40ee742a2541e0bcec3990701e4"
+      },
+      "renders_sha256": {
+        "12": "c963a468c260b63dbc604a65d5964932a565dd5599e23b261141df59850b6d07",
+        "19": "2a13a3e317ed1c61cdf1c01e24c0ff494ed8dcf966243e33805826b15b07675d",
+        "28": "c99e00ad7b63e882dddc2231a31d070f3978122a3d65882074e4dcb5c94bea1e"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 114,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan114/full/fresh/seed_3/full",
+      "training_input": "work/shadow-runs/scan114/direct_two/input",
+      "trajectory_manifest_sha256": "3037c10f6d9481fa90446225ed56d7e34749ece52a4e3482810b1adcb45c9ab7",
+      "training_sha256": "910f9d363d9b12477968bc197e48ce073d1c4c332226ddd95284fd7bcba009c6",
+      "checkpoint_sha256": "93f7dabbff04f6ab10c646282de9a5ceb6951335b09fb3fae264d9e87a3c1924",
+      "evaluation_sha256": "5333082198abef56c45ac47a26896ae941349f1ccb8c8e3d264b93f434f895c1",
+      "geometry_maps_sha256": {
+        "12": "5a07861bc3efd88b3735c3a1383359e375387113a078eb19ce9bca17f0f9a6f2",
+        "19": "de8272e507b642bcdbee9a5d64205ee5fed81c3a2688ea8d5a47d56762a05d31",
+        "28": "21203fcbb7ac45a2e2db36cd69891f53fedb2d95373afd74570d68283044e0e4"
+      },
+      "renders_sha256": {
+        "12": "d1114ebd327f36db470fb688a81c3ba7e996e81fc5f1f4ceac26de4c1b6d932c",
+        "19": "93d64ec84f14d051e1e2c633a12bbade02caef1228f4429da96a5af7c9e15892",
+        "28": "a7df1ae41a45d5f3f51c4c214f6a15e3b82d7afbca61e64d700279bfebf50c7b"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 114,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan114/full/fresh/seed_4/full",
+      "training_input": "work/shadow-runs/scan114/direct_two/input",
+      "trajectory_manifest_sha256": "3037c10f6d9481fa90446225ed56d7e34749ece52a4e3482810b1adcb45c9ab7",
+      "training_sha256": "2507db0ce0aca66c79accabd0ac441e06e3367545bb4106a274af03a37e88dc9",
+      "checkpoint_sha256": "02408a9a5baa7966f666cbd8874f673e4e65a523688ea575f85fc3f00696af4f",
+      "evaluation_sha256": "a14a1c74de27ebd319bd65fcddafaa19ea8878082bcab403d46262f7021c8216",
+      "geometry_maps_sha256": {
+        "12": "c79556139a7b15a2efc4e0784784d5017db1ef9cca7afaa575a921a22baa0ef2",
+        "19": "dcb2f9e7fedddb560132d6110015a50d4c23191b714d26dca5aaab3fe8bd25fd",
+        "28": "052b421dd289c4dd7d51e71b9ad7df74cbac0e65c4aa3fcbfb174d04009a6877"
+      },
+      "renders_sha256": {
+        "12": "34ff6e0bbc8ed7096bcfd07188dfdac794680aaff5234dcba18a53928fbe3964",
+        "19": "e8a7eb90e1e500f7d9bb8a7e965cd7728856f9c774e55088e79c984711fa3d4f",
+        "28": "e45a8a53d8eea0030456857d7acf1f2d1bf7046bd6445a1de29c7546e02c4789"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 114,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan114/full/fresh/seed_5/full",
+      "training_input": "work/shadow-runs/scan114/direct_two/input",
+      "trajectory_manifest_sha256": "3037c10f6d9481fa90446225ed56d7e34749ece52a4e3482810b1adcb45c9ab7",
+      "training_sha256": "a6f458e926a799917c572ad72129b41e992a1517eb36c355c514fe46f47d4a93",
+      "checkpoint_sha256": "be7b94d5938f96abff6532c97557623076ff2512828037d1473ba33d9fa94add",
+      "evaluation_sha256": "2de7d0543ce1efdda3eb315558c6fbd37f6bd3f93930c6c904138e08b5376f6f",
+      "geometry_maps_sha256": {
+        "12": "3a4ee18dc6b6f81230bd73cb8c5eaf159a5455f7c3ae91e9b3480c29a2575804",
+        "19": "12ace5e537636f598b22f51bd027996b70c1167f38f361cdffdc70a852d5352e",
+        "28": "aa672467c791bb020aef5a29bcf3d44389beead791392cbd3497735e98876b1b"
+      },
+      "renders_sha256": {
+        "12": "eec9bcab8593b04e84893613a6da0e8bd5c834e61752b0a3e2485216c953c9af",
+        "19": "2273b5f578f7ce7f6e00c7ab72918088e9178f8e0c6b9c9c0e625f762ec52818",
+        "28": "3f7684b86df13e03fea30122d2712d476c429d45addf11efbb82de048d43126e"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 114,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan114/capped/fresh/seed_3/capped",
+      "training_input": "work/shadow-cap-runs/scan114/capped/fresh/input",
+      "trajectory_manifest_sha256": "80dee29998afdb14f8bd797cb89f6cfa830cfdf9e69ddf24d5b0459bf2409aba",
+      "training_sha256": "eab5eea89e1a2d62e6dc43dd160dcb370f398086d4e3b38b8c3182247430ff6c",
+      "checkpoint_sha256": "17cf860716c2ddc8b135412618dd17588c87ecbf6aa7b04d72762f5586a858a0",
+      "evaluation_sha256": "059300f0cd2da683647f8030cba2bae0ef62e57c891c21cf09b26e24f5800bb3",
+      "geometry_maps_sha256": {
+        "12": "e7de5998be3b0fe0d812dec7abe144d7e963291feb00d7d18dc35d572614a6f2",
+        "19": "22e18a5bd64f0a21a758b1380b292a8f97915552bcf15a40eafc19d9f901130b",
+        "28": "eb6badde39861be14c799643f75698ccecb472a161d6b2c291258ee247f53985"
+      },
+      "renders_sha256": {
+        "12": "81e8582f695968b598a268f5fff9a932ccd14a0d1a8f368d1b25b4ac9441d5f6",
+        "19": "5b9c4fba155b5256b6a95a0f46a3855a869d83dafe078bd30bd890f05715df09",
+        "28": "174559275a87d5779aa1490f539ea7d939ce24c85ae1271fa8cf502fc18ff61a"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 114,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan114/capped/fresh/seed_4/capped",
+      "training_input": "work/shadow-cap-runs/scan114/capped/fresh/input",
+      "trajectory_manifest_sha256": "80dee29998afdb14f8bd797cb89f6cfa830cfdf9e69ddf24d5b0459bf2409aba",
+      "training_sha256": "bc114305d90a1decb8004d1091e1ec9ab69719f7d9e0b0b1f0b82eb3ddb28683",
+      "checkpoint_sha256": "9585d215c06db27fa11d35076f50708c742a4c5063c9c7ac6ca38a7fefbef160",
+      "evaluation_sha256": "9f16d6fb04095c40360e94a509bb971110deb0810787f55b8cf4132d70b473c1",
+      "geometry_maps_sha256": {
+        "12": "d0d44c52a570d2cb3d5b36f4aaaf7cc6eaf8c61da26f99807da232a1ecb31709",
+        "19": "2ac494fd3fcc54b1517a312baf30d5d232c04a5bd56b4b872bed001e24100d1d",
+        "28": "69400b32d63bdeaee1d74dea5100ff8b6adf253f4c056bc49c820d0f1280416c"
+      },
+      "renders_sha256": {
+        "12": "1f5c6798895aa160134d6bac5f9c9886270a0c6688d9a4b341b1fad45e401200",
+        "19": "e718dda369ca7d1174557118587f36ebac98d128768c87c93ef1d70fb80b3821",
+        "28": "121e5fe89d0cb5338598933cfe36995fa481ecbce8b0a72c2f5781883c631461"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 114,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan114/capped/fresh/seed_5/capped",
+      "training_input": "work/shadow-cap-runs/scan114/capped/fresh/input",
+      "trajectory_manifest_sha256": "80dee29998afdb14f8bd797cb89f6cfa830cfdf9e69ddf24d5b0459bf2409aba",
+      "training_sha256": "84fc6220400e71642ed42d292decb9151ddea05f3bd37b71e94457197a571b76",
+      "checkpoint_sha256": "0abb5954fea049573a8a92e83ed7477e9490128aabdcf776f2ff6442856e5953",
+      "evaluation_sha256": "32aa7424e29b945e8eb0c959e16e4ac12f55b80b203e956319173452170f33c4",
+      "geometry_maps_sha256": {
+        "12": "5959159930f9383ecf89b4961be6f22e5e3eb04a1c681a26dec46c269733e2ad",
+        "19": "99e901d5c6e57288aa7867c1cacb3b4f531e78ccdcbcdc7d5fdecf4d4e8d5734",
+        "28": "4f4a884cf6774ecec98dac5521f671243508c4c47331916926a0717a49ed6c1a"
+      },
+      "renders_sha256": {
+        "12": "958f2268c0fc69294a8520c9f13de11cd3943c2a347c0f5b573a7cc5b9a6e8ff",
+        "19": "46e07323cf5683f050701d71cc85cfa75da9dd77293337d6356768dd7a498b43",
+        "28": "d3ed48a4b112b837c894cd8e6db24828646f4e45aa5ed20a0752f5d864b1429c"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 118,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan118/full/fresh/seed_3/full",
+      "training_input": "work/shadow-runs/scan118/direct_two/input",
+      "trajectory_manifest_sha256": "6732c4dc8cabc875cc1c89a3ed6fcc2c6bc03029ec192ad4d3e8d00dc2461e37",
+      "training_sha256": "ae6bcc34f2123cb992505634e08f736348152defa8b7f74cbdcfa39ad4898699",
+      "checkpoint_sha256": "a015b149a16a56a80bc3b4e360fe37ce36d947ec944faa5b47231bcca20829ec",
+      "evaluation_sha256": "75621cda965bd22c298134a366fcb9d349c3ea200ad5bb2fecaf9fde6c2db6bb",
+      "geometry_maps_sha256": {
+        "12": "9679ac26a837c95a1c5ae38149f71a3d71eab9ad5af3aa61f3f935ad4f26dd6e",
+        "19": "b2377648f0db40ff8de3f9f44fbb805e5672792cbd3585f2f21c359ea7c2306f",
+        "28": "17c0a1456a18fd21d6dbef3088b9cefbdcae013d52300d99560fee3866a67166"
+      },
+      "renders_sha256": {
+        "12": "0ac38b5615718dba350dcd7bdb1577f5041534b4f77b490ddb3576fd37a25da1",
+        "19": "5654b7cf29afdf034f56c3861126ecb8a47f8c2904c65bde9110e54105c5fa3a",
+        "28": "84837d0ae3fe1e7370acaa9ccd307ce5de742887c3cdcd60c96e85d658604192"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 118,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan118/full/fresh/seed_4/full",
+      "training_input": "work/shadow-runs/scan118/direct_two/input",
+      "trajectory_manifest_sha256": "6732c4dc8cabc875cc1c89a3ed6fcc2c6bc03029ec192ad4d3e8d00dc2461e37",
+      "training_sha256": "78ca2d014d1cb39a107a5c30e3bd80bd86c575ff8fd34fe3c3bb85c7f6176e5a",
+      "checkpoint_sha256": "93d80ada8bf1f4f990a6acf98120b325c866a31a3a2a7eebd6986c134c046ec9",
+      "evaluation_sha256": "76e83e1581dacdcc02db65bed1b8e7fa2903458f4b9662f394077732a10dfc5f",
+      "geometry_maps_sha256": {
+        "12": "bc4e0450aa5f4ecf2fb69d4b476aa2cfd6789cdc42dc713f0259bd597688b744",
+        "19": "c44dc3e43a6057b7a8be8fb35177ebd2fad46c307272fc61d00dab1cae97d775",
+        "28": "955bc7beac22b4e858733af119e3f3e95cddd5bcb374b25698689d3029a915f9"
+      },
+      "renders_sha256": {
+        "12": "c0dcde9971373f2f68531c8a646d0c013953599d6a1a2819b5e3f107a486ee5e",
+        "19": "e1fe9f5645d07f0a9f178d53f5a8a3451625be4f615cde568c9d804a04faaf14",
+        "28": "13a5a2064266962be5f5bd25ce22e7b7fcb4284c175e1ef9208cfadbf187ad0b"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 118,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan118/full/fresh/seed_5/full",
+      "training_input": "work/shadow-runs/scan118/direct_two/input",
+      "trajectory_manifest_sha256": "6732c4dc8cabc875cc1c89a3ed6fcc2c6bc03029ec192ad4d3e8d00dc2461e37",
+      "training_sha256": "3e5daeb530188f6294c42d37ff46cd4e9c729e97c6312fff7a1e251686f18e39",
+      "checkpoint_sha256": "cbae7ee5721f309c46301ded2f26a0c0e2bb0828c59fae2f5116e4497b4a7cc1",
+      "evaluation_sha256": "1ed5165316bc434d128627c072ba175b22ef4bb98fcca2a25ad0b4bae8dffa16",
+      "geometry_maps_sha256": {
+        "12": "547aa1ee55d2d79e9f2b0671f7db043717f30e8cfd2ec0a34463c368fc4e18bd",
+        "19": "93dff752c7df5c7ab8d7af9adb94487539b4c33ecca5dca00699b4331e1f8976",
+        "28": "662f89e1cba940a087c132ba6bf6279d0940a38145a2709d02dc8007201f72cc"
+      },
+      "renders_sha256": {
+        "12": "e7f776b007043ed4b30408c9ac4dba138541098c73e8ddba894a0e0bda54045d",
+        "19": "fc3061a76239116574e57189d8644db6bab99623e1ddc0790e8151e26a8e0ebc",
+        "28": "953a2d589316084072ee6dca8ad467afd80cdda90a55621052dab64b19ea3b6a"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 118,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan118/capped/fresh/seed_3/capped",
+      "training_input": "work/shadow-cap-runs/scan118/capped/fresh/input",
+      "trajectory_manifest_sha256": "0f0af231473915b82a3fe89e8a543b01dc6e8323ed198d8339a52677a95c2e3b",
+      "training_sha256": "4f806fd8afbac6ce383a05182a15faaa046aded9bb05e74413fb77f0316880cf",
+      "checkpoint_sha256": "05bb39208a93c3fae07e7a3a2d59e043c1903788bbbea554fc2e101c53b3c58a",
+      "evaluation_sha256": "1c7b7dfe3baf28ad547687bb85959014cfab8e408d67d6bfb6026812c132af01",
+      "geometry_maps_sha256": {
+        "12": "0e32d3ad05648651760a752b42bae35f195c5c078fcd83efabae9b90b7b2616d",
+        "19": "9af57709359fca6cbe7c2672281287dca737ed37edebeaf1a9c7b450da86b091",
+        "28": "945c46bcad6482d7fb009b3b250d229dad4948e75e8c2f55a74403acc3ee0baa"
+      },
+      "renders_sha256": {
+        "12": "0aebbbfb0a0f4a14ea9a52960da9853214f9f9f4099b57a1467831490514e61f",
+        "19": "160bff30c8e21418fdc9df69f72e31033bf3e1c5b4825da0e86e936c4729e3c6",
+        "28": "0bd9db94a66dbf620764d23b1589dbb4c701e7ee34253ccdf9b83d7def2add04"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 118,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan118/capped/fresh/seed_4/capped",
+      "training_input": "work/shadow-cap-runs/scan118/capped/fresh/input",
+      "trajectory_manifest_sha256": "0f0af231473915b82a3fe89e8a543b01dc6e8323ed198d8339a52677a95c2e3b",
+      "training_sha256": "5df4896fa1e6234295b715efe02787c9bb032a2259690a203887c64767be3b92",
+      "checkpoint_sha256": "8fa7db78b34ff3f86a4f134ec3307f4adf3b862ed1ad4b44d4722aaedace798e",
+      "evaluation_sha256": "7d55c56cb13f08fea2d9d66851893473a5f33ddfca5394152f421b6d3443eaab",
+      "geometry_maps_sha256": {
+        "12": "16690c6d3de8f6284d5a28748b8a819afb34ad8d1acc68e058096374478e632b",
+        "19": "a648403738f2c7a9ec247628a47f042de21cc6adc70dedad4c472fc91c0f214d",
+        "28": "8d5fdffb00bd1bad05c2a3e53bd2fa946220bd90a1e528aafb60d7d953b93884"
+      },
+      "renders_sha256": {
+        "12": "7f887321ae3c45efd2c60dabf680fae3b73bd276dbf42b224c609246066490c8",
+        "19": "3af699e43150426485375f815e4530c68e3fa351a7c93da83bb2d6c3d25d0ae4",
+        "28": "ddefa45c2830a8c5510b62a1c564fe4a85ae662165a4a07e37eb5ec258ca9973"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 118,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan118/capped/fresh/seed_5/capped",
+      "training_input": "work/shadow-cap-runs/scan118/capped/fresh/input",
+      "trajectory_manifest_sha256": "0f0af231473915b82a3fe89e8a543b01dc6e8323ed198d8339a52677a95c2e3b",
+      "training_sha256": "0e0e87806884222e185ed37fb761bb7002a94a757e1f596fa908845a041b283b",
+      "checkpoint_sha256": "3787dfdcd4329b3f2ea9ebc55748d70ec8b9e391b5b10cf9b083d8d992644b78",
+      "evaluation_sha256": "d253de4a2e98c969905240a82f057801afa44049a8749201a69aa21e77b3015e",
+      "geometry_maps_sha256": {
+        "12": "69b2f3b89b85109aa8b7d24a2038afa723842b8859aacf5caf9724e02c01ec11",
+        "19": "6809d41cd7d51fe6e3ce078a5a326103e60845ac092c028ed7956085966d7bd2",
+        "28": "1572156f1ee942b8df248481c1ce14ea739e39e1c853d98a69f5380ae845a5da"
+      },
+      "renders_sha256": {
+        "12": "c1104694a9934140aaf561fb704c0f88f03f814951e54bd82b516aab9dea25a8",
+        "19": "83ac65dc4ab929c130daeffd3c22a45eac677d0a6a6dbb39d7e9816a209774ec",
+        "28": "1d0dae2c949bdb31119700c926cc1cda695e83e31326f7044be5e0c5bf77f3db"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 122,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan122/full/fresh/seed_3/full",
+      "training_input": "work/shadow-runs/scan122/direct_two/input",
+      "trajectory_manifest_sha256": "6efc06545070fe775b3a597baaade9601ed75ed3a132859e1a6cc01f58ca5f87",
+      "training_sha256": "ff350a77d66175634e15d160ef35e68f9895bb138b5a7ba1856768b4ddea1840",
+      "checkpoint_sha256": "022f257d360a6c37fc8201b77ac174b81f7cd46ffd53856be434cf946879f3e7",
+      "evaluation_sha256": "91b85d36a72bf2acee74f479dbdf38d3cbadf3730fed5ac010e4b5815a601b4b",
+      "geometry_maps_sha256": {
+        "12": "d9c656c235aa3027bfe931642259dc8b5d18f02bfc144a5f18e836dd29be5e6a",
+        "19": "b5ed4d4f9c0935fbe28b7e864b7c3ff8b6094da231d05abae0efe824d465cdc8",
+        "28": "015a36c566b88fab30aad2b40e8d99be3fa346fc00068e6568a786fa1afaa429"
+      },
+      "renders_sha256": {
+        "12": "7dbad6147d63f343b1ccff55e0723677add5061eed978676b2ff520212002ead",
+        "19": "d8997db20852e09fb0a0441683fc1c98a9ce637146de5e88713aef093eb5707a",
+        "28": "170cf293d89b8fafa4e3758eb04e0ed11e1c4f1ef17f9cab66bc22719d4b6be0"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 122,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan122/full/fresh/seed_4/full",
+      "training_input": "work/shadow-runs/scan122/direct_two/input",
+      "trajectory_manifest_sha256": "6efc06545070fe775b3a597baaade9601ed75ed3a132859e1a6cc01f58ca5f87",
+      "training_sha256": "b4f8bdca6963b15d38be62732a1f95c3d2f6ec050ee4bc91c09f05099868918b",
+      "checkpoint_sha256": "4162c21fe7ab0780296108c95ad003d9acdaefb74283772f4fbe8978e6c46486",
+      "evaluation_sha256": "21de8f20f57a5ddb55439317255f1dffbb368b2c24da5e50008f9bcfcdc15a73",
+      "geometry_maps_sha256": {
+        "12": "fbb3cd7a9cd351e6c40b3f8475d6dea53b1342894779f2e3da73164a23667452",
+        "19": "6fb900397c95370939f182070f99c6a8269b5d97f38fb5ccc25e3af7a7baf985",
+        "28": "8f8d9bb3a4be1bc0f83157cfaac9a1fcb8a1dc2430f6bd9f565b2e623e55a360"
+      },
+      "renders_sha256": {
+        "12": "4916cedc14650ca908d4d4e5c8aa6a8a1bae02d09e6c20ae41b2bcb7c5854773",
+        "19": "5762aface7e761b0c1e5aa1e51d40bebca5544599b3c0f2df6dc071c58db09f0",
+        "28": "af36a7d8936dc0a61bf3f7956ecd0a2e76ffdc13570e690be992e786bcb31cc4"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 122,
+      "arm": "full",
+      "archived_label": "full",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan122/full/fresh/seed_5/full",
+      "training_input": "work/shadow-runs/scan122/direct_two/input",
+      "trajectory_manifest_sha256": "6efc06545070fe775b3a597baaade9601ed75ed3a132859e1a6cc01f58ca5f87",
+      "training_sha256": "25d5eb97982a8647de3d6cacfdc12c2998bbeb73cb71cc15af5a7cf8e92d9b3c",
+      "checkpoint_sha256": "f01625fc16c91c430ece745182c5882d70b8d35a90e233b86f3691f872679812",
+      "evaluation_sha256": "5bb6077daf0793343bb8002f3e02f6503f8a878e8c4839aca61306fc58fac450",
+      "geometry_maps_sha256": {
+        "12": "2dc263be62ffa9b5e301c7bb71fb925788fc69cc49255a853778192a3acbd9a3",
+        "19": "42e2633c93fcd5d6fc34e278fc304e3449ae507da2f6788f2f2b2583b48956cd",
+        "28": "d9b97c6aa6c3cec85be608129b993f676d2665e75eef2ddb3ec8a8e3db29549b"
+      },
+      "renders_sha256": {
+        "12": "c4354f11ade761d3b470c713872708508a31f96243ea4f746a016ccffeb5e496",
+        "19": "0bb84e903fbe305dc0e65d6b78e827e8c08b95ef958e12fcf5c616d94d5d5a78",
+        "28": "27da20ae41a7e5198185fb526229ec03d4874755607cff66ca5c02aadf53545d"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 122,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan122/capped/fresh/seed_3/capped",
+      "training_input": "work/shadow-cap-runs/scan122/capped/fresh/input",
+      "trajectory_manifest_sha256": "25e798d444d06c17d28f95fa1458559b6aff52dd95148ef4ee28e9f0df9a6669",
+      "training_sha256": "2908d34ff4fd844ae33f7c57c97c9c0b3f8fc8528a2c4fe986972eb74e08f66b",
+      "checkpoint_sha256": "90d0b26692f89fa1337aec522cf693494d3d5eaf9c5992dcf9e953290c3426b5",
+      "evaluation_sha256": "c0f9cfbfff14c3e70e6b29bdae31ac045552e42146e692b54d631836690f5753",
+      "geometry_maps_sha256": {
+        "12": "f46e1b699db1afdd5089b7544ab7214584d55bf077536591b90477d18e8a6c99",
+        "19": "394f0896985354e5d1014246b2a3ecfe8221233c9741749e64d6a5e77ad287e8",
+        "28": "e76e6ca5b6ff26143b4add3b71bd842e45c35dd0ad1000bc1487c681097ceae8"
+      },
+      "renders_sha256": {
+        "12": "4614fb82fbd7bc80a56f708376e725d8f99961b236d72a4dca93674e966ab290",
+        "19": "be672025247ae637573bfe462f1435e711f687319a36b23f4f16e2f2d1082f8f",
+        "28": "9c0ed3955c65704e13e78acd0e7ef984f2907471daa83c86c4f0ab16576a35fa"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 122,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan122/capped/fresh/seed_4/capped",
+      "training_input": "work/shadow-cap-runs/scan122/capped/fresh/input",
+      "trajectory_manifest_sha256": "25e798d444d06c17d28f95fa1458559b6aff52dd95148ef4ee28e9f0df9a6669",
+      "training_sha256": "39e62a378ebf582e2935e3a51ec70b0cd29edad0bff8a351a85471f9f2a7b806",
+      "checkpoint_sha256": "5a2e5a579c9a9bbb87e21168d5ace6aa40012e2afd54831ca3b0e04a03a5c340",
+      "evaluation_sha256": "fe720fef5bd15137ae0eb38337f76ee284986504dcb0102ff7e4095ba91403f1",
+      "geometry_maps_sha256": {
+        "12": "0cc83c0873691adf9779f37ade4fceb67860426e7c4821d084ca699b854865ad",
+        "19": "9e178cd0122f65068c77dea6ab9c39e2481bc39a935c4598982077aec95c4c2c",
+        "28": "f115754ae93a3fff4e3f70912888b34ccfc71bb5f1dd889c3e4ed204ca42d06c"
+      },
+      "renders_sha256": {
+        "12": "048bfe73fca2277db7a713141228127d20277ab45284c8162af5de5d837f85f5",
+        "19": "58d96e78f7f3807638bfbb3cd551ef73ddaedb47b2ccec7afb64eada96e2a369",
+        "28": "fca733953cd49ee1793321e9740cf76f6ee2998331aaf195e46f806ea310e192"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 122,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan122/capped/fresh/seed_5/capped",
+      "training_input": "work/shadow-cap-runs/scan122/capped/fresh/input",
+      "trajectory_manifest_sha256": "25e798d444d06c17d28f95fa1458559b6aff52dd95148ef4ee28e9f0df9a6669",
+      "training_sha256": "f2ce34494901258f201b6b57c0dfde018487ac6ecb5e29d80ce2fcaaa394bb65",
+      "checkpoint_sha256": "46ed7a9adbfc9b2bfedf9d675ce70f9d33805f3bdd2edf0a80fe7b5d1c60d5dd",
+      "evaluation_sha256": "5799ecefedf70ebf253b81006f24db34bcdf2bac82c6c006b499433b9098dce9",
+      "geometry_maps_sha256": {
+        "12": "bd6740262e14ebc46748054a18b6e493e2d7ac0e86dd8ce7db24b2652594dd03",
+        "19": "cd9926458a6e3f785dc66aaf8cfcfbde4f338a3d338ada53c33f9c80d301b217",
+        "28": "95f2cbfab5ca1712efba0c2c2101de3130429852c91822b9353c840c0b08ae09"
+      },
+      "renders_sha256": {
+        "12": "b5612fc30dfec2a11df966cdad74ed10d627dd7f250ec6d235df95d75b972517",
+        "19": "7563cdcdd2f8b44262232202838679fece5b59b337a96bf662b2cc104fbde817",
+        "28": "ad133918e080e83881420e9808afaf86b9890e6d650e163c894220c794bb90ec"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 105,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-cap-runs/scan105/capped/original/seed_0/capped",
+      "training_input": "work/shadow-cap-runs/scan105/capped/original/input",
+      "trajectory_manifest_sha256": "6ded5b0d6b08e17284558c190de89be789be733385d8ced429a16a21778c3f7e",
+      "training_sha256": "27e2ffb7d305b21ad1e46402ef6273ccac6ef564f67a1ba41a71cf78d9c665eb",
+      "checkpoint_sha256": "03d2e91a0593cf857f940661b6dae3fb323927977027765061c5706ed7be936c",
+      "evaluation_sha256": "f5f60845ce159916137f27517075ab2d3a3738c78ba913118e12bb1bc2c1d01c",
+      "geometry_maps_sha256": {
+        "12": "ac0f58d8e3d4b0a935040d47cf4e9a543fb8c8d229d57e50ce01f1af43ad8b84",
+        "19": "ff643edf90b5e9595a8af4e9491af50e3b382e94c43c5ceb7079da457dedb6ce",
+        "28": "bb46f362da7c93b43ad15678c665b4c6ba1d4827d2029afad3db60e23a7fa388"
+      },
+      "renders_sha256": {
+        "12": "f768e611bb32c6529e769e356ed091031ca0cbc97cbcd73ab347d7f53b039582",
+        "19": "356e6a3e9bafb4b3952421d7162b8a7100ff4d14a912b3c6e3c3c3a6887c133a",
+        "28": "4b4dd04e2e8a2ff3a39cf3c8b437b2756c8aca63aa727712542c9782fd5be647"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 105,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-cap-runs/scan105/capped/original/seed_1/capped",
+      "training_input": "work/shadow-cap-runs/scan105/capped/original/input",
+      "trajectory_manifest_sha256": "6ded5b0d6b08e17284558c190de89be789be733385d8ced429a16a21778c3f7e",
+      "training_sha256": "d8569d6cfa7c2613143ee256a70ac0d19f32bf89b61b136b8104f4b1eddd1e12",
+      "checkpoint_sha256": "07d43b939ba8ed59459ae2da2c631bbb2bec40046446b124282932a7ba1853b7",
+      "evaluation_sha256": "7da6e9bafccc77d2dc865b7770e28288537be40c1cd199266318513fef0d9f62",
+      "geometry_maps_sha256": {
+        "12": "1595b40fd221827d73fed94ef80b832b429d97185bb3359378f5215a35893782",
+        "19": "e7c594f2e574951fa6b2e7005b72908d6f4b5d50bc3c8c87dc2ffc9b869f4c37",
+        "28": "193e1172c82240011dd2c69ecd7f21f822f5002041d9ad1fd7bd5dfa894d06db"
+      },
+      "renders_sha256": {
+        "12": "95dda9693f6b6514ca86f71cf1ae0049281c07a2ad7070d0b557d9ae0043d363",
+        "19": "b9f0f4c7ba29ffb973f6c80964e54c8183090c6bdfded7430ef53a5a8ee874d0",
+        "28": "170123f3ecc35cd98e21d0ce837ae40b0f6e87173902a698322300b469defb4b"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 105,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-cap-runs/scan105/capped/original/seed_2/capped",
+      "training_input": "work/shadow-cap-runs/scan105/capped/original/input",
+      "trajectory_manifest_sha256": "6ded5b0d6b08e17284558c190de89be789be733385d8ced429a16a21778c3f7e",
+      "training_sha256": "f523605e0f0c7ac0334c3843be32e71b61aa3dbc963b17e432ccd9b06c89ec50",
+      "checkpoint_sha256": "e77d89ea554fb809e43882dd60ca6e6ff6da50bd2fe1d65aac8c7b3bdf18579a",
+      "evaluation_sha256": "338d514cf75ba9a5cd545c29d57f43387411ed918644ef265bfe90212c9db381",
+      "geometry_maps_sha256": {
+        "12": "b427ef0442772c94b45950f4c27d0a31e218883475dc949973bd01175e4a6eb1",
+        "19": "3ffc9dafbb676545c4bfe31ccef93cf37b8b56b055889ff556e8a731e2f23ae7",
+        "28": "e6cc98268e664f66489ce551d59280e1d4cf3244a96799636ebe853450447c67"
+      },
+      "renders_sha256": {
+        "12": "c918b88e161687bc4b7be19f3b3faa8bbe275d2cab6974e59a836b79aa86823f",
+        "19": "b4f8f3d7f7b9e2d410b0ed71f0001d5636de82531eba3ce2151077da864cc3c9",
+        "28": "3665967d6b6ec3bec8b347517b0b3ba79fc8e0a73f2ec88728eef6acaa09ed83"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 106,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-cap-runs/scan106/capped/original/seed_0/capped",
+      "training_input": "work/shadow-cap-runs/scan106/capped/original/input",
+      "trajectory_manifest_sha256": "4048dfb869efcf796125232d18472e77fd7c223e41b9fe3bd503bb8229fa2b22",
+      "training_sha256": "1f0bb2e953ef0527bbd3c6992ed67bee236e9ff5b05e768ffb2274cd79870f2e",
+      "checkpoint_sha256": "6bf9c0053ed6fe2f4c339ca48eeab530167f4bd1a87e3d6b247c38c0c18c5340",
+      "evaluation_sha256": "385135f0362a6de41110340cd258d33ce7985613d08ee70e04f74ff526401c9c",
+      "geometry_maps_sha256": {
+        "12": "3843f825deef22de830cbe53a157c91cc4789995d118419c3a58ee13c412e4cf",
+        "19": "fff72991773b5e5bc5eb59928991d97d57cfaf5274faf08e6fe5f5e305b46405",
+        "28": "8e95a954db739b359b173e2b5a8fbf4133637b1f55cd39ad3de16786c0e05b7c"
+      },
+      "renders_sha256": {
+        "12": "312acfac3ea09877bf3380e7634dd93141454ae02b70fbbfea0f1c54c08e249b",
+        "19": "59eeb632dd32d954d6a8023a7f125517db33f6c1f0ae4d1f576ca637c04720ad",
+        "28": "7ea3e4bb44be499c3ec78e77c737e28bc8effd1dfa5189ea0408d995ecac5a93"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 106,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-cap-runs/scan106/capped/original/seed_1/capped",
+      "training_input": "work/shadow-cap-runs/scan106/capped/original/input",
+      "trajectory_manifest_sha256": "4048dfb869efcf796125232d18472e77fd7c223e41b9fe3bd503bb8229fa2b22",
+      "training_sha256": "46e930b3f845ba6a3bb92590a3c7fc2cee78509b28d58da81dbc11a9d269bb82",
+      "checkpoint_sha256": "126177d4c18b18ac5646689422babea243df114049c56ca2c72d1a5fe37a6da1",
+      "evaluation_sha256": "54f8f085e9456a18a1784d99ba4637c2670a3d26b89ecb560856ff8332778452",
+      "geometry_maps_sha256": {
+        "12": "c1cd77119b4b2188e0027e8868bb3b5b23d72ee1fff6a000b4bfd7652188f789",
+        "19": "03a6da81040ffc38bfba26ab40096faa2ee9580fbea832f6a6685b164e118ac7",
+        "28": "7df17683e6e76c568ca6333a3803ec303525902cbe4768758fe4a51e8110946d"
+      },
+      "renders_sha256": {
+        "12": "701c601bb0067ca74aa7b4a1c2fa0de17e3b68a88fea16cc998c09121fd8c2ad",
+        "19": "ba28f9b4731a4fc294a36e473369fd1481825ef4bd4c0c9c1d72b070f61520a8",
+        "28": "24ebd51b807097a6f22a780cc153fef34ee8006a4f1a1c3a6c34eeafeb24d73d"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 106,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-cap-runs/scan106/capped/original/seed_2/capped",
+      "training_input": "work/shadow-cap-runs/scan106/capped/original/input",
+      "trajectory_manifest_sha256": "4048dfb869efcf796125232d18472e77fd7c223e41b9fe3bd503bb8229fa2b22",
+      "training_sha256": "2a048e11c9149a921bfa0379157fd42548e7f2d25c4cf00026a370c3f51e8ab0",
+      "checkpoint_sha256": "afc92d1797666a5fe636f68fe36da44a40a59ce7c2447c9b1221ac7876626a40",
+      "evaluation_sha256": "841782e4e150e414671f16eebdb03d37a040725752de379b6e1b5e6d8bcf7909",
+      "geometry_maps_sha256": {
+        "12": "8492de1aa659531fa9bf20f8b06e35adcef0639c2eee09895fc672c2319bc993",
+        "19": "63a71151ffe79b69b25424ca23759e87dc380f643ca0cae3ea6915b11c9493c8",
+        "28": "c9ae2a50eca25be4bbf503e66a9e71fdf92140bcaf497165c2f4f2f31735291b"
+      },
+      "renders_sha256": {
+        "12": "3d82d1a0ac030780c23c49463f526447aa17e3a7194ba116a55295e684b8f9b9",
+        "19": "5f9c844b49ff8e67b92aac4201cec5bfa070ea8aaecaaff8b5accbd7da3264ec",
+        "28": "0473f7eef04db056459fb887bb4b3fef3163c970b69430a80f444275e67f1895"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 110,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-cap-runs/scan110/capped/original/seed_0/capped",
+      "training_input": "work/shadow-cap-runs/scan110/capped/original/input",
+      "trajectory_manifest_sha256": "55ce7721936790efb1bb57e057e5ea79c3fa148de02b3a1900e28121c738cfc6",
+      "training_sha256": "513557fa8ecd5666837379bafa419bd840dbc63d64a6f5a544822979770fca24",
+      "checkpoint_sha256": "15584777950ed72b836922cb3b973d6cf43305bb3a0b66568e7b937ff52c704a",
+      "evaluation_sha256": "7d056bca86fdc90e228c27d2a5e4c5bb00443333c0ce6babb99639f3d4e6afdd",
+      "geometry_maps_sha256": {
+        "12": "49cfa8539ca8d3c754c8b48ccca0801f98fbe897943ab69f05174acb1810d7cc",
+        "19": "1cbdf5b5af22e1c0ac6e50cd2df513ce26c7d6fada9f7b82b65fa31e2113cc3e",
+        "28": "4ffac1ad0e0cf31cb116e0145d7423aaeb5b8d7c71015bdc0a905ae3379fc37b"
+      },
+      "renders_sha256": {
+        "12": "b93ca720761fe6e1c640c49b5f1b572431029a4e0020af9447143d1ff8643a4b",
+        "19": "4b4e498d2b2a90bb919896c9513155b188dbb640ec439ba6566585e08612a40d",
+        "28": "7ac6138e4f87d29885fc4da20b63c4fb8b5cdbb1a100d080497de19906418ba5"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 110,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-cap-runs/scan110/capped/original/seed_1/capped",
+      "training_input": "work/shadow-cap-runs/scan110/capped/original/input",
+      "trajectory_manifest_sha256": "55ce7721936790efb1bb57e057e5ea79c3fa148de02b3a1900e28121c738cfc6",
+      "training_sha256": "cd8d5a8ab74c030175906cc0a80865209ba13a54fc230303f7bcb65932577a4c",
+      "checkpoint_sha256": "1b56e84001ff4654105099def41d8da88ba6a2ee776f6d57303d5134a30116c0",
+      "evaluation_sha256": "596ee54a998bdf96341bcbb0224b7d881c9b7e260e7bfb002a938b661dbe2d3c",
+      "geometry_maps_sha256": {
+        "12": "9954e23aab800a5eb05fee37c803a4fa6fa9c67245871c41ffe2b910647f0c9e",
+        "19": "6146e7193d562e9d34fa00e37cc454750e5e7fa4591de227bbd58bf9a191367a",
+        "28": "f5891e2f083761bc4e171072f2dfb13bc1f42c2826367d05f31a4c193f2a9647"
+      },
+      "renders_sha256": {
+        "12": "f024e25a6f2b8bdc19902b518e238095665591b0df21f0f2c257c1283e7f9541",
+        "19": "620a533445446c75d916f5f4680d3ffeb840aa9d01d683f3f5c9deb9aa4787a4",
+        "28": "1adba6d535ead9488a6a222fc07c640920fe6e02c6347f6b8d33c1c97ebce8b8"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 110,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-cap-runs/scan110/capped/original/seed_2/capped",
+      "training_input": "work/shadow-cap-runs/scan110/capped/original/input",
+      "trajectory_manifest_sha256": "55ce7721936790efb1bb57e057e5ea79c3fa148de02b3a1900e28121c738cfc6",
+      "training_sha256": "3d441c313997561f59ded80c0d4a76f52f8b3e108bdf0584f2222852ff4b493a",
+      "checkpoint_sha256": "3bd139fb0631ae9ff6145143bd3cdd3684f0f80efaf0b884e2f390d801bc81fc",
+      "evaluation_sha256": "ffbd0c57cdfac38208ab64100a82f5597c4b763b3457be71362b07cb51a8c9ec",
+      "geometry_maps_sha256": {
+        "12": "bec8494660bfc49b8a4e5e4cf81c83865b552dc1fd96305a09c523cfb7763745",
+        "19": "a58e042f464f567bff6ef053102104eadf6fa2a05891d6181178375cb772528b",
+        "28": "a44c55bfa1d2ad607996c0ea03808dfb7164b28abd74346bed872b7b26666876"
+      },
+      "renders_sha256": {
+        "12": "dd69578323a33e0de96eb3c9dc278ae611467bd9f0e05d8995dc9317fe50912c",
+        "19": "a6c11ffe0760ff32faafc89ea17c7235be89d65325666c95a3de4a2eacb93e7e",
+        "28": "824ce8dbdae70d3cb491119be7d15c6961cce43ac26610a67bcbccba21ba9085"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 114,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-cap-runs/scan114/capped/original/seed_0/capped",
+      "training_input": "work/shadow-cap-runs/scan114/capped/original/input",
+      "trajectory_manifest_sha256": "3806c4544a64bb344a3b047389d822be79a51e1b25a9501eb52fb7539e44421b",
+      "training_sha256": "78c7a45a2cb0280c15696e2a4007db1c73a6cb074fc3d0eda0a0aabd3acf8e8a",
+      "checkpoint_sha256": "a94fbb415ddcaa9d2fdb77a4ce52b8d130a25fef8b66b02c626f6221885c9483",
+      "evaluation_sha256": "2afb512dc5e1d44bac052cac635e49107fd64b2067c9e0ad46d64ca1dd6acded",
+      "geometry_maps_sha256": {
+        "12": "59ff9ca4726d4d8e55f22730f9b1ba5dd38f627ffc6e3a35cdce39431d613dba",
+        "19": "a219fd51d628bef31d0c42d1685d26667dd2c5739ba79b97513a4ea9fa6323a5",
+        "28": "8b9a06555165df20e872b5021e97b62d32a1b91b6b75341463085f5e5b0e5697"
+      },
+      "renders_sha256": {
+        "12": "520f1b45d3b26c61e0f14fa06f33711f6bd476166421a0ae401e884717d07758",
+        "19": "ad0406307766cdeb7adc77d6780b25a67d9a75b796eb656462de1fc767c2a00d",
+        "28": "2515926555775d839347832519643dc991510bad2623a8a4ada6d63263ae659a"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 114,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-cap-runs/scan114/capped/original/seed_1/capped",
+      "training_input": "work/shadow-cap-runs/scan114/capped/original/input",
+      "trajectory_manifest_sha256": "3806c4544a64bb344a3b047389d822be79a51e1b25a9501eb52fb7539e44421b",
+      "training_sha256": "62df7df70bd6e31a3b2591ac9fa9ef35cf0ad4020cf786f366255b248936a3bf",
+      "checkpoint_sha256": "56dfb57d0c53ce9d201cbc17d649f78d3c8397439c343a4c8abb0e0eb0867c28",
+      "evaluation_sha256": "ee304783cfc0c60cef512d19feaf07183b9ddb0bbed8d3213bf95f1feabf5ff1",
+      "geometry_maps_sha256": {
+        "12": "6de984a6940c232682b2a1169d6af137c7bc1030a75fe3486924351677eaca57",
+        "19": "e255c5dad9cc16195e916ceb0407842c1d6d2dcd26a2a5e89bfe5683ea2da77e",
+        "28": "017f0204c8f5928a36e581460b2aa89643aec6fb482fd5753727fae1122b76cb"
+      },
+      "renders_sha256": {
+        "12": "c78d5d12a43dcdf5fbdaa72ecc933c235f7056f8eb168130a43b0d9acacff4d8",
+        "19": "d2cc604286156a076e6746c482d604ee01d94f07fff2c7ef66738557200d299d",
+        "28": "03fde9282b1c848b60c90525c6f9777dbc6b3888820bd2269fe5492e483119f7"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 114,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-cap-runs/scan114/capped/original/seed_2/capped",
+      "training_input": "work/shadow-cap-runs/scan114/capped/original/input",
+      "trajectory_manifest_sha256": "3806c4544a64bb344a3b047389d822be79a51e1b25a9501eb52fb7539e44421b",
+      "training_sha256": "ab5da7df111555a049f957290ce3408c841ac2dc25e953fbb3a0588c7ddff9ab",
+      "checkpoint_sha256": "14957d0a48b6392b9293b1cd723bc0364c02fbd7d03431bee4adeb3b6143fd5f",
+      "evaluation_sha256": "049736acc4e5b4429f295edb7c8cd44ee936bed7f31aa96bde96726dce2128a0",
+      "geometry_maps_sha256": {
+        "12": "69e10732d76ace33a5c2c4a2e48a708ea4bfa328453a83fa6f40de4e1f2312d7",
+        "19": "3d734c5299dc69d12c3db8559afb73e22624b4c8657b6cc6f48c02270e7be0e8",
+        "28": "0de6798e6116f1f5dbea16c5982f0a1230f1a6212fd7f91ba658531c448b21c4"
+      },
+      "renders_sha256": {
+        "12": "2485eb460b307099446060f93106d9ec0943ccac791e09df05c864899bf3c6a5",
+        "19": "3d28d4e77b03b7ccaced37b9e0dbfb758853372f832a4daa4a5bdc8e45714591",
+        "28": "b13be8cfc9215c13130e4af0b6c8ac1e4ff565b83d1473569690aebdeb547b26"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 118,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-cap-runs/scan118/capped/original/seed_0/capped",
+      "training_input": "work/shadow-cap-runs/scan118/capped/original/input",
+      "trajectory_manifest_sha256": "b4da4402ab4b92f6606e9f09b96223b671d4ff9280ad24b0800c0973d8e0c98c",
+      "training_sha256": "c08b85ad25bf88d3be035ea6d7c52d92785947ce0b52c745565742f8db5d258c",
+      "checkpoint_sha256": "9f9b25197e23b4cc66d37dbf24d33a868ae3ecf70d5ba67bb73f363a1d0cbc5a",
+      "evaluation_sha256": "9535df375162f478ee0617bb661910cd2c59608e74b3256e5fff16fe5bcd02cd",
+      "geometry_maps_sha256": {
+        "12": "726acd95fadbeb3fbe7e9e09afbdf6ed76178c4f36ab722a4c7dc1cd83781d99",
+        "19": "e23b7d3dfc2eda17a21ccde19b842c1a99773305d4c9b881178b991002b6500f",
+        "28": "7289291e53a762b81e443c64337028d325d97ec618208c99b1a18c559d42b75e"
+      },
+      "renders_sha256": {
+        "12": "781c720f1c656511dd816fb84852810028263df207a622663de5aa82dcdee450",
+        "19": "3226f0cc183cb2756391e591b914d6c3db7ee79ac3e99fdbe26e41ea0d12d2ee",
+        "28": "e4f3545b886d6ac5f175e41b67fe266514c56194ef48d9ba9bd83184bb8fe150"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 118,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-cap-runs/scan118/capped/original/seed_1/capped",
+      "training_input": "work/shadow-cap-runs/scan118/capped/original/input",
+      "trajectory_manifest_sha256": "b4da4402ab4b92f6606e9f09b96223b671d4ff9280ad24b0800c0973d8e0c98c",
+      "training_sha256": "df9533ddc9c0b991842b2cb1d6046b29dcd29e9f61b4f74b1949f0f82801a405",
+      "checkpoint_sha256": "0573d37f42dd8ee4db954bfd420083384bfaa77ee26303be6fb730317423d0ef",
+      "evaluation_sha256": "d11fc7f99b7041b80e6f163229df8c2b1ed90089781c644dcd2ec7e24a8d9b44",
+      "geometry_maps_sha256": {
+        "12": "c8d2bea1d9f807b066c24327ebf427027d294f498e51e2938f574f112d44ccb7",
+        "19": "ddd175776abc887e81edc82ff72d4a9dd1954ea410ebdd4694505328b1608c0e",
+        "28": "fcb39b2314f8bea3a80e118a2bcf301d49208a0fc077f5c2d48f920f06a6f07a"
+      },
+      "renders_sha256": {
+        "12": "cbf2aa5daa469fc84c62f7513426338db26533a333cfd003bab34397f4328c4a",
+        "19": "a355e4cba4144f0d1fed76855dd20f416cef4011cbed5bb031e29046db905d32",
+        "28": "9b9abff64f2e55abd2a235a87bedcec06e438ae8ee63e37cf8998290f679e8b3"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 118,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-cap-runs/scan118/capped/original/seed_2/capped",
+      "training_input": "work/shadow-cap-runs/scan118/capped/original/input",
+      "trajectory_manifest_sha256": "b4da4402ab4b92f6606e9f09b96223b671d4ff9280ad24b0800c0973d8e0c98c",
+      "training_sha256": "49cfb0532176efa69344f76217a332349235aeae0403a69450c7e7e25df951ba",
+      "checkpoint_sha256": "9378b626a56bd471f54b85902ba86a6918025d9447308492fa45f53b66744526",
+      "evaluation_sha256": "87acf0564fd58c45e406988f1c25ac5c402f212270aa717581be103d899b1dcb",
+      "geometry_maps_sha256": {
+        "12": "d9f91d0e818fccb3850c3df7d72a2e8a13f81789783dad889fd821058ca38378",
+        "19": "89a86366d0b883c9eee6192eef67a420a48037828151f0ca06449966920e69c8",
+        "28": "27f2fa3e2930e0c92f68025ebe8bb42b6bd55f64d0c49496b42e2ea6dc9ee765"
+      },
+      "renders_sha256": {
+        "12": "241a6010664d708b81704911ed0f2f6f6c97c19fdf619e3262eb12094aa68aa4",
+        "19": "dd0d845683a20f2debc3752210c5a35926d78163bb1b98d6da10c4dfdea365f6",
+        "28": "59c6373df46e520861941b72a65757ebdf9897321e45123e5de5e5f9c754e0ef"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 122,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-cap-runs/scan122/capped/original/seed_0/capped",
+      "training_input": "work/shadow-cap-runs/scan122/capped/original/input",
+      "trajectory_manifest_sha256": "baa22423c6d9726847e887c866b5ea82f1b6f605939cb2280f52dd9a3d53177a",
+      "training_sha256": "82c92fcf4b5a6115c1162503a736d06273d8d4a721deb4a531a22f0720ec54ef",
+      "checkpoint_sha256": "50c77006e397fd5ce4b8d3277dee817cd147e7a2e514da9298eccec6fdee9455",
+      "evaluation_sha256": "7d116133e908752cf4e0c46b6bcd1af43e30263a99cf192485a83c54b9f01bc9",
+      "geometry_maps_sha256": {
+        "12": "19b7af798b1505a291bb3e4df9ad2d5bd782aad8de58546f9312123494bbb88a",
+        "19": "a6a0ee12853a45d1fe530f4cc589baaa9adbc015bb6258dd7039956dafeb0cbf",
+        "28": "5dcce4ba3892780aa7a6e332cbd200dc5eb58e3f55f8c50d721474f246ef3ebd"
+      },
+      "renders_sha256": {
+        "12": "b7a665639faba91ed3633bbe45c8ead3262ebd9c572305bec3c1d9f6b25a17e3",
+        "19": "f3be30eacb495a904a43527faca009e8bc579f4f40a6f78866b4816eb9909a2e",
+        "28": "6757f0980a9bd4f85a1607cc1555934bf3ed7ce1a15bf055737dc28582769e61"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 122,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-cap-runs/scan122/capped/original/seed_1/capped",
+      "training_input": "work/shadow-cap-runs/scan122/capped/original/input",
+      "trajectory_manifest_sha256": "baa22423c6d9726847e887c866b5ea82f1b6f605939cb2280f52dd9a3d53177a",
+      "training_sha256": "54e29a62ce7a2befff5f95762fbd706a99d2590433829d3d9830ade666533de5",
+      "checkpoint_sha256": "2cf1ecfbda84afac3f810feb090662a2c07aaf31118b6de9d828dea0429c69f1",
+      "evaluation_sha256": "9f22a0b3714d8afb3d78e009710d37c461579dc0a4de0d7e25373c2e10562593",
+      "geometry_maps_sha256": {
+        "12": "cef919f3e5dfe826ca84c34fc499232360e17ef5d22a82927d6d7a89bd5f33b5",
+        "19": "969a1884a003c352617bd8f5721ff5717b77e4fb7450153e5fccb68298a6d6bb",
+        "28": "e8826dd84ec0c35391cb3350d30ea7d307fea1d10cce7b9a6f1db814d51ddc4b"
+      },
+      "renders_sha256": {
+        "12": "aed07bfbacabb39b5a5442dfdfdaa9225a78d4a5e63eb8597710fba86a82ab16",
+        "19": "a8588b6e935bd2216f67af956788348d2c6f6614e2d092ed8063a6a40a3d78f0",
+        "28": "58aa72f252210b44d3be02a29b2af8316db7304bae9beeee64562dce1bceca5d"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 122,
+      "arm": "capped",
+      "archived_label": "capped",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-cap-runs/scan122/capped/original/seed_2/capped",
+      "training_input": "work/shadow-cap-runs/scan122/capped/original/input",
+      "trajectory_manifest_sha256": "baa22423c6d9726847e887c866b5ea82f1b6f605939cb2280f52dd9a3d53177a",
+      "training_sha256": "c475dde9ce2da0d7132b6dddcd9d8c3ef01ffd99c1e9c2e21a9c1f8dd4fd2c20",
+      "checkpoint_sha256": "149308ed90be63e54bfb36a136fd26a03298ff072627d520e00b7e67ff7fb8e1",
+      "evaluation_sha256": "189f75b321409fc07530f70328bac07928b350200085616e24156c939aa63746",
+      "geometry_maps_sha256": {
+        "12": "a8c1d8e8377f16f39080ada7b916923a92181bd57aa323d8705c2c6ba11ec832",
+        "19": "e0191e09cc97da686158476dc29525d8390f9bd977e41f2c3b604f3045390a96",
+        "28": "0eaeb5b3b60ab3d9c89c198e075e8aef5042a0c18e431f7394e700287c0c5c18"
+      },
+      "renders_sha256": {
+        "12": "e5cf5889fd6f26e5d3a909c7fee9ed2b2fdab4214e0d247509f97c33bace97dc",
+        "19": "41246cfb1a14eb570d118cd9378f8107dd2fd9512809d078b5976b069a7c5460",
+        "28": "24691e3e68c0c5668e8565fd1db0ee6b107f9bba69cafca6ffcce7d80041c8dd"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 105,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan105/current/fresh/seed_3/current",
+      "training_input": "work/shadow-runs/scan105/current/input",
+      "trajectory_manifest_sha256": "1b289f74d431a708e61db29f8e0784803445be857a1dda7c97afd5753dc7fb8a",
+      "training_sha256": "88a53dc4b539d2bef7a1fb84e3bd5d97e85094a8b758324fe658ce51c7b4f46b",
+      "checkpoint_sha256": "2079ccf9e41731e1108b89faf071674d2387b91605727756c247603454dfc748",
+      "evaluation_sha256": "599e4ef4f1ce83d21015cc0033c8244be9ba849d2f0ba06f19ae804b72224dd7",
+      "geometry_maps_sha256": {
+        "12": "f15ab7d1aacdbf560da49866e5629b98cc13c1f2691a8a099091b0e547627552",
+        "19": "c82970dc05b3d218445942b65c47c36e68fef1834b8f72a0e2e5fe9aa2233a7e",
+        "28": "cec4bc279bd8a8c2273b12d46937ec743252ec1e14689267896eef19dfa8b2e1"
+      },
+      "renders_sha256": {
+        "12": "ac495cdace01de9d86e42f2d68582b77401fd20ef152801047d603efd21c7ef7",
+        "19": "a44316b8a46108750014fe9ce13951c84dcb8210198cd7f0f897f0e561e976c5",
+        "28": "b0cf95f8e0bd5fa0d2ee5e490094ca8149814a034f5965b3f4dd2dbc064ee592"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 105,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan105/current/fresh/seed_4/current",
+      "training_input": "work/shadow-runs/scan105/current/input",
+      "trajectory_manifest_sha256": "1b289f74d431a708e61db29f8e0784803445be857a1dda7c97afd5753dc7fb8a",
+      "training_sha256": "de1755257099a6399304912cf913c6023ab49f530d9c47e21b17db40a0e4c8c8",
+      "checkpoint_sha256": "985486895566edf3b0d09e3687e5c23ac22f592017769805cb183312c5d349a3",
+      "evaluation_sha256": "1356af9bc6095c3ef3420a93ad1f104ebdeb8e5309b1a918ab8a5c91859774d8",
+      "geometry_maps_sha256": {
+        "12": "afd589929d7c91eec50569ba944493e1c6f45ae7350921f6c1c5cca5e70dfa4f",
+        "19": "219ed195157d130585ca4ad8c23c8a34abcae0ab05b43e458c4275bd70e2ddf6",
+        "28": "7b319c7b298b05af782e808a34ea1510a2c28478e61cc1c4ed53b0e7dca310c6"
+      },
+      "renders_sha256": {
+        "12": "fbff19de0c2b72b57684ef199a92cb7ff8faf08f5c5234db3d9c22cf7b6718d0",
+        "19": "626c69972ef9a52200c15c1b96f8a238f19e96e2e6c2dafd8d18da91f1c8868e",
+        "28": "d44d9130cfb668c06baee03aa9f468316286ab4507e3cbb2418db664af59166a"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 105,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan105/current/fresh/seed_5/current",
+      "training_input": "work/shadow-runs/scan105/current/input",
+      "trajectory_manifest_sha256": "1b289f74d431a708e61db29f8e0784803445be857a1dda7c97afd5753dc7fb8a",
+      "training_sha256": "5c13c76dfe7941dd5816c78f7be1d286b291ef33938cf401604d3947d94130c1",
+      "checkpoint_sha256": "862a3bb8e35e1ad4eb85e3aa02e2c28b6385f97792bff38ee79bcb9c8cbb2a64",
+      "evaluation_sha256": "39ef3d8ad203924fdcc9d4081055bc532909fcd0544a50f4ba8164590b7a2021",
+      "geometry_maps_sha256": {
+        "12": "e6bab71b894e5b3130724dd7838a7cb638e191c3e77dc8b7b0b770dceca6fb72",
+        "19": "eefb483780d8f28a3408ea7bb65151942adb03bc640ab89ed96d337257bf3bcd",
+        "28": "44b9a1a916ab496cafef1b43f9175b1737aef847bf6fa6c93240f94004a02c55"
+      },
+      "renders_sha256": {
+        "12": "953a35a3982d83b911b9003987d940e74e74d8b304aa3b8e0b3c1548288ecfd7",
+        "19": "fcba504ffbf552a0918e6f2fe213fb5c41c7a1f28d309c74fdd7d9fb8a7426ec",
+        "28": "db3253240d2ac2f3c680516218e8b8fe83d0f640a8ef5ddd296babc9be4b4282"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 106,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan106/current/fresh/seed_3/current",
+      "training_input": "work/shadow-runs/scan106/current/input",
+      "trajectory_manifest_sha256": "090d74c58a5cf19326c14c3f230f50e2a8a93ccbe2a3cc453650003d77927505",
+      "training_sha256": "3ca13e38495fd9c30dfa764b1bb02128ff2cbd650fbbc0e5ab2bde599bb22c9a",
+      "checkpoint_sha256": "9f020d5e6f7f541e713bc93b686806bff74b8e108b6cebf582f1068d0e4647f1",
+      "evaluation_sha256": "7b685720c5fc596ee94136501b02a8e45be021122f21b55c0e1ff1c292c0aa60",
+      "geometry_maps_sha256": {
+        "12": "09c78b4d017b4603f5c6ad4f650d5f1a14762d9a41efb5f6d7cdf11fbea5f690",
+        "19": "8e3f8c72e14275664ab1da4ae6845ef4493d460bfad5ad18fa396d6c426aca8e",
+        "28": "3fb4ecc4ca1c109fb6bdd527c3d7c47db45ea2d827e8585e27cb9cd0088ccce6"
+      },
+      "renders_sha256": {
+        "12": "a07a58e45cad7a3e1dc70c9dab664525656cf340d5799cc5970450464d723be3",
+        "19": "1896aa2dc66615a1bc3318656d4c4e0f805f2b7c2366ee6957e46a0fcc085862",
+        "28": "d4277ef275fb6eb3e3d8ffb6cff6c63f21ab1315c4f6e294bbfa3e84f6071005"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 106,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan106/current/fresh/seed_4/current",
+      "training_input": "work/shadow-runs/scan106/current/input",
+      "trajectory_manifest_sha256": "090d74c58a5cf19326c14c3f230f50e2a8a93ccbe2a3cc453650003d77927505",
+      "training_sha256": "e6130ef47cba670fd9461db7121437484ab7f250e778118756bbcf256aae75b0",
+      "checkpoint_sha256": "cecb4bf2e34a39b7ce7088aeb915d50f7bd32eec12bdac698746b0ef83df07ad",
+      "evaluation_sha256": "01ff6482f5e162be3da41f413a8fbcf0feb229067758780c478e2129062952f2",
+      "geometry_maps_sha256": {
+        "12": "434fa0a07d94a1c00919ac97bc64ac14b74ede452a464f9d7b831d6e91e2c2d0",
+        "19": "c569fe2e5357092430d62e647cc508fc99fe7ef1a8108465c8982650846dfc93",
+        "28": "5a50aacb1b24ec86fb30361dc095e6368c587094cfaecb1f9f8ce082043d0b77"
+      },
+      "renders_sha256": {
+        "12": "6daa52d9810c8f580c55e1d4e913657acde744146dbae491d08e13b9a2de11e1",
+        "19": "43134e7aaeb48af2a76b074a6ea7977b49c621af0ecabdb2b524da999d6dcf34",
+        "28": "0ae01c00436fc676c67ec7dd5720d6e8a3371fe580d27ede20b4bca15b14c2fe"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 106,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan106/current/fresh/seed_5/current",
+      "training_input": "work/shadow-runs/scan106/current/input",
+      "trajectory_manifest_sha256": "090d74c58a5cf19326c14c3f230f50e2a8a93ccbe2a3cc453650003d77927505",
+      "training_sha256": "d702e8fa4c23e08b3b1216e656990c1e97bd787a64f6bb686199cb8ba6fdf819",
+      "checkpoint_sha256": "0cebc9cc6a56503e833d916ae796497565977915d4919b5cd4ed943f7d16776b",
+      "evaluation_sha256": "d243d4491853a03b55f5f556af04ea05e0a4b27c126577e4afa4c6f1003eac36",
+      "geometry_maps_sha256": {
+        "12": "4e60acae6d93fcb6d983022dd4f8cac896ac6aa0d4891a8589eb3d55f26283b4",
+        "19": "1778eb91bbb950c05cecc55be9f0c2e12ee613a56f12e9fd2d955596c1c84764",
+        "28": "3d7acaa99f32adc2706c1e30706ee36a5aef2c874a5f1e7014ee3c32c197f25f"
+      },
+      "renders_sha256": {
+        "12": "2fce8d77be5596157de45fa995dd7a49c4591451aa14d657f3066863b93ce4b9",
+        "19": "7e599f0e6611bcfedbb2735994c4bf821990b53cc62f99675e6192dcf573c6de",
+        "28": "34ade1907076030be158b33eff5544019a58525b8d40532e0bbcf2e9f4ebe192"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 110,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan110/current/fresh/seed_3/current",
+      "training_input": "work/shadow-runs/scan110/current/input",
+      "trajectory_manifest_sha256": "0d579673f305b30f77542fac09187103a60ace89e477ec2aaf3afa6ef4d48566",
+      "training_sha256": "ecec0d076c0a2e62c0086d294e21ac8f8d4370012b8bf7e843349aca72195e37",
+      "checkpoint_sha256": "013f14a97c127afa99c49fa1c2b12d4d33e2ced2e0bd1f7660f1964d9719a04c",
+      "evaluation_sha256": "44d321b543402e98fcf726562ad096145a322da76cd5db047747bb7e67cd8a9a",
+      "geometry_maps_sha256": {
+        "12": "f9fcf6eb6534170a0df921db9193b90bd7ead195f5b139cd449aebff3cdeff10",
+        "19": "4ac3ae38793f0042db3e180dadf0d9823d16dc968b0351c34d5b0e7eb3940bd4",
+        "28": "d8c7569efbb83985773f76c6a9133633845e13ca336cb0511c410275f7d34d27"
+      },
+      "renders_sha256": {
+        "12": "b41cbe8cf07912281432f26a69f19edcdba7b99130ba46016eaff86106de0d20",
+        "19": "7cb6b5b784b9fbf8beca3cb6014fd2e417cd4411c696d9595e1a12cb28b14d21",
+        "28": "b953b74ce869c8dfbd6a0144fd7198eb3134b9c500f89aa0f0d911bc92adae24"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 110,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan110/current/fresh/seed_4/current",
+      "training_input": "work/shadow-runs/scan110/current/input",
+      "trajectory_manifest_sha256": "0d579673f305b30f77542fac09187103a60ace89e477ec2aaf3afa6ef4d48566",
+      "training_sha256": "08614df398318eb6152482e61ae528086bc807e57109e8cfaf7e492945119c0f",
+      "checkpoint_sha256": "5c3961f43d63d181aed34ff627e6b9ed8c50aee66517e7639bc4c1dfdbccf8d6",
+      "evaluation_sha256": "a3e52446e0c14985625e78a2b1858775d414abcfb13604725d6b063fa091e78c",
+      "geometry_maps_sha256": {
+        "12": "019a125d4ca69727c1d1e49622e59c46ed4f9d68c948292f64689202389d8376",
+        "19": "48d26eba4cbdec69ad1d2120ed8a0018e95d3d0bb8eb74882c3eeb2581aada8c",
+        "28": "15b8eed7acb5255c6035873d22218b9771e682b133939998bcc7a0c50cc3c953"
+      },
+      "renders_sha256": {
+        "12": "b3724a8073b48e3ef611281bdc55b4e6d4944669d2573150a593afee5ab72224",
+        "19": "0d827717c3cb40e0340d46cc9d20590b9e50f0ed49bf26bc1e9f07933532ed10",
+        "28": "d9c9b650f57d4e74c6ccced2438fc02a28b2f52aa5b78def052542ed7367fc62"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 110,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan110/current/fresh/seed_5/current",
+      "training_input": "work/shadow-runs/scan110/current/input",
+      "trajectory_manifest_sha256": "0d579673f305b30f77542fac09187103a60ace89e477ec2aaf3afa6ef4d48566",
+      "training_sha256": "0420fbb1eabd929ee156e9a6d388a1ce439bdffcd807353acaea4d4399af9cbf",
+      "checkpoint_sha256": "10ad017e4f918205c368485b6f2b4876ed71dfa297b304a25af6d8e4092253f1",
+      "evaluation_sha256": "f046890f98b8a5e3bb0c7d6c5a4ad40b331733f140a710a4887d8e60569bac61",
+      "geometry_maps_sha256": {
+        "12": "e2f3d6fd964b1c37696fe724ccff641017b2cdd803a033576215cdbee41d66ca",
+        "19": "c22e1be9a1570518ea69a2cd554abe7493e2d234c68b880c29c8c4f3bc814b06",
+        "28": "7616001105c18df78d64f4152ec59b4d5dbb47dc5400cdd54409cf0cc53b25a8"
+      },
+      "renders_sha256": {
+        "12": "a15a213bf87c370df6bb4bebe6fb2029c8a3966eaa67949b45905469aaa3f696",
+        "19": "314e1084990397ada7ba0d302f40dd7ac140c6f2cc4ae55fd3ec2dbb17294e82",
+        "28": "a0db5443a5a59e4b5d5f6a673523e4ec38c3f58edadd2bc1f244fd77d2b16224"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 114,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan114/current/fresh/seed_3/current",
+      "training_input": "work/shadow-runs/scan114/current/input",
+      "trajectory_manifest_sha256": "49590d24b7c42c933bd35524d260c3adf502289470ecb06dd0a582caec9d9d47",
+      "training_sha256": "55228bd1514efa27451b7fd94b765d74fbd42397cc221b71fe5be0d48d654d7f",
+      "checkpoint_sha256": "c9bf016f991af5f41a3aebe5b1b35d09daf84debc66846aaf2985a48dbf93fa5",
+      "evaluation_sha256": "e1bccac9e6239ae6c8eadbd80a257080557e47d7031552bf5f5fdf2bd56fff4c",
+      "geometry_maps_sha256": {
+        "12": "a963f4376582677b244a0c21a46031bb1daf8273029033ca26cc8c20c6e25ff7",
+        "19": "8ab74d9bce2ae6b7a78d1df76a1f0e3bc439c50465948ec44f4840614deb3d07",
+        "28": "ba9bee0305bb78d682bd608ba75185e0a8c71e4f0c2d26363f4719a44929202b"
+      },
+      "renders_sha256": {
+        "12": "2ee7be755d877364c27d2b1f057ff6521c7b087c9f05f7175d379c28d09a52f6",
+        "19": "ce444c7acb2ccd366241d63e9c9dcafa1ff7dc9dfa9c47872e6e1a3906cce966",
+        "28": "7f72ca526a1eca51aa001b21d3cbe36678f329e2dba26717e601cc05c1f87f8d"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 114,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan114/current/fresh/seed_4/current",
+      "training_input": "work/shadow-runs/scan114/current/input",
+      "trajectory_manifest_sha256": "49590d24b7c42c933bd35524d260c3adf502289470ecb06dd0a582caec9d9d47",
+      "training_sha256": "ed959a8474100b6eb0ef539e4ac99c045e41db18611f7086fdb115f6aac75939",
+      "checkpoint_sha256": "ac7390826857ab082e93b8d101f5f5dfce48d62f65f7feed3ebe8844caa2c6ac",
+      "evaluation_sha256": "040717a48b0884519e613ef7975cb3c31c8d001447f8c0993ebbbc4d6c90196f",
+      "geometry_maps_sha256": {
+        "12": "f5006809108781fad034f75c2fe1d809023acd0993a97a416a5971d60f97e7cc",
+        "19": "65188d343c7de339c7e3f091cade8b621666926fd7ab6e2f4de13d0c8b868d72",
+        "28": "0bd0bd3e441a649273f3a0be54a780635e25b679430ea94360d46e7f5ade85b7"
+      },
+      "renders_sha256": {
+        "12": "b3b0423cd1a35c635e049e203bc3dd73d7e84215a57d61823ea18d20ea76db9d",
+        "19": "e7eedf3730fc34afef3480e0c98e06f679d53b6a2dd33fb82ae208914df4350c",
+        "28": "0ad13cf7e8c6917e886bd5c1d706dc44b4567c0bf6b90feccc08ddda8d5adc7e"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 114,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan114/current/fresh/seed_5/current",
+      "training_input": "work/shadow-runs/scan114/current/input",
+      "trajectory_manifest_sha256": "49590d24b7c42c933bd35524d260c3adf502289470ecb06dd0a582caec9d9d47",
+      "training_sha256": "3a7a235212771bed4aa3dcb4efdbfefb5887295555dc51060d663fcbb66d6b2a",
+      "checkpoint_sha256": "9159f53d9f7cc0892650e2a1c97390bc7dc9ce7f4c5aeab54704ea32fb763101",
+      "evaluation_sha256": "35dc09fb05abe771bce4ab8a52ddea8fa7f11aa71172b23ac4fe8329532644cd",
+      "geometry_maps_sha256": {
+        "12": "222f82b313934d3b5d949b9e0f26a06e9f7b348834b61ea053c8d806ab23d6f8",
+        "19": "e0dcf4d1988ab29a4f5aaf34908500ea1340cf489fc83495d971cb2c7719ce27",
+        "28": "030ceac222d6b8664b353e6a5cac46993cfd32562447958dddab7d6ee097264d"
+      },
+      "renders_sha256": {
+        "12": "117bc4cd6c3a53b98319447c10ac642cc8b3d7bda6841337ba5d4d08c448aa38",
+        "19": "d0e01034530e3d51b331afad34565ae6f9b6401e2ca79478977715cd3ea89423",
+        "28": "78f3899c68b0b3e8d84a52e897734880c00305105f1a8eec7226877539be0f3e"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 118,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan118/current/fresh/seed_3/current",
+      "training_input": "work/shadow-runs/scan118/current/input",
+      "trajectory_manifest_sha256": "d80e607409a725c7a5bc3983cac6529adfe850e00a0a14a1f653eec40964f971",
+      "training_sha256": "02133d590ed2a02906e93816418a7725c71f51d09b434fbb1d518068a0724070",
+      "checkpoint_sha256": "df9eb31d5f3fbc838bfad4d2ea554bb46a455d70518ff558de997ad7e1a3d9c0",
+      "evaluation_sha256": "302597b804c8fdfd5ea46d89cf6aa0870f3ca26b463eb8ced7e215462b22edc0",
+      "geometry_maps_sha256": {
+        "12": "4ec7f889ab86f614eed4eced9dc5bdba13d4ccf91a691e3d42eef0812c7b2e43",
+        "19": "ff0fa74a4066f36bdcb7f042c0985d8e9a48e94d5d0efa26e2732aaee3467eb0",
+        "28": "7e6a79bc9c4df66a15a41b940b0860393acbd40097ba7424f582ab11b00c843c"
+      },
+      "renders_sha256": {
+        "12": "2885316e47a4431987c492dcc1f918430913034a5b688789ef3de409908c7554",
+        "19": "882a76b3a220d4597048a6282f180e0d570a36d3eff2fab545ce100de7b4c5a2",
+        "28": "1ed3bc632f13cd5b2d5d7257f0959b57696ce68cbff32bf3e068d6d1adc3b222"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 118,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan118/current/fresh/seed_4/current",
+      "training_input": "work/shadow-runs/scan118/current/input",
+      "trajectory_manifest_sha256": "d80e607409a725c7a5bc3983cac6529adfe850e00a0a14a1f653eec40964f971",
+      "training_sha256": "f0527a5403d9349219cf6aa98b87b5ab0526afaea39198ad9399500fd902b8d8",
+      "checkpoint_sha256": "ef77c0bd4a0dfecf2667d868e1ffa1201b5bd1ea863bbc97bc416cb69626b9f0",
+      "evaluation_sha256": "67ed9fcc7b8373448a02bcedc15b2d73ab8ea0a2c3c80b0e64b73ddd4d55d9a6",
+      "geometry_maps_sha256": {
+        "12": "b64f3d160d30edbd19acf142985eacd7052298f29036b189293b7fe023b236e0",
+        "19": "2b28969b303aa8c3d1f84258178a6c4bbef36717cceffab98874642372118dcd",
+        "28": "bd0cd984e80019fb3fda55ca7234b3eb172d55acc5529dfe40bea86d5a845666"
+      },
+      "renders_sha256": {
+        "12": "d40ee760dc342dacfe641660d55757bc9a0d7eae9bc5ca1043d18ba55e77f3ca",
+        "19": "191c4729af9a690b5edacd83955ce1af42c0debe180a5104e4cfd9b4cc48e102",
+        "28": "1ab3795147dc68332e21bd8a110ef55c97945941d041a78b3bcd41fad2914b0d"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 118,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan118/current/fresh/seed_5/current",
+      "training_input": "work/shadow-runs/scan118/current/input",
+      "trajectory_manifest_sha256": "d80e607409a725c7a5bc3983cac6529adfe850e00a0a14a1f653eec40964f971",
+      "training_sha256": "1ce563a0eaa0f7fca22d906df9e92d177dca00f470fd8be18990efe308dc66d3",
+      "checkpoint_sha256": "c94d5a45d8cf63a611b837aa30cb1eaab6f57a8c3145c8196b5520b901cac819",
+      "evaluation_sha256": "de7286d5281f2a19ae74e0fc6d1d0cdb6493a5597fbcc053dbb2c356fadb1d3e",
+      "geometry_maps_sha256": {
+        "12": "36ae14bc1de086043bfce82c0994054bca695a84eeae060bc067c4abc4ada6de",
+        "19": "f091404a53ff471e3688487c4d2734df0c02c48c3fb7c1fe85039e18b325ec18",
+        "28": "01b82fd8c4defccc495a223c7970816ab98203f24d11c096ecf30540266b43d5"
+      },
+      "renders_sha256": {
+        "12": "dd65d51eef9ec662f074f0c5dee521e322351213e1ec39478c6bf704a4c91e4a",
+        "19": "6a611c5cd402b2be8b1c594b5b163bc8f38bf0ef7457b593ee78b09eedaa382e",
+        "28": "707d183fdfe17fa16e7dfc89fa1f29f18c2dd9c7dc5d6baadb46b7464c187bfe"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 122,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan122/current/fresh/seed_3/current",
+      "training_input": "work/shadow-runs/scan122/current/input",
+      "trajectory_manifest_sha256": "a753813095a68a02ab422ff2215081fd798099a055f761540db4e2973c7002ba",
+      "training_sha256": "b4cdaf60ee0b31936b552c40af5c5977a5897fe08e03d087bee4411ed6fa2f3b",
+      "checkpoint_sha256": "d292dea2c385f315319d00eb9cbf9669226b85a4d5c88f39b8e2a83356ce3a30",
+      "evaluation_sha256": "945079444e0a1f208924ad8889b13c3fb27ceacfc5ee58a1152a07810c04709d",
+      "geometry_maps_sha256": {
+        "12": "69223e5c4b086b659c4b7d41043f2f8c313fb6a1abca335fedf030013fa518e8",
+        "19": "672248569ac60410007236377c4b711a6bc4d715d243324d27079fbbff912578",
+        "28": "f7e9416ef7850964a58b853b96696b7f6b9a4da2ba40499ecdc29679686c6231"
+      },
+      "renders_sha256": {
+        "12": "d181175564be76e224c9906aef5148cfcf62812cfc1a8f351047524fd819e64e",
+        "19": "eb7b53abfa922e214fe0d419a5d5427e36c47bee22fd68aac8c0094316fcb341",
+        "28": "848420d9eecc124e3ff855096771057de6512b3b5a420c42c748776e1c214633"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 122,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan122/current/fresh/seed_4/current",
+      "training_input": "work/shadow-runs/scan122/current/input",
+      "trajectory_manifest_sha256": "a753813095a68a02ab422ff2215081fd798099a055f761540db4e2973c7002ba",
+      "training_sha256": "60358362b8796773c42d8c930d22d8a5b6995b8692c932173f3f7fb2d244bb1d",
+      "checkpoint_sha256": "21432f52a6ea3643f966ed06362d0e27089abd8270c097d1811ccc5ddad936a9",
+      "evaluation_sha256": "32622d6f17e068253e25d737bfb817b368644bbb925591f039491f82f84f40ec",
+      "geometry_maps_sha256": {
+        "12": "32ad5fecb5e962587fc705e34fe25e827d7a8b1e6ff0ea1d666ee95471957810",
+        "19": "09287681c14cc1a32e0797973bc2954577c612c92994ed1b3d4fd7ef4dcee293",
+        "28": "67451e4515105ce15396387c030b4462c3f6aa79fbeeb36319deef9190b79228"
+      },
+      "renders_sha256": {
+        "12": "2eaf9c3f5f955c0aaa45fee6257d43d0a663c46cc75225a98891997b3972e880",
+        "19": "2ab7afa239d93b51139908ae07e39cb27acda63be21524e39ec6cc54e20366d4",
+        "28": "e7069ed070b95fb28d44ba3289ec3ef4c9fbecf726cde988134df5368d8a1664"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 122,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan122/current/fresh/seed_5/current",
+      "training_input": "work/shadow-runs/scan122/current/input",
+      "trajectory_manifest_sha256": "a753813095a68a02ab422ff2215081fd798099a055f761540db4e2973c7002ba",
+      "training_sha256": "2c353b4bb4d700a1a674858914ba4b9d316c9ada02b71c2d8f6d00e02287e84a",
+      "checkpoint_sha256": "f402b36cf5b53dc3fadf935d1caa160466b1dfb25d7d4c2b752bfbcb3a237e41",
+      "evaluation_sha256": "d07b1d31bcee82acdcaf7973264d6dd85892b3427d7ac3d8b0788153721c76b4",
+      "geometry_maps_sha256": {
+        "12": "f2bed8f849610852b3f6a0391f20ea0cacf76a3b8941443f2fc13d870afee5d0",
+        "19": "2afff1a505dfff56298fb73e136f1d0c972b02398a09b4c2d9826570b756a5e9",
+        "28": "7019243a01fa5fedb03f5ff151af4d89bf4c1e545e3d9970de63a14aadfd80d7"
+      },
+      "renders_sha256": {
+        "12": "a18088154073f373c6163c8e49d33a5b1cb43fab6f9b1d2d0300b00a8da67279",
+        "19": "44e6a13f7160b125db26ca983c18d40ae4d53769e3a9416e6cce0297233add38",
+        "28": "08c0adb936bdaf973e2f4048e410eb0e5cb8078b005f263c73b0ad35d383da07"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 105,
+      "arm": "repeat",
+      "archived_label": "repeat",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan105/repeat/fresh/seed_3/repeat",
+      "training_input": "work/shadow-runs/scan105/direct_two/input",
+      "trajectory_manifest_sha256": "fe4b0a463f18627bb4a4d5e7b8e43435bdea8ae844f9da1ee8f26ddde0088c39",
+      "training_sha256": "77de96e9e91bbf2b1e57dd539acf0ce4256644e70e2d351b37c8ab9b51055caa",
+      "checkpoint_sha256": "a934ce1872be803a4679b5ef559a5f258c5ef6105568345451334a0328a16a92",
+      "evaluation_sha256": "086dc37a831e5b6b6ab1d538adaa49ff57a5323f8b62d274e0c0260283c255c9",
+      "geometry_maps_sha256": {
+        "12": "79c1b603baa81cec479bfa17e0c1c082a788c3dd221da8065f6b255a03aeb88d",
+        "19": "6f1ee2c4533a0ddc632c3bbc7b16f62a395464a9fcfee9606d1ffb94ebdd61e4",
+        "28": "0a143adc6bef723bf0ecb7ad61f1828af0ede7d1f70feef2e2f0b60a2d9ac9a2"
+      },
+      "renders_sha256": {
+        "12": "f7cfc75003a5d64dba854c9659327947c722ac1078db13962811da552e9db649",
+        "19": "55f36d4d9d8f6815b6f34a21be7bd78dbf159cc411a8ac9147cb1da80b955059",
+        "28": "f2d21751e1ab8944c3755e09553945dcc322d68187cfdae10e8ac4fa7b74354f"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 105,
+      "arm": "repeat",
+      "archived_label": "repeat",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan105/repeat/fresh/seed_4/repeat",
+      "training_input": "work/shadow-runs/scan105/direct_two/input",
+      "trajectory_manifest_sha256": "fe4b0a463f18627bb4a4d5e7b8e43435bdea8ae844f9da1ee8f26ddde0088c39",
+      "training_sha256": "c9d6d26a9c4ca3486e9d9ea51934f9b2d96e01c7dfc02740645f4f99c0f7d50b",
+      "checkpoint_sha256": "3d1072e7d10eaaf09fc050fffab7ca80eade13c77c40ccfc74da5e69e599ac3f",
+      "evaluation_sha256": "94b0fae568427b561258d18bbebfa1f085f3699c12d9ad04d6f4eaa7f0636001",
+      "geometry_maps_sha256": {
+        "12": "7171d06f4f3a419e0fcf5ff18fd60fa67c0c5a4c97e2cbb069b9aa71a7ce4e3f",
+        "19": "8fe45f3fafafac48a34270df38559383b9947e386d5fd7a1e70b0a930a96ca09",
+        "28": "f2aa97505f003474b256d7ff3f2484e1749c8a6cd9e58a5bd48108c60fc1c7de"
+      },
+      "renders_sha256": {
+        "12": "38397c844e02e225756aaf188468dcf4358d98f0665889fdaf2ac8bb26b770ee",
+        "19": "3dfa3872f624ac5dc2a8faf15c15bbd111b6343e200b175b327ad5819494cf15",
+        "28": "93d3aba5bc90448defb4a82fe0c5435c9e01ffa10e1aa6be7ba191ee8c523727"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 105,
+      "arm": "repeat",
+      "archived_label": "repeat",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan105/repeat/fresh/seed_5/repeat",
+      "training_input": "work/shadow-runs/scan105/direct_two/input",
+      "trajectory_manifest_sha256": "fe4b0a463f18627bb4a4d5e7b8e43435bdea8ae844f9da1ee8f26ddde0088c39",
+      "training_sha256": "6408864440a9c47fd7e69a8b4b21cc8b71f3aa74e269d59b1a76b399b38de1ae",
+      "checkpoint_sha256": "193e1fd0f32951a2eba73490f8b886684abc971420359fefbb3bb39e1fb37e19",
+      "evaluation_sha256": "732dc3a525bf503daac98a2df874198e74e9f1e7fc3d3ccda94a149632df064e",
+      "geometry_maps_sha256": {
+        "12": "b1b4041901b5fc46cf62cea3c87c47caafe27e64dd2e0fc96b62201cf165ad5a",
+        "19": "cf4f0cb85cb03cf906d030bcca5c5b22395c3712a6c48e0194335ab3b0983d16",
+        "28": "7bf170357e187813656a577edf86b23fdffc75f9d44d019c95bf30f6c8a9a2ef"
+      },
+      "renders_sha256": {
+        "12": "ea4d3a76b8d2351e5eb278b80e663b7cdb02ab3ae0c7c5cd3f1cc6d23262058f",
+        "19": "74937f5d1fe490c8f35c46fedf40a5401a1f1d199c4fe20d0bb9cce15be06e28",
+        "28": "a2020b5117ebc33e83569343529e4b47135e2886da0c224ff2edc8bf2737db21"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 122,
+      "arm": "repeat",
+      "archived_label": "repeat",
+      "group": "fresh",
+      "seed": 3,
+      "folder": "work/shadow-cap-runs/scan122/repeat/fresh/seed_3/repeat",
+      "training_input": "work/shadow-runs/scan122/direct_two/input",
+      "trajectory_manifest_sha256": "3bde603230ca5f3c75914ad1eefd73ef48510c88fb8ecc9541c4e21eb6a0a5b9",
+      "training_sha256": "2b27e7df6a331032d38fc74f592aee37c1755ea7e4601a03d5a0bd5091ac8f48",
+      "checkpoint_sha256": "5c18e779c536e7f1c7d002338ce5a5dcd686e7073de00c31051de6130b20f950",
+      "evaluation_sha256": "fc89a20ee1631a0d78e0d252a68ca21a206caa6455d547eef7789b6df5cd7d82",
+      "geometry_maps_sha256": {
+        "12": "d3e454eabd7445817c4be5cc5aede79a211dc50e0f8b21c58af7a7e64a5e3e16",
+        "19": "6d7f2234bee3d7dd5024b2f8ef44f1f53af90c7f5f553172ad9736a04bf1cb69",
+        "28": "2aafb6355f3b7a27feb598d2f9686e17dd627b55bf5fc593df57d019d4d62e86"
+      },
+      "renders_sha256": {
+        "12": "9e344f4320d6294ef0f337f99a693e9cef2b2c551895c0533c4604f0c763889d",
+        "19": "6a594411f8b0a1c13a763a51eb23b54b785e8b71f2d3599ffeac16b4a27f7b28",
+        "28": "dae58911ced9651116e5a8da5f1ce26d9b132575b27dbe7968ae0b2bf2379dc6"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 122,
+      "arm": "repeat",
+      "archived_label": "repeat",
+      "group": "fresh",
+      "seed": 4,
+      "folder": "work/shadow-cap-runs/scan122/repeat/fresh/seed_4/repeat",
+      "training_input": "work/shadow-runs/scan122/direct_two/input",
+      "trajectory_manifest_sha256": "3bde603230ca5f3c75914ad1eefd73ef48510c88fb8ecc9541c4e21eb6a0a5b9",
+      "training_sha256": "f5d44b0808184f08f41ce32479718226ab3c3bc1647e9c393f731d46985c421f",
+      "checkpoint_sha256": "470780da6e3b43338e7c1ad886c0cc222176bd74b564e3d2030fc75e60311fbf",
+      "evaluation_sha256": "35ef48c202e4b1e1ba61ce7a36ac1279d56224c660c6489006f7965bf1ae2c23",
+      "geometry_maps_sha256": {
+        "12": "31f2534d8857300299d42a873eb861f6b8eb76a2d87a94fde3c4ce554541d506",
+        "19": "1a805b4bd77895b71b8a526960730a4a6890eb93d8b9e3615238cd7090328265",
+        "28": "3e315b19a388c8b65fafdf60a908336e583185c12c486de5b2b97b06ca33f524"
+      },
+      "renders_sha256": {
+        "12": "16b9deebfb29f8a59effe189f2fd1bb0309351a28483ff9e46f50ba4cbb8c1d5",
+        "19": "7497a31bb9c0e18dee18eb6b446f2cacd8f1c87e7cefb0eae44df7599d65105f",
+        "28": "2a7bd3f9845deb617fa62aeb96345f5c4c480c58112ebb6a885caaaeccc6b4b5"
+      }
+    },
+    {
+      "origin": "new",
+      "scene": 122,
+      "arm": "repeat",
+      "archived_label": "repeat",
+      "group": "fresh",
+      "seed": 5,
+      "folder": "work/shadow-cap-runs/scan122/repeat/fresh/seed_5/repeat",
+      "training_input": "work/shadow-runs/scan122/direct_two/input",
+      "trajectory_manifest_sha256": "3bde603230ca5f3c75914ad1eefd73ef48510c88fb8ecc9541c4e21eb6a0a5b9",
+      "training_sha256": "f7e996b6d32ef0a9786e60401c8c40c78e50e24ae4adb839861f6cf5a6eceb51",
+      "checkpoint_sha256": "c3a251c9d41686a8e13ebee266c6efa6750653e86fa7c3f316dd412e43d7806f",
+      "evaluation_sha256": "ee4b2d0b49107d17a7ad1c301075bcfba6f58c293c90358c0efabffa968bddd1",
+      "geometry_maps_sha256": {
+        "12": "35b30d6195065ba959c2969379bdb117ee8ce489edacc9c703b12752d58ff726",
+        "19": "62b5c18bdbc1094753afdaba360540f8ff25a3b2dcfb9f1c604929a0bae121d2",
+        "28": "cdcd5face499c9f02d8075af84528bd10a089648426f6abf5cc6bffb726447bb"
+      },
+      "renders_sha256": {
+        "12": "9408afa1261f4026837e341be32af5382bdc107bbf62c874327120cd753b8b3c",
+        "19": "e83b67a83665291635418939371c03840a9b05e38e690e2fbe832d86725edbe0",
+        "28": "7a862c48b8a6779aa852249cebaeb07003d7a4dbd424ee4f40c8b9089dd82b61"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 105,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-runs/scan105/direct_two/seed_0/direct_two",
+      "training_input": "work/shadow-runs/scan105/direct_two/input",
+      "trajectory_manifest_sha256": "2643c26d9c1cbd31e24ed467275de00bf3e28fead3f8f18e1f473522e1f5dfd0",
+      "training_sha256": "74d1d9354b6d8777175c851ad8d6eab0eb1306e8c5fa74e046de9cd03697ea04",
+      "checkpoint_sha256": "4ca2354613f8e82486ce61d87318500400ca13cf0de88d0923d8bb62b74299cf",
+      "evaluation_sha256": "2f5056be951c5d10234e6fb5226a3d0088f34cb64f18af88dcc56e4db8eef031",
+      "geometry_maps_sha256": {
+        "12": "353cfe8fa815161da2fed9a9558671bdac75659d2c3d33ee7e20ea5438aef9a2",
+        "19": "6a84869c547680921bcc2e9d3ac972c1b641b6d9ef4155e72a9b5e3b8b1f5e78",
+        "28": "9762e4c10d6e405151d9c7aa34203fb975eb903048d910cdb73a7ff87b149a3c"
+      },
+      "renders_sha256": {
+        "12": "900c5d0091ffd4d75c58f1bc2bbd3eadb8cae5212a13e77132cbf33ddbd81f50",
+        "19": "c85c14086e4d91b6f92f4b8f19e9bea8adb466ea12e4d361ba0cf7b40e8b3cd7",
+        "28": "d8a44ba29ca423e074c426b6245241f4716300323518bdd6035ac8e02516102c"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 105,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-runs/scan105/direct_two/seed_1/direct_two",
+      "training_input": "work/shadow-runs/scan105/direct_two/input",
+      "trajectory_manifest_sha256": "2643c26d9c1cbd31e24ed467275de00bf3e28fead3f8f18e1f473522e1f5dfd0",
+      "training_sha256": "9b4715e5670105f35d99a90a20ad7120334572397dc97004cc3df50621dd24c1",
+      "checkpoint_sha256": "a791bfc71d7f0e0ef2548ea3f9795450b7f03da90ea07202279a77a70fab2a70",
+      "evaluation_sha256": "65a5600f35b6c091b40abd433b6ec10e7b2e036b28e2c171052434a0f2fbe3a0",
+      "geometry_maps_sha256": {
+        "12": "581be09de08878c49c49af01470730aefb5c027e00636430c702894b0abf82e6",
+        "19": "1bb2876efc9a777706ec67268c4ed7d8e417cd66c986462c8a2a214b14dc1db1",
+        "28": "90c6e825d920d0a72da215d76bd5f32c0830369a5a0e5ee18df5efc9210b9879"
+      },
+      "renders_sha256": {
+        "12": "0ca2c41137d34c78f53c8ffa8ca84b22c0705cd29473f96d629c2e3191e5b383",
+        "19": "fa996800b2115e23e07aeb3fdf2f079dbbc0d417ac88b73816cae5c4e35f59a9",
+        "28": "635079eb6baaddd437755e6a4c54091dde3b3f29df70ebf9c151493a2267c3b5"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 105,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-runs/scan105/direct_two/seed_2/direct_two",
+      "training_input": "work/shadow-runs/scan105/direct_two/input",
+      "trajectory_manifest_sha256": "2643c26d9c1cbd31e24ed467275de00bf3e28fead3f8f18e1f473522e1f5dfd0",
+      "training_sha256": "acd2cf9d9e746ae6204589c567c376709412fc3ae47b38f0875c451b7fb91a6e",
+      "checkpoint_sha256": "e95a9eea60b4ae3291359046d437d6f55156ba9947c72ce9fb49dd20f078c9d1",
+      "evaluation_sha256": "e99bb1559ea3562f6cba0d856c9ac972d95fd67dee242e017096fee67939e7be",
+      "geometry_maps_sha256": {
+        "12": "7c897d9a4e050b72b05a7f413a36d73abe5d014d5dd8832f81a4a9da0d88328e",
+        "19": "de25b49bb9a8ea1049da77d83a49b9aa53db7454c47053490c490d011404632c",
+        "28": "ce038ee20420804d5115f7f4881b68a648c5a35646978caf99b606be935355ca"
+      },
+      "renders_sha256": {
+        "12": "037cc2644860cd5415557769b1aa5de31995b1c41f2213c908666ba0fb3389a9",
+        "19": "eac95bc6dc13db0f0fdd78ac829fd0356e4ed8a5926e5857e63d3364bc4eada7",
+        "28": "80f57e9e2664a261b2661dac7a1e5e1a1f7ccc8e943663fa7d3a6ab0260b5dd0"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 105,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-runs/scan105/current/seed_0/current",
+      "training_input": "work/shadow-runs/scan105/current/input",
+      "trajectory_manifest_sha256": "84e3d890fe7050aa8ee8bcd7d3ce0d742ac6bc7861568e329933f3db25662a0a",
+      "training_sha256": "68646ea93860186f5f8e9ead338d2fcfd017d00f8669930c5bcf9003bac7e1c0",
+      "checkpoint_sha256": "119d44eb07f9c587e8f8d65f10a20d932b38b9cff98ec19d64c1755055e51dec",
+      "evaluation_sha256": "2e829d3d44beeb42c61cb9c57a61c33bbdc8e0235527a16505a5a4366794c69b",
+      "geometry_maps_sha256": {
+        "12": "1b0af7670264e95d11fb49213bd5b7e2a3ad0e1f16b667920d0f388f3b9bc514",
+        "19": "ebfc8ccdc65fc754f76a5196308b7637cdc363b93b22c4e11b3d192270cb55f4",
+        "28": "ab6dfe9c1fbdf1eb99b344ecefae4a24087ece93abfc7afe9d9f438551671d12"
+      },
+      "renders_sha256": {
+        "12": "df20dc08c2f078a94027d81396dce21ae6150b0044121bfb6d24735812554868",
+        "19": "66576a90ee8245e109aa045344822ebda841ca8ed3c4588619578dc940c5519d",
+        "28": "61fc3e0fa1dc4025f2af7d1e62763f7bed3226e3235b16a023caaf12bdc729dd"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 105,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-runs/scan105/current/seed_1/current",
+      "training_input": "work/shadow-runs/scan105/current/input",
+      "trajectory_manifest_sha256": "84e3d890fe7050aa8ee8bcd7d3ce0d742ac6bc7861568e329933f3db25662a0a",
+      "training_sha256": "e794e988a73480ad162d153ffbcab20d046da50dcaaa03fe6b39961fd13c1863",
+      "checkpoint_sha256": "bcaeace9b7b37c6a8571b97c58c3c8a2f34fd3e1f0feb35658a65df0ade65af0",
+      "evaluation_sha256": "9a120fdd4fe8969d8f3cb7d418de4d9165c425a30f4f2fa4d5d130a57dc2e8c7",
+      "geometry_maps_sha256": {
+        "12": "5cb8da01c106ba5a9e73d6004deab74848d4130e4ace1d2b952464f70dd23a58",
+        "19": "bf5adc0d4c3bf8fc87088e3dac4bfd2867b73a6ece132a1ee688b1eb40c111dc",
+        "28": "686fad1ab66c2317ebc9b95353feafe5b0132252931a2cc9c4f8be447fe8b61a"
+      },
+      "renders_sha256": {
+        "12": "3b9bae6913ace318f37e47f451a3fd24b62c72476d4ffbae139e2cf3ee06d07d",
+        "19": "089c5e98f5f5d6478bbc9a8d4d9834f4a643146b2e5a118fc28a3157c59f2a71",
+        "28": "8ac296667e5920d306c93892912f17f27b8f7b19929a23275f28cf5b06676928"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 105,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-runs/scan105/current/seed_2/current",
+      "training_input": "work/shadow-runs/scan105/current/input",
+      "trajectory_manifest_sha256": "84e3d890fe7050aa8ee8bcd7d3ce0d742ac6bc7861568e329933f3db25662a0a",
+      "training_sha256": "5208121ac284e476139e549bfef8e7accb256121daed1de87ef14892cd92a4bb",
+      "checkpoint_sha256": "cc3f8ab3c080ead5c81fb5c99a286c0263a3e5335217bcd9d24e54bcb1db5da4",
+      "evaluation_sha256": "49e4ed90ccf7c5fe6c3fd3f75210dcfe8dc53c9155d8f4dd661d6b9f61491f08",
+      "geometry_maps_sha256": {
+        "12": "8533371297c8159672ab7c721d83de5270480fa8277b9d6d36d7a4dc1edbd9f6",
+        "19": "fb4016fab00266e09ba7e4d133412776a7cecac6751b182bc24ca6372978375b",
+        "28": "b8ccd12e406c8d79eb2c3f09eef84ff30a44b3d97666ade8fbdb7d0527001f7c"
+      },
+      "renders_sha256": {
+        "12": "033b9e6491227d8ac322e251698871b1358f66bf256c2ec746d2182592ee9b0f",
+        "19": "8ecbab8449faa6495b92e49efe4d9228054fc988513e8e206c495caf0fc01305",
+        "28": "eb9cbd96913b1fee6d9503429ea6fbf687ca55145c8401f47e5b3a065139d3b5"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 106,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-runs/scan106/direct_two/seed_0/direct_two",
+      "training_input": "work/shadow-runs/scan106/direct_two/input",
+      "trajectory_manifest_sha256": "cbf7a3e109184529513c7a9c921ce437ecabcd0918b731edf612c501f417daac",
+      "training_sha256": "5843f97d097b8518367b8a6b13247f8a556ff74f67a8d9bd64f932f43bc86b52",
+      "checkpoint_sha256": "45757d9a1843354e28529b51785611430211c703470d3b4145b447243c4aba2b",
+      "evaluation_sha256": "01b297449d3e28e1cb43ead32dc3271efd832cf281cbb9486e3f54dad4c115bb",
+      "geometry_maps_sha256": {
+        "12": "b49b3d537a60e70ebfedef34f27b1ec36ced63e894dea7820957831b48079754",
+        "19": "c429ee537c044df0a0ccf015a8a1cf999ce0b69e44a3a833a5f4f4bfe56fdfec",
+        "28": "37561b1832320a039a902cf3c08efa78ce9b297f9abec641f334723f5321ad97"
+      },
+      "renders_sha256": {
+        "12": "971c2cb310d1204583bbb7348f716468c2c2fed2b5f10c063003e5c50399855c",
+        "19": "5c0dc67158922fe094503e70601d3d124d4cc924d1c0ea794fd50b085d6f8bbf",
+        "28": "395a4209130bd2fb17364839f08c8c00946dbf406ed3cb74096c4e8ec47b4814"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 106,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-runs/scan106/direct_two/seed_1/direct_two",
+      "training_input": "work/shadow-runs/scan106/direct_two/input",
+      "trajectory_manifest_sha256": "cbf7a3e109184529513c7a9c921ce437ecabcd0918b731edf612c501f417daac",
+      "training_sha256": "d231d13cfe1bb2b2b51249e71b04e666891b1959dc9fc5573320dbaced0ab6eb",
+      "checkpoint_sha256": "3a4aaec16dad4fed0e203e7cae399be808dadb20f5281a61c1b40135bc378df3",
+      "evaluation_sha256": "dc3ef75a0e13b15c47bfb59a3aee574915d1be7e71bfc578d390874e2ae8aacb",
+      "geometry_maps_sha256": {
+        "12": "0c80a477e05859e28c89f2f91654093ff4bab62edac17bd58a606cb837e9b797",
+        "19": "d95bf23c6ac13211494f949e92b758de8db767dbe8ffd6e546a606529280497d",
+        "28": "95f80b8fc46a003d9babc16d90a43ca3c71ca902ca109b277ef7bbc191e9527c"
+      },
+      "renders_sha256": {
+        "12": "ce889e63a441929c4f5520edd94fd29f89c881f9e686df58d59ba793003cdfda",
+        "19": "362ee12d9bc5087f822b8c67fc505e659ffc2fe29a4a926922a0c92c46a56bcb",
+        "28": "b5fc963d7f503d7d4f1241498a715a6c439d072cd607f333157758ea657a7aa8"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 106,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-runs/scan106/direct_two/seed_2/direct_two",
+      "training_input": "work/shadow-runs/scan106/direct_two/input",
+      "trajectory_manifest_sha256": "cbf7a3e109184529513c7a9c921ce437ecabcd0918b731edf612c501f417daac",
+      "training_sha256": "9bce55991fdad8fef0e455bfad3d8244a5c844eecd3172c0aee854068f8b5d52",
+      "checkpoint_sha256": "df878da07811b4a2313ba77ab0837c324b938b28b2f545e419f74b3deed33fd3",
+      "evaluation_sha256": "fb31c13fbf954625ad823b6b6762421af167b7a6068a2defa9d794af9f4ae2a8",
+      "geometry_maps_sha256": {
+        "12": "fca0a92d9e2a4be4897949cbae3ff142538acbc38fd9edd4f9e10277b00d2df6",
+        "19": "9c3f9eb22a0b4631352ef02f9e4a8ce7acb9280ee8b3153c2e7296cf0cc5cd08",
+        "28": "9b8ef8c7057e86b15ff64e1a59eb69022cb0c6f1fc44c65b294a37deee25aa4e"
+      },
+      "renders_sha256": {
+        "12": "01e6f71ab228f3254754bbe185957e8295a5accbb4ac32d17d3e46253b562873",
+        "19": "846751493f0718f3227f92b3ef50a7059048a51b4cebf5f554fe6762036cfef1",
+        "28": "f4223f532d40c7c4d5b65ce3038f8e81c66a9cb62eda3cd76076d59ddecdf0d7"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 106,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-runs/scan106/current/seed_0/current",
+      "training_input": "work/shadow-runs/scan106/current/input",
+      "trajectory_manifest_sha256": "a72261ab0bb59afb7349999d67e4dda2b88ba20a0ff9ac534d387dab3c513bd1",
+      "training_sha256": "7179e44d075e894f1f8242fc6fdfdbd4fd2cb080cdb84ab1b3b1ce634013b05f",
+      "checkpoint_sha256": "066201229d5c668815a25cd011cd12a106fcc7cbbfccb8b91a0a4f7cfd72dcd6",
+      "evaluation_sha256": "5a8804f3a763c7ee641afe5d45d68f67d7349c6f4a39e502da12ef85f97bef25",
+      "geometry_maps_sha256": {
+        "12": "4940446d942daeeb3123bd73104ce77b2644a03f1387b583a6addeda5b3dbbea",
+        "19": "dc289530b2742c93ffc3f22e4977160b0f46d4b6f32a169c56650346f46c3648",
+        "28": "899b9c0f86264cb132a05cbf984c231a795057a4c4646b7847ff854a74dd98b4"
+      },
+      "renders_sha256": {
+        "12": "3e7ed5ce10f73adbf4664f9f558f1485f372d23c5647dc194616a889f1067593",
+        "19": "8bfba99200a732820329e6be07a439c91834f8e32a948feb8f14bffe8c659287",
+        "28": "80db7c3d75cd0500b7302fcca94254436547c81ad44f61cd1af96c0f697f232c"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 106,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-runs/scan106/current/seed_1/current",
+      "training_input": "work/shadow-runs/scan106/current/input",
+      "trajectory_manifest_sha256": "a72261ab0bb59afb7349999d67e4dda2b88ba20a0ff9ac534d387dab3c513bd1",
+      "training_sha256": "7b8c1fbaf81197e9d8452459235ac5f145f166ca4d8c4d0e0b8f2e8fbae1a88c",
+      "checkpoint_sha256": "baf04d11629350066483b66ec346a953b9bd798211d20e19d1e4a9ae0ee355fd",
+      "evaluation_sha256": "92f5b4a34575f1e2f6783487c505eb331337363fbbe8f919030ebadd61ff892c",
+      "geometry_maps_sha256": {
+        "12": "04433c194583d49e4f8a27178dfb9be8cb744dabdc1f37578eb5721684b7875c",
+        "19": "1a5baf67c7ff890ac58603174f8600dc0e3d95a5b85981941ac23e54bf6a760f",
+        "28": "99b5537963166f9c1f938132a0e750356d9af39ab69b4b85792e6b10734d4fd7"
+      },
+      "renders_sha256": {
+        "12": "3a6e1c5f9caf19dd129a103653fb1575c650ea2488d30cca2b0f99e0ace83697",
+        "19": "729f5d209cb30b743abe44fa4356d938933f681349af87ce2effc1ef3acd8002",
+        "28": "face03f773a7ef072e41058cc6c980a65db5224e65eb88598efedaa776dbc0ca"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 106,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-runs/scan106/current/seed_2/current",
+      "training_input": "work/shadow-runs/scan106/current/input",
+      "trajectory_manifest_sha256": "a72261ab0bb59afb7349999d67e4dda2b88ba20a0ff9ac534d387dab3c513bd1",
+      "training_sha256": "9db228a223abaa1ed73e2c6c8b00a12cc102c1e80f9d89f450dc4366599d4d30",
+      "checkpoint_sha256": "fe24428929b331f7b435269268a2caccc5e6c59a9943016fd4acd3b5d165224c",
+      "evaluation_sha256": "a63b79f562753290ed61be19c97c21b7e700d38792466e55e3184db3797100d5",
+      "geometry_maps_sha256": {
+        "12": "53d6f08ff66c7e416f8249b1470c3fef870a02b6d4cf9238ad78ae7b5dd94299",
+        "19": "f04a60b5d5a37423b370c33c6ee1da29a67f1c238b6bb0060a03c669b8540893",
+        "28": "0e63e53f60f9e5c589f373016bffeb6b4ee85b57584f8d09c86314a1a0cc8850"
+      },
+      "renders_sha256": {
+        "12": "ff5a2aba4977b7db73ee4cf49de1214c4b2c2ff5afee807fb651701828d97a41",
+        "19": "af9891114425b574528020488cb9bb86b0becba065ea55ec1090a7ae4decca1e",
+        "28": "5e4c90cab873b2a916bc5f2b99e281b78d92fc087bb010bfb54b4c944de86390"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 110,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-runs/scan110/direct_two/seed_0/direct_two",
+      "training_input": "work/shadow-runs/scan110/direct_two/input",
+      "trajectory_manifest_sha256": "36bb7817382d0bd519db64fa5e1b45df177e502e93d54485bc9138a21433c78f",
+      "training_sha256": "692e6e5676955216423da04042af686c0b4cb10c72fac6da1f09fc8784717eb4",
+      "checkpoint_sha256": "ea745919447cd7968681db4c67f0c53a5494220a2e03fa628183f6732d997aad",
+      "evaluation_sha256": "de907da8dbe14e3b4b7ca6f53b6448c20d4d36d73cd10b524ac8143b33493972",
+      "geometry_maps_sha256": {
+        "12": "b907d5e919efff73dd864443a9b555d2f5fc585702ba69ef6bbd2dc252d3f3f1",
+        "19": "e5db10bf25609d4df4a452012995f72b0cc5623dff5e2129a11918429b51acbd",
+        "28": "1c9946fe8b4b33dcd1ca44f39f60ac66cd10116eeddab9241ed0b02305922c58"
+      },
+      "renders_sha256": {
+        "12": "7e13254fbac3ad223d03024c7eae7bc868596d29b6f82b31e9f0a0f646321708",
+        "19": "dcb29b92f156abc2d3f7d2d6766a315b7884ca243dc41ce556052c8fb6767fda",
+        "28": "94e94635de55d0138c0f34a6861ec91f9dfd38a17f531ccd5567dd4390cb523d"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 110,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-runs/scan110/direct_two/seed_1/direct_two",
+      "training_input": "work/shadow-runs/scan110/direct_two/input",
+      "trajectory_manifest_sha256": "36bb7817382d0bd519db64fa5e1b45df177e502e93d54485bc9138a21433c78f",
+      "training_sha256": "32d11af32a3e1c9fd15184c003641a2e36b8cdd64d924f70dbed1d44ffc8bb33",
+      "checkpoint_sha256": "c395787a9d86b9c81070ae8be618aeb060dd5f1905797352c49108f58724f402",
+      "evaluation_sha256": "1cd58757d7dcf284a9b1e4036bcb02806df205a376cf29b73d62b9a4db6e8bb4",
+      "geometry_maps_sha256": {
+        "12": "9381f330ed417a40af7696fd2fc605c77d9f05443a96771a13c4a470ba3c3b11",
+        "19": "65e39e979bcbb731203142506a265ea192ec13560ef6f43846cc969303436eec",
+        "28": "e4179bbe3d003a6f0c69711051bf2bacbfb852c54a47d66a1db1d54b6bc70ff3"
+      },
+      "renders_sha256": {
+        "12": "6410a93e6f6f9db199ac1d8a2d137a7de9bb892e3bb75394b88ed2693d2f7649",
+        "19": "e88168d2153bf595166c45195a313e045706a6a168924874b3e2b3ec401ada87",
+        "28": "8f3e6f234fcf2f6e7d5acb17b7111540fe323571740ec3f0667b9dcc1dede70f"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 110,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-runs/scan110/direct_two/seed_2/direct_two",
+      "training_input": "work/shadow-runs/scan110/direct_two/input",
+      "trajectory_manifest_sha256": "36bb7817382d0bd519db64fa5e1b45df177e502e93d54485bc9138a21433c78f",
+      "training_sha256": "fa91aee6eb6a5bbad5b67cd6819cf4abe3bd419eb7051d86b5942424d60a726c",
+      "checkpoint_sha256": "af7b08bf4c2f96a3931dc2edc6b5aebb5f6e722c3c1df8f38008df8566a9b403",
+      "evaluation_sha256": "970e71c2ec615d5b9c9f297783b668481de19f19f35e2ec677c7d41e5e20861c",
+      "geometry_maps_sha256": {
+        "12": "09ae73ec0a811256b2dc36152aba953bd499ba6fecef827aa809eb61ace2f899",
+        "19": "748492c5f4ac32001490ef0bb2857613e8ae35541417d0686e4751f6acec388f",
+        "28": "189b8835dea52a752d462e26167dc3d69f429df26b501fb16bb661abe2d2503b"
+      },
+      "renders_sha256": {
+        "12": "a377b819242c7a17c60e592fc24ca1e587ea81b3ff79ac0c84b5cfee986832c2",
+        "19": "ba496f83bbdf97ebac7d721ab705417e6bee2169fbf7a255ecbc05971ae97d45",
+        "28": "755e79ceecd27535ed50af8e3f7632a9c113c843ff085c2e903370f999cbcf26"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 110,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-runs/scan110/current/seed_0/current",
+      "training_input": "work/shadow-runs/scan110/current/input",
+      "trajectory_manifest_sha256": "4a81f3b0ce2e80b4d691b9b9339764acdb259cf4340cd7b799d3d55e0644af7c",
+      "training_sha256": "6a2f204d23a08940aeb65f3b9b729669a226841ce240e387f817ca96873512f0",
+      "checkpoint_sha256": "6c7525e1bcabf090cc0a66da08973462f2dadf9cff77356a3dceb29afa6983ea",
+      "evaluation_sha256": "14dbad333cfa2d83570662e4ff0e959c7f2ccc398bcdd5bdc0d906e58959707c",
+      "geometry_maps_sha256": {
+        "12": "604a2a6de86baf6588ebf4099421283c1bdb4ab5b301195c6ce54c72de2ad644",
+        "19": "7a33bc392de043ee7cc67594f31cdecaabb1c0fca32e3c44bce5b421fb682b7b",
+        "28": "3b6a21f061d8dffd6d1267897f82bf78a25171d3c7edae2e6ed9ec88eca8ce8f"
+      },
+      "renders_sha256": {
+        "12": "158c2a8649ace96ad7d9c811ac4e19ac7294988d7322f428a666d9480dda8250",
+        "19": "88f1e10f8d80b1a0c009bd2c088415c46b7899f51197bd1dabfb4a66584ad602",
+        "28": "89a00081884b6c725b91982023d05a041def0433d9bec6560a6ef595ae860449"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 110,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-runs/scan110/current/seed_1/current",
+      "training_input": "work/shadow-runs/scan110/current/input",
+      "trajectory_manifest_sha256": "4a81f3b0ce2e80b4d691b9b9339764acdb259cf4340cd7b799d3d55e0644af7c",
+      "training_sha256": "c02aea3db31897d9ce464d8548d23d2e5b4c326a4db39044d7ab3cd83611fe33",
+      "checkpoint_sha256": "63b6b899bc4815b3fe9ab16f9cc376979c14b654b95a4f8dd55559f7b4e79bdc",
+      "evaluation_sha256": "d602d8bef61eed61d4e391247f17595633c416e721ba176ea28c46e74710025d",
+      "geometry_maps_sha256": {
+        "12": "4e95b5dca9b3f3034d19adcb9a342397b06e28b2adce906c96f410b11cfe53d9",
+        "19": "1914b59ef61281714727be508c8ec163db661d6e5f414aa9fa194294d772c8d6",
+        "28": "8b3d05141dcd3d43a06297346012fae295a27bb9a321e083ed0670c1ccfb59a0"
+      },
+      "renders_sha256": {
+        "12": "0b778d70098b729c97e8d92390e1712b76ce84f3272b615ac28c171b67349caf",
+        "19": "72279022b52176afcade48c3bf7e5d4d970edb9577b6fd69db49d9f74c02e5ae",
+        "28": "e671129b355562ff6ba04d8a25702b3cfe104503d613689424e29774dd009e0a"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 110,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-runs/scan110/current/seed_2/current",
+      "training_input": "work/shadow-runs/scan110/current/input",
+      "trajectory_manifest_sha256": "4a81f3b0ce2e80b4d691b9b9339764acdb259cf4340cd7b799d3d55e0644af7c",
+      "training_sha256": "cf205dd4c3f4915687d35d30acc6733c9f2831b8dddd9e871104a4b8bd933110",
+      "checkpoint_sha256": "ef69c74c49a3251f5feef6d93309a077e259215a168c065699cc211123572e0a",
+      "evaluation_sha256": "21c58f0afbb5d5657d74de12eebe0206439d7559134a46ee7c5ae94c48ec6467",
+      "geometry_maps_sha256": {
+        "12": "2b0673f3fb830e18a7ba75131deb2ba74b021316b2d4499737a90c13723c075e",
+        "19": "a33573008e38848926bfe66280e462a65d290efc2074981fcf3522e383a8956b",
+        "28": "b8fb93964242940c0079f0fe8356ff0eb5402f38ff60a1e3d6ac9b93c52d81c7"
+      },
+      "renders_sha256": {
+        "12": "fd86d8b31a9d38c69e805a18d42f7ab3fd3768507eb95fa13d8d318488139f46",
+        "19": "cd1baedd8023e87395f20e7b10ef3ca872422230e3e6b71cfac50c477dbb4768",
+        "28": "b99ee6bfa6d52c80fbbcfd9fe1da193c90092cb92c69fc2c5bb7e448cedfb06d"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 114,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-runs/scan114/direct_two/seed_0/direct_two",
+      "training_input": "work/shadow-runs/scan114/direct_two/input",
+      "trajectory_manifest_sha256": "34625a88e1dbe6544bee1e72c827ce6ea3ebfdbc76891b8f3abde98ba938dcee",
+      "training_sha256": "192cdf489849ec4b9fa054c2e529a7c82cbcb44b77a616fb8aa04cfdf905a063",
+      "checkpoint_sha256": "db3ea6328ffc7d998ce3e32da0aca867a1803611f33f16605aa7207013364197",
+      "evaluation_sha256": "bb3918ae454c739760438c37caf178d334f2724730271defd5e6f2fab6e976f9",
+      "geometry_maps_sha256": {
+        "12": "18fd1121080c69cbfd9183fd68a4a01f56eef0ba100e3ab1ae37b164d7286a18",
+        "19": "224a9edc43394442bb0b0f64c1212711e212bb2b45fa50ce95468e8ee2747c08",
+        "28": "133f5877750d637eb248b43a9880552acda72ab6a640320e1a6594b358ff3573"
+      },
+      "renders_sha256": {
+        "12": "71715b223aad9e7a2b0ca2b60f980116bba3f3f9502f054027e0006211f03e92",
+        "19": "e50065f76502214843258c2cdc152553ffde6678784ea7f4bf7c9c0a999e9d33",
+        "28": "4fa3428ef3805724811263136f350c3b036741812ae1a7223f725e9b7426cad6"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 114,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-runs/scan114/direct_two/seed_1/direct_two",
+      "training_input": "work/shadow-runs/scan114/direct_two/input",
+      "trajectory_manifest_sha256": "34625a88e1dbe6544bee1e72c827ce6ea3ebfdbc76891b8f3abde98ba938dcee",
+      "training_sha256": "cbadd7d3d84d45ad36f349e0bc24c9e082180c9eedd2fba0af2ae4b27836e162",
+      "checkpoint_sha256": "665eceadc83ba8888084f958bbb5758a94d6934aa99eccd9d292a194a45a4855",
+      "evaluation_sha256": "9e9db2f2196b695187a462451c0daa2a6cabb6dac8fe0933de49236e2d4892b2",
+      "geometry_maps_sha256": {
+        "12": "e39571645f05d269b5766ce2c4e4587f8f990f163614e51e112eaa3064f69306",
+        "19": "2c4ec7bf8805347523f312407f92b7eb51794a3dde7c9a5bdf9557a4c07b9a79",
+        "28": "1e760dc51757e5345f4c9c96d5db6751280f291825dad63d0e4f303ca343bf59"
+      },
+      "renders_sha256": {
+        "12": "984d7d59439cfe7b5649f72561a7aa8ebcc8366dc180a9cebe9d34848df19893",
+        "19": "762403fce296bdb8b25cd358bdf74a57a5894bdb9cb5426c0694a1f2f3e16e33",
+        "28": "450bf7ffc3d1b3268327ea54b89f20af2c5e3ad362aae815f96532b3e57a2935"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 114,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-runs/scan114/direct_two/seed_2/direct_two",
+      "training_input": "work/shadow-runs/scan114/direct_two/input",
+      "trajectory_manifest_sha256": "34625a88e1dbe6544bee1e72c827ce6ea3ebfdbc76891b8f3abde98ba938dcee",
+      "training_sha256": "0eba20d7faca8c5a776f2b184b5d7ee4c10e1cd2e5f3e360024ad2cc8dc2a523",
+      "checkpoint_sha256": "724d9d5115ca3919c1640dbf7683acd5f9f921c2e2dba79523a961aab76fbca8",
+      "evaluation_sha256": "9403001af3464aa0d916c2ac129f26f81a15b486bd69319768c21b3029c26f6b",
+      "geometry_maps_sha256": {
+        "12": "70ac96e995024a33ed0d6afe69f74105f4ec96702e11bffbc1c8783f5dcb0033",
+        "19": "94ef01adea41148be0ce94de94f5be0b45b6a8ca7f57f98662a9a6992c54679b",
+        "28": "ac5706ddaab7bc3c6fa52e089ff0d2c6014bb9342963fdddf4c410172d020d29"
+      },
+      "renders_sha256": {
+        "12": "3259aacc50cc6fd8ea7cd8b5e63d9efa26230d55a405ae14e8fe59d7adf6665f",
+        "19": "5428177a850e925aaa37e3e35f6a1996a7261e5f0aba9e2c2f9b36d740c68294",
+        "28": "27b82480cab413f8bec44cdaccfd12b1e4d88ed4b72f66a1d65629e3c5e256b5"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 114,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-runs/scan114/current/seed_0/current",
+      "training_input": "work/shadow-runs/scan114/current/input",
+      "trajectory_manifest_sha256": "e2cecdcafbc2740f2d6ca0d6e7934271e3cfb2d8c9a97089707970d07fe45a15",
+      "training_sha256": "eb40b6d160cc643f4cce65c228b780b2ab0e207270dbee4601f3afab6b1dcca9",
+      "checkpoint_sha256": "6f18eb656129c2b369ab9903841134201ec2232d22f11584a89d183cc7ee2f9a",
+      "evaluation_sha256": "3122a698134a1980753cbcefc2c65c5225cabd504f36b85ad9ba7fa169263a7d",
+      "geometry_maps_sha256": {
+        "12": "2b647e4d903167dab82f675d015993386b8c31a1c0fe94281018ef915bfdc7bf",
+        "19": "07559d39e81bc370fb4e46058cfad5cc209469c4c34c06386b8f13bf3a7611ad",
+        "28": "33993f1614974a1d538140f4bd537c7a2805b4d2f14c1667397183cf29bab01a"
+      },
+      "renders_sha256": {
+        "12": "7225de3c1574a7fd771a61437d82a34092dd08c0fb3f3c2a87af462265b66262",
+        "19": "ef6f28fef80bfbe722d72fad8cc9fcadb05a123b1222b55b1c66aea256b3c649",
+        "28": "57ded46faea2c5e410ecfd27ad628b7216c11b572fd062b790633857a51c1333"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 114,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-runs/scan114/current/seed_1/current",
+      "training_input": "work/shadow-runs/scan114/current/input",
+      "trajectory_manifest_sha256": "e2cecdcafbc2740f2d6ca0d6e7934271e3cfb2d8c9a97089707970d07fe45a15",
+      "training_sha256": "9ef03f698c74e16808809c4572a84ebdbf5cbe40a24f6d7120a93cf488f1dc53",
+      "checkpoint_sha256": "6765659646ddf46dfa54917f5414ae08222b5caa0139ab59ffb963f88ca36383",
+      "evaluation_sha256": "4ac44265388ce077df352e99aca58f2eb21bd253f7142fb1ad73e0e228894cc1",
+      "geometry_maps_sha256": {
+        "12": "6dd651336742c9081ef8117c80889347bc93250bce605c86b7e8f642738cb8b5",
+        "19": "50ee3e2b0044c1305569bcc91caa0163ce23af0d6ea92fe30a5ff8810566b212",
+        "28": "1fc037e00c7350518e7720a46902757c029502fc93ac2a010292d10c45dc913a"
+      },
+      "renders_sha256": {
+        "12": "10cc5b86d2ba790a4c9b747ba9e9389d8576505148906856965c2ede38411ed6",
+        "19": "118ce4fda1060640f8ac6c607de7d7cabb42e43a1baa993acbc6704ae04382d3",
+        "28": "2ef01b33fb612ee1b9a72b655939b83809b6b1d73c99ed1a3aad7a1858d1dc46"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 114,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-runs/scan114/current/seed_2/current",
+      "training_input": "work/shadow-runs/scan114/current/input",
+      "trajectory_manifest_sha256": "e2cecdcafbc2740f2d6ca0d6e7934271e3cfb2d8c9a97089707970d07fe45a15",
+      "training_sha256": "b8eaceae70dddde61389b3108e7ad3ac51ea0a06e3cfad0a27ddbfd43946c46d",
+      "checkpoint_sha256": "7f504857b3ac230f031eaac241c1043a8a5beb871854571824099195dd94ace7",
+      "evaluation_sha256": "7ce7a7cf8ec8c1a2e9303eac45a98febf65e2016e3388338f3f8aaa82f467e42",
+      "geometry_maps_sha256": {
+        "12": "1f35f6e0f241ea84b2d73683128c8d09c82a6beda1396ddf1c19f05818efe8b7",
+        "19": "ad52e5427ad8182d4c9012e5740ffb35dc596235137f944953ce71da00b35b80",
+        "28": "d2d2fb3d67e9e20321d89726156d3a26c412adc4695182617c9a8731d5f59b25"
+      },
+      "renders_sha256": {
+        "12": "8ba87ebd79ff056bbeddd14985f8937afdb0b2ade0d2d0e0eca47173e6486ddf",
+        "19": "9d8f731858cbb1952945962a83c59b91013e163cba63c21bfae70e7c4ac137bb",
+        "28": "a346c31fb36c8ad2e1ded9bb0c8d775a269ad7fc7919ddefaf8be45510d51b46"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 118,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-runs/scan118/direct_two/seed_0/direct_two",
+      "training_input": "work/shadow-runs/scan118/direct_two/input",
+      "trajectory_manifest_sha256": "7681722c9168a0c352e67f7e8b42d080a0fbd2e4f672d2b59ff50b9d04d6f46f",
+      "training_sha256": "f5a6a84fa7a933c1645756521644adf6d00f5cf5d73125b2c6b1f66760327b55",
+      "checkpoint_sha256": "894f4a6ac03adb7824fde12371c44ae1a788a95317cebdd28ae44b6e65d9a100",
+      "evaluation_sha256": "c175b843bdde36b9b78eeb7cc498b308278e3e25af58c52ef4f165e342275ecf",
+      "geometry_maps_sha256": {
+        "12": "fffe57873333940c5c0a2d0d3f7bad051527ee6b95f2d73a55a3c5f9fa48c4b0",
+        "19": "084ad6d4d4025508d80f355d1f6fa2ca0a3de536c6bd5c9e22fb80a1573f7606",
+        "28": "cee430668842853ad2545d9bdb920f05d6b23706916d2119f2224ce5401ce0d7"
+      },
+      "renders_sha256": {
+        "12": "bebc25258d13a3106ebc5a4ad11c972697bcda440bfcf794d109f9e3099cf65f",
+        "19": "3e9c0d92ef2e7584b922668f8aeef643c22ac953ad2ceeafefb787c9a2e7bea2",
+        "28": "6578e853b92a0bbbd1f96007246ad98abf5ab1466928bfcc9edee335bedc9bf6"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 118,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-runs/scan118/direct_two/seed_1/direct_two",
+      "training_input": "work/shadow-runs/scan118/direct_two/input",
+      "trajectory_manifest_sha256": "7681722c9168a0c352e67f7e8b42d080a0fbd2e4f672d2b59ff50b9d04d6f46f",
+      "training_sha256": "090b4d78e078964094d9a3ffa9ce46059ffd54302221144dcb74425e16f189bd",
+      "checkpoint_sha256": "97c1b33e13dd7f548ef132abf63d52c116f321a92a509595477ffdbf1f80b889",
+      "evaluation_sha256": "18ffc2364a736f7b7092998334a79052a6218fe00f2aa23f6d42a89664ac723e",
+      "geometry_maps_sha256": {
+        "12": "2ac8650ba3d86fb03c697d3dc084bbed5d72a00cf800315ff23d3d0aee24d939",
+        "19": "9cbbfee59827b62526901524f8698c3c6ffe9e53297b08d2feb9412ca02a52b2",
+        "28": "decfa2ad8349f450b5c66fe3b375737b0888247f132273556a37ee7453d58e3a"
+      },
+      "renders_sha256": {
+        "12": "ff4ab7053b5d118218ca24c76ba75f5791315494e650d42ef40b1fd30495ba1e",
+        "19": "2a9b6d98783ea00093504d3c23cc2fcc73e7734e29a947d46b6971a67feb4fa0",
+        "28": "a09e5b162bb46cf1afb79c6f77614727741eb7faca7d8d1d5fc47c10d582b228"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 118,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-runs/scan118/direct_two/seed_2/direct_two",
+      "training_input": "work/shadow-runs/scan118/direct_two/input",
+      "trajectory_manifest_sha256": "7681722c9168a0c352e67f7e8b42d080a0fbd2e4f672d2b59ff50b9d04d6f46f",
+      "training_sha256": "403a6f0953bb15e108bcb2bab01726e9c8ebdeabb04ee75d98af688918b38a26",
+      "checkpoint_sha256": "bd03f0598f4a9912c21241170ef40f2381243af7351ab355504474cd43516ecf",
+      "evaluation_sha256": "75860bbfd51430b1fe5706905b4c00d57700ffe8305883ae606c6bec3d69b4e8",
+      "geometry_maps_sha256": {
+        "12": "6a3a50d33fbf07692706ffeb761eb00a55b52f12366f488099099c86118b8223",
+        "19": "2f04bc776464f4a4351d4bda0d8ba0fa78bcda189a7b8dd11d8984a9dc222cf2",
+        "28": "b675b9d0fb683d4356b487f6abbccef2a466cef02dae55a94a1caae68835bfe5"
+      },
+      "renders_sha256": {
+        "12": "c73efb87875546196b418c2869cba682f89a8448b09aa425f27b7af52aefc061",
+        "19": "a48fb2a5690a2cd8bada10e1d675364e0b69195999275cbf4eaf6508b2183787",
+        "28": "a09a3af65db4bb0a5d8d40b6e65b5e5b9a0838a34a5232a0c5430306a9efddda"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 118,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-runs/scan118/current/seed_0/current",
+      "training_input": "work/shadow-runs/scan118/current/input",
+      "trajectory_manifest_sha256": "a2fa58dc2b2a5f986dac7d090db2b0c6f32f158d26a056232a005275d41aa7dc",
+      "training_sha256": "e2d102d4bb2fe19bce049b6ef7552c374605118a28d1073aaef30e4148204ddc",
+      "checkpoint_sha256": "f50881b773a6c57d55d8f01ccfe7f7846cc226e9290694099300aa5dde76d802",
+      "evaluation_sha256": "29dfa274364ba026dda5a9914738499db77d0f10b8c8826f31d216d7352d8ca5",
+      "geometry_maps_sha256": {
+        "12": "ae268994b25d28ae3335d95dc79baec374440df3ced12b66b01e0448be627e38",
+        "19": "2f9824c88966c008b5c4d310735b148160ec908c32a2942879666e2e326d8fd6",
+        "28": "24e7f8d97e6f087967331ff62e91f58db063ca9976bcc6ff88376e194e4db49c"
+      },
+      "renders_sha256": {
+        "12": "b14bebffecf613228771ecad839789f5edff320df985535b0883868af633d227",
+        "19": "8d93d34ab45ff0d4ea01d6c9f954ca6fb0a479dda335a035873592a871154fec",
+        "28": "ec8790e967e71878db241aa91e99244ba7a658319f2cc56473ac359d68bfad63"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 118,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-runs/scan118/current/seed_1/current",
+      "training_input": "work/shadow-runs/scan118/current/input",
+      "trajectory_manifest_sha256": "a2fa58dc2b2a5f986dac7d090db2b0c6f32f158d26a056232a005275d41aa7dc",
+      "training_sha256": "59d25d7e253206dcf6ab696426295da246a6c39b8df005ed1413233a40a897c6",
+      "checkpoint_sha256": "8837268278a70bdedfb1d3b477f49645583494aedd3b10486bfc63c162ebea1a",
+      "evaluation_sha256": "4c580e07362ef1a31345d9729f4efc73471b3f905a4b8e50b55df301c971d249",
+      "geometry_maps_sha256": {
+        "12": "92f9350dbd2f443d2e7d4d3f8d58222181d7059c665e28d13a0c3960d6bdb78b",
+        "19": "0414c6f18368483dddc21f9e82f8afe538040a263178250c13b69c99580e3f30",
+        "28": "6d68907fbdf046d16ef055c42632d1b2850f6f574d138197af1dae75ab6281d6"
+      },
+      "renders_sha256": {
+        "12": "f1a99488ff630146e3e7e476c08c2c1668c3740dae99adad04823063182d0d70",
+        "19": "39d9a26b4bee1a6f2b0aa657d0d56250abba7bdb5419349c5f15b35bb17ce8ef",
+        "28": "2d6097e95ee11d6ee04688b7e74d2ce9ada71fe3ad52c135f2ae3ea85e058dc8"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 118,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-runs/scan118/current/seed_2/current",
+      "training_input": "work/shadow-runs/scan118/current/input",
+      "trajectory_manifest_sha256": "a2fa58dc2b2a5f986dac7d090db2b0c6f32f158d26a056232a005275d41aa7dc",
+      "training_sha256": "f59745a7a006d81684367587b55cd95047e7745346bb18105272c0f570345778",
+      "checkpoint_sha256": "766fa984c6fd077598956289a02d9fbc4782cc07a248ff26ea6c8a7f77e1664d",
+      "evaluation_sha256": "4eafa5b701ee3d826d94c4a5c344a7a98596b319fbcb8bd2a387a88124aeaaae",
+      "geometry_maps_sha256": {
+        "12": "ea8f0d13177cf9bde7e780e27d6613f331eaf8a8de8fea728cb62193da4029ea",
+        "19": "a220356e6121c6c5a6022e673b3862b6527982952b91c58f4a2848b813835f2a",
+        "28": "102c4c9e5e9fd43cadce2cbe62daaffb92e7ee21addbabf703adbf91b848068a"
+      },
+      "renders_sha256": {
+        "12": "bd70c6d4f1fa7273db73e885e934667ffd5a7f106efa1b30c1cc2e60ead9ee66",
+        "19": "2de6cd8a18ec02dc68137427fcd3a6b46da5d148619b99750f0d4951834a4147",
+        "28": "bf05bc32211f0ef4ff2130b586e5a7f600f730212f974e4522c3e2613d8d712e"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 122,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-runs/scan122/direct_two/seed_0/direct_two",
+      "training_input": "work/shadow-runs/scan122/direct_two/input",
+      "trajectory_manifest_sha256": "f68341fe5b6517b792c4e2d9a7019ec3dc668b084d036e671cea432a65d664fb",
+      "training_sha256": "4f21d3fec1497059c124076e101e043cdaff47a1cfc1d6a9817aa3bf43591403",
+      "checkpoint_sha256": "1f6ec9c1d7cba046481fe076533ffcc0d4ad6f347b851e0ab5e2b6ae75d4e713",
+      "evaluation_sha256": "756d1152660600a4fb3b56404a3289b99fd70b43d326364d36a15786b3fe9614",
+      "geometry_maps_sha256": {
+        "12": "fac9165f369deecb9972c8e54511c526f0755780e9760bc7039e04757ce91462",
+        "19": "bb1743d4044217ec1cf01f208f7d4a8b50123537fb4581bb2d2d69554f03a411",
+        "28": "abc7118271e13508c7917b4634226745955bbc3ba4babab7055f0371978a8a61"
+      },
+      "renders_sha256": {
+        "12": "f819b42a8207db8dd575a6a8824ebbfe000bf7a66516097e29df15c2f36306c9",
+        "19": "48dc484e6139fe35957083ad39920c8f5138599d1ca1971fea40958830e74625",
+        "28": "6179146e6d327622ac053a5e5d96f613a26ab37939c22ac05cf26d34c757761d"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 122,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-runs/scan122/direct_two/seed_1/direct_two",
+      "training_input": "work/shadow-runs/scan122/direct_two/input",
+      "trajectory_manifest_sha256": "f68341fe5b6517b792c4e2d9a7019ec3dc668b084d036e671cea432a65d664fb",
+      "training_sha256": "abe27bc887eef079c55370be44274d6dd525f30d8d9f62b1a8ae72cf8a4b52e5",
+      "checkpoint_sha256": "4cab30f3f7cca7821e25b7a8be4622adea2f1de0530bd0a31959d4cffdf671b2",
+      "evaluation_sha256": "04d8636898f2aa0555ccb9c0726247856a182c4d5a364d15b86d61667b646b3d",
+      "geometry_maps_sha256": {
+        "12": "8ab87b2057e79b810adbab23a751b9ad61e7e710c2961803c68d5b03adc69a51",
+        "19": "25f4806ddd6a1661b4fee7db1a8a363cb9a696301b3e3a684a2ad69eec6ec2cc",
+        "28": "dce4939047e5963a6c612ec79a1676f30ec94019654c2dd894692d4d7857ea05"
+      },
+      "renders_sha256": {
+        "12": "11ae9d63d900ad47e25aa8f38d514a3da8cb7ae5498c0b60bd91ec348c5151ed",
+        "19": "60909c0801e7a8eb339e1ff79073e090167d8cc6c4d5e8db849de0115aebbc26",
+        "28": "5ceb43c2f316205f2350530312604187e043b3cb0a6303be4f0eff534e04387b"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 122,
+      "arm": "full",
+      "archived_label": "direct_two",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-runs/scan122/direct_two/seed_2/direct_two",
+      "training_input": "work/shadow-runs/scan122/direct_two/input",
+      "trajectory_manifest_sha256": "f68341fe5b6517b792c4e2d9a7019ec3dc668b084d036e671cea432a65d664fb",
+      "training_sha256": "69d7a980dd7086644db0ad717ce7fa510bc40d8754b60c79239f54639a5d4e2f",
+      "checkpoint_sha256": "637bd10041cc9c7998f1b25ce177213487358629cb2497cb7e9ceba10e8a9fc3",
+      "evaluation_sha256": "4517aea78195e86a292a162e9845f25be2f14531f1c0ac9cb1ddfa022ab553e6",
+      "geometry_maps_sha256": {
+        "12": "9f749f1cd577e70d18d926e8f4709ec4c9d01ce1ee6a08f51cb963c74fab6974",
+        "19": "ff3b1c89c541988d45fde4e538ab6bffa533f7d56fc946fa2e9fd6c73da3ca89",
+        "28": "5a83152bbe84a157d33e7c1999efd9ec7116608ddecf6a6dc8d7856ea8e145a0"
+      },
+      "renders_sha256": {
+        "12": "f8e18b81d6fdfc74390270a3bc8763e60eb1d9285ac388b6a1614eae56bc201c",
+        "19": "092439ce12bf32880d26096a2860ea54fc8238f16c8c4fa3978ee78156143631",
+        "28": "abf92462762376b61169deb8631d367827d33f474c73bb9bf25fca160b9def45"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 122,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 0,
+      "folder": "work/shadow-runs/scan122/current/seed_0/current",
+      "training_input": "work/shadow-runs/scan122/current/input",
+      "trajectory_manifest_sha256": "5bbcdacbbef99b6a2c1fe9ba7c7d1d25369cb822cc779375a22b6ecc01602dbe",
+      "training_sha256": "cad2a5eacb5354bf4011de633397a808f20b7434606b6e2b7dde17f8f3ea0b67",
+      "checkpoint_sha256": "6c09ad36dab5a09e2797ce918364601c64a44e065522f5c807850919ab0525dd",
+      "evaluation_sha256": "2ce74542b3b0ea8aaf076abf29badd743561b81cbdaf9a51953a92eac719c774",
+      "geometry_maps_sha256": {
+        "12": "4aae8875c5c4bc8119215d6a0820cb438e560fe1bd9bd18afb09a693843219bd",
+        "19": "89f90eb070fb894958a7ac19192c49868e20a908d5eca424f8db8ea8de10d9c8",
+        "28": "ab0f53ee8cbed1753392af4f7683a61b215394244f0704159303716685597c66"
+      },
+      "renders_sha256": {
+        "12": "f5e389cf7d8268e99849bf4a0c4b7a308296a2122330cd29200bd227ee284683",
+        "19": "27b72553856c616aa5e20a268cca1312d73bcbdbd5f99d6c9c455ec1303515a9",
+        "28": "03f24c58c13df22c0f1fc33c78c4895bdf2abd3e740c004bf44025046587afa5"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 122,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 1,
+      "folder": "work/shadow-runs/scan122/current/seed_1/current",
+      "training_input": "work/shadow-runs/scan122/current/input",
+      "trajectory_manifest_sha256": "5bbcdacbbef99b6a2c1fe9ba7c7d1d25369cb822cc779375a22b6ecc01602dbe",
+      "training_sha256": "d49936fc207af725c787e245459b634163cdc129fc2930277fe369ad7cc8056e",
+      "checkpoint_sha256": "be311a7782b271e407b7417142b57e0dd94e28378558704a5ae96387dcef47f9",
+      "evaluation_sha256": "3908c82eab3bcfd3e0a3fee144dada7c051bedb3c6f8483bc6e909b3c977d46a",
+      "geometry_maps_sha256": {
+        "12": "95e18310016c4449e1bdd4630665dbf720e46093060f34cb6823028c0405ceed",
+        "19": "dadf1716db0853e5c6147e89de0fafd9de211a97672dda9498cb2f574896c518",
+        "28": "0be50997ea88f9f8bd650f316248bfa31a327d148ae9850a3f633b0438be2664"
+      },
+      "renders_sha256": {
+        "12": "fee53d74044e32c7e35ff891fcbec6738ca847fbf81655daba1c6381d4b4baa1",
+        "19": "207cf46215cca237ef503005f1af0f1e91b6efe48fcb1259e4ef4963c31ca525",
+        "28": "4b4c14860810b07309faa297c794968740bceef8ca794799842fb8d67186dffa"
+      }
+    },
+    {
+      "origin": "reused",
+      "scene": 122,
+      "arm": "current",
+      "archived_label": "current",
+      "group": "original",
+      "seed": 2,
+      "folder": "work/shadow-runs/scan122/current/seed_2/current",
+      "training_input": "work/shadow-runs/scan122/current/input",
+      "trajectory_manifest_sha256": "5bbcdacbbef99b6a2c1fe9ba7c7d1d25369cb822cc779375a22b6ecc01602dbe",
+      "training_sha256": "b3e988be3a709d3a993f29bf5e5b0d2a915a1484e78bd262bdc583e73dc914c5",
+      "checkpoint_sha256": "bf3c71ddf9c93c10cce0e9df6e3acefacbe1442f8d64862474286d76cb0d9be3",
+      "evaluation_sha256": "5297070020a4e9132f44bb263135e08c7727cc0723118f5003b79656565a376f",
+      "geometry_maps_sha256": {
+        "12": "ef2b2f948cdad92fba8f45c2f5ed1d12329055edb9e2f8351c85d82dbb715e31",
+        "19": "78640d806225546a43c98aa446f1011d9eb1cad37a945a6da3ba809352237c1d",
+        "28": "4f2561ae4e450b046faff796df5f141658367231a43fb127c27032ad8e848a06"
+      },
+      "renders_sha256": {
+        "12": "77d11c4ff8e1893fce91eb63320b048f32ccea2d2881a25d77c11c731ffa8549",
+        "19": "302d8b3ed94a95117c6027b417ea15034779910a14bc5a7d7bda4edc9095abc7",
+        "28": "a1bae74558c588f7024d4124b333fe336eceea7e30a57da538f9e3ea9225642e"
+      }
+    }
+  ]
+}

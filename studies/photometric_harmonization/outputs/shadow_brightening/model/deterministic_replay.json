@@ -1,0 +1,10 @@
+{
+  "hashes": {
+    "current.pt": "02542c105bdd55a45cf9157b26476f46ec7f0041fbf4752d572fbe5f4cf2136a",
+    "direct_one.pt": "95815447288db71e2861927d7b7162c47116233d2201d4f0c37bbca639359585",
+    "direct_two.pt": "06deea5877887dbc9366fb7089d3b1712903ce6018dd74d091447f462f6ee229",
+    "validation.csv": "5ed5e52d6f8f425499d1b6e81cbfb1b9e03096a403dfb1e90bc1b2fa0905f5c8"
+  },
+  "all_files_byte_identical": true,
+  "source_sha256": "6cf57f7e2893fe2930ecdc2180c5a1424c6c0a34e190d2bf52967f9fcc4792b1"
+}

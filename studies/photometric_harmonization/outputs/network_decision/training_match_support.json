@@ -1,0 +1,160 @@
+{
+  "1": [
+    {
+      "camera": 7,
+      "covered_fraction": 0.6104166666666667,
+      "broad_error_fraction": 0.1884375,
+      "fraction_broad_error_pixels_covered": 0.7918739635157546,
+      "fraction_covered_pixels_with_broad_error": 0.24445392491467577
+    },
+    {
+      "camera": 8,
+      "covered_fraction": 0.7701692708333333,
+      "broad_error_fraction": 0.32395833333333335,
+      "fraction_broad_error_pixels_covered": 0.9312700964630225,
+      "fraction_covered_pixels_with_broad_error": 0.3917225988605048
+    },
+    {
+      "camera": 10,
+      "covered_fraction": 0.7374088541666667,
+      "broad_error_fraction": 0.4234114583333333,
+      "fraction_broad_error_pixels_covered": 0.943385202041946,
+      "fraction_covered_pixels_with_broad_error": 0.5416806455600092
+    },
+    {
+      "camera": 13,
+      "covered_fraction": 0.6530989583333333,
+      "broad_error_fraction": 0.39848958333333334,
+      "fraction_broad_error_pixels_covered": 0.9055678996209646,
+      "fraction_covered_pixels_with_broad_error": 0.5525339925834364
+    },
+    {
+      "camera": 15,
+      "covered_fraction": 0.7266796875,
+      "broad_error_fraction": 0.3569791666666667,
+      "fraction_broad_error_pixels_covered": 0.9746133644587103,
+      "fraction_covered_pixels_with_broad_error": 0.47877582468777435
+    },
+    {
+      "camera": 22,
+      "covered_fraction": 0.6983072916666667,
+      "broad_error_fraction": 0.31795572916666665,
+      "fraction_broad_error_pixels_covered": 0.9325934722961629,
+      "fraction_covered_pixels_with_broad_error": 0.42463173596867426
+    },
+    {
+      "camera": 23,
+      "covered_fraction": 0.6968229166666666,
+      "broad_error_fraction": 0.2359765625,
+      "fraction_broad_error_pixels_covered": 0.9977376813993268,
+      "fraction_covered_pixels_with_broad_error": 0.33788026010912625
+    },
+    {
+      "camera": 26,
+      "covered_fraction": 0.6992708333333333,
+      "broad_error_fraction": 0.3296875,
+      "fraction_broad_error_pixels_covered": 0.9835703001579779,
+      "fraction_covered_pixels_with_broad_error": 0.4637270966780873
+    },
+    {
+      "camera": 27,
+      "covered_fraction": 0.6478385416666667,
+      "broad_error_fraction": 0.3329296875,
+      "fraction_broad_error_pixels_covered": 0.971840901091165,
+      "fraction_covered_pixels_with_broad_error": 0.49943723117739275
+    },
+    {
+      "camera": 32,
+      "covered_fraction": 0.6118619791666666,
+      "broad_error_fraction": 0.21821614583333335,
+      "fraction_broad_error_pixels_covered": 0.9896175189450445,
+      "fraction_covered_pixels_with_broad_error": 0.3529399246664255
+    },
+    {
+      "camera": 34,
+      "covered_fraction": 0.5839453125,
+      "broad_error_fraction": 0.19858072916666666,
+      "fraction_broad_error_pixels_covered": 0.9902957183135532,
+      "fraction_covered_pixels_with_broad_error": 0.3367672308069659
+    }
+  ],
+  "6": [
+    {
+      "camera": 7,
+      "covered_fraction": 0.5934505208333334,
+      "broad_error_fraction": 0.20763020833333334,
+      "fraction_broad_error_pixels_covered": 0.8001379656340148,
+      "fraction_covered_pixels_with_broad_error": 0.27994383131842815
+    },
+    {
+      "camera": 9,
+      "covered_fraction": 0.65421875,
+      "broad_error_fraction": 0.344921875,
+      "fraction_broad_error_pixels_covered": 0.8059645149112873,
+      "fraction_covered_pixels_with_broad_error": 0.42492635936629247
+    },
+    {
+      "camera": 11,
+      "covered_fraction": 0.5552604166666667,
+      "broad_error_fraction": 0.2587890625,
+      "fraction_broad_error_pixels_covered": 0.8611823899371069,
+      "fraction_covered_pixels_with_broad_error": 0.40136947753494046
+    },
+    {
+      "camera": 13,
+      "covered_fraction": 0.6417057291666667,
+      "broad_error_fraction": 0.35625,
+      "fraction_broad_error_pixels_covered": 0.9875365497076023,
+      "fraction_covered_pixels_with_broad_error": 0.5482417872288619
+    },
+    {
+      "camera": 16,
+      "covered_fraction": 0.7304947916666666,
+      "broad_error_fraction": 0.31734375,
+      "fraction_broad_error_pixels_covered": 0.9902757262432299,
+      "fraction_covered_pixels_with_broad_error": 0.4301985668960108
+    },
+    {
+      "camera": 21,
+      "covered_fraction": 0.6597916666666667,
+      "broad_error_fraction": 0.4106901041666667,
+      "fraction_broad_error_pixels_covered": 0.9209283155258235,
+      "fraction_covered_pixels_with_broad_error": 0.5732357120303126
+    },
+    {
+      "camera": 24,
+      "covered_fraction": 0.6938802083333333,
+      "broad_error_fraction": 0.3280078125,
+      "fraction_broad_error_pixels_covered": 0.9801516414592513,
+      "fraction_covered_pixels_with_broad_error": 0.4633327078251079
+    },
+    {
+      "camera": 26,
+      "covered_fraction": 0.6445833333333333,
+      "broad_error_fraction": 0.368359375,
+      "fraction_broad_error_pixels_covered": 0.9720042417815482,
+      "fraction_covered_pixels_with_broad_error": 0.5554702650290886
+    },
+    {
+      "camera": 29,
+      "covered_fraction": 0.40838541666666667,
+      "broad_error_fraction": 0.3376692708333333,
+      "fraction_broad_error_pixels_covered": 0.766398025681564,
+      "fraction_covered_pixels_with_broad_error": 0.6336883050631297
+    },
+    {
+      "camera": 31,
+      "covered_fraction": 0.5681770833333334,
+      "broad_error_fraction": 0.3195572916666667,
+      "fraction_broad_error_pixels_covered": 0.9870833672887295,
+      "fraction_covered_pixels_with_broad_error": 0.5551608763406362
+    },
+    {
+      "camera": 34,
+      "covered_fraction": 0.6248958333333333,
+      "broad_error_fraction": 0.313515625,
+      "fraction_broad_error_pixels_covered": 0.9796494725475537,
+      "fraction_covered_pixels_with_broad_error": 0.49149858309718286
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "archived_notebook_sha256": "12fb1bd68550a79ec03097ba53193c954e19e574f9de77f96bd5d85482682429",
+  "insufficient_support_fallback": true,
+  "max_coefficient_abs_difference": 0.0,
+  "max_forward_abs_difference": 0.0,
+  "max_gradient_abs_difference": 0.0,
+  "registered_background_unchanged": true,
+  "saturated_object_excluded": true,
+  "source_function": "_gc_appearance",
+  "ssim_gradient_max_abs_difference": 2.2118911147117615e-09,
+  "ssim_value_abs_difference": 6.705522537231445e-08,
+  "visits": 24
+}

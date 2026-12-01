@@ -1,0 +1,22 @@
+{
+  "heldout_scenes": [
+    63,
+    83
+  ],
+  "larger_grids_meeting_rule": [],
+  "passes_of_four": {
+    "oracle_10": {
+      "mixed_raw": 3,
+      "oracle_5": 3
+    },
+    "oracle_5": {
+      "mixed_raw": 1,
+      "selective": 1
+    },
+    "oracle_7": {
+      "mixed_raw": 2,
+      "oracle_5": 1
+    }
+  },
+  "reserved_scene": 15
+}

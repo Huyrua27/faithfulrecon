@@ -1,0 +1,10 @@
+{
+  "identical_selected_state_tensors": true,
+  "identical_validation_and_loss_csv": true,
+  "selected_step": 320,
+  "demo_source_and_weights_verified": true,
+  "independently_exported_identical_pngs": 12,
+  "disconnected_identity_check": true,
+  "release_source_sha256": "e72f99eae0e58c35dd892ffe000fd7759d81947043ae3712f7359018ab3661ec",
+  "checkpoint_sha256": "7a6cb18e83868b55e72ce69bd8c73fd3974c192ad6a2c1b6ad7aa759b323a353"
+}

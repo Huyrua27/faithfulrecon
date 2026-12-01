@@ -1,0 +1,16 @@
+{
+  "delta": {
+    "filename": "gc_benchmark_delta.zip",
+    "sha256": "84f4c832d769ffac489e4da131d13978c0e17a36065689119233350098e1cd7c",
+    "bytes": 501270836,
+    "new_members": 1439,
+    "indexed_parent_source_members": 308
+  },
+  "parent": {
+    "path": "outputs/shadow_cap/shadow_cap_evidence.zip",
+    "sha256": "9aed1a2aa880a1cbd88d4df34d93ecbfc13098feaacc5a3b495441d29c2c3581",
+    "bytes": 1690583508
+  },
+  "new_gc_checkpoints": 72,
+  "reused_capped_checkpoints": 36
+}

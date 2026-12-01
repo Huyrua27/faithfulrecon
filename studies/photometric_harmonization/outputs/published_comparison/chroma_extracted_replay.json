@@ -1,0 +1,25 @@
+{
+  "all_equal": true,
+  "archive_sha256": "ed0c402ef8520b0596754775515040abb8c6901be0442f1fe1a83f752ed1cc31",
+  "comparison_checkpoints": 72,
+  "freshly_regenerated": {
+    "by_camera.csv": "3b1327039f8d129440d9d56f53d88cb7cae6268f5306c88bf86cb7007b140c88",
+    "by_scene.csv": "1bb92d39fbf6cede49e9844ef6b8bc85b049e35b72f87932139f46ae34568b8f",
+    "by_seed.csv": "b723fdff31f779f8cc2b13480e3cf3abc6cccf46fed230e28f5a4c21efdb7809",
+    "common_by_camera.csv": "aaac86e2ca56c38c12df96a1cc2a5c3ce0d7e73a6f238a41df5e48527223f776",
+    "contrasts.csv": "d9c02daf984372dcb75502db87ea077d078517750a62cb786d0c0bfbeffb589c",
+    "geometry_audit.json": "100d76d72c177ffa1528eda90783db6f6eee98f01265e8f57b2873d05cd5cdbd",
+    "independent_check.json": "66b12583c0d938545a23ef164a7e85b97fe5afe15de991389ce4b02fb2ef48f8",
+    "input_by_camera.csv": "3b40d2d977ab6269b0f2e4cf1de42de2f90c13cafcd8e2aa7c99984e5d4caa3d",
+    "input_by_scene.csv": "a860d02c38ce9b5a858812af10428346fdb56bea13729b0134f42b244c1dad62",
+    "input_example.png": "3bef78da7ba218a3c8298edbeb06ccde475251137c474a6075109521b771dde6",
+    "overall.csv": "d5e888ff20e02b4d476c03d5fb851f875ff1acf2f5384deff02186e37e1a928d",
+    "paired_chroma.png": "48106b711873a59c496dbd2fb62c431dcf8a6886b75a5a83fdf9dc8828c378d6",
+    "paired_seeds.csv": "5c62b404f67a6a95d93322b9e139a6677060a4784d2ba51929add0136382ff17",
+    "raw_context_seeds_0_2.csv": "f7e526ea5ef9bd3931fb2b4155f459ffa58f1afba0f6e706338d1173d259c36b",
+    "reconstructions.csv": "c95f92c4681843256e23cc38b4d4c0e17f0db380900cb518af79da1ad7ec8d60",
+    "result_hashes.json": "66a3e9b366b62afb3d4099f4cca3614ef3723dc74acc765e1d23cb3b34048d81",
+    "rgb_by_camera.csv": "3f33ef76e83b4ff7b08b58440f370c6b1c867d0aa1405754e0c7f6dde237803a",
+    "sign_tests.csv": "04b1007a6e3be85567a5df09c2447bf07b2e2dfccb89dc62ebcf8e0eef17a7a8"
+  }
+}

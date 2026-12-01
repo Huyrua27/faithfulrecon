@@ -1,0 +1,7 @@
+# Preserve byte digests of historical code, receipts and result tables on every OS.
+outputs/** -text
+scripts/** -text
+historical_tools/** -text
+visualization/** -text
+third_party_notices/** -text
+assets-manifest.json -text

@@ -1,0 +1,25 @@
+scene,method,arm,region,depth_gain_mm,positive_seeds,opacity_change,coverage_change_pp,passed
+63,Frozen CHROMA,chroma,full scan,-16.358358763779293,0,0.07580705393616294,0.0,False
+63,Frozen CHROMA,chroma,object,-2.0206329745607357,1,-0.04550277931382268,0.0,False
+83,Frozen CHROMA,chroma,full scan,36.74111674088304,3,-0.06713891738549697,0.0,True
+83,Frozen CHROMA,chroma,object,14.910581635239327,2,-0.04447081395614453,0.0,True
+63,"GC-ILA, original nonwhite rule",gc_literal,full scan,-5.267420892265079,1,0.027800577291590134,0.0,False
+63,"GC-ILA, original nonwhite rule",gc_literal,object,-0.7164850066680598,1,-0.01740074419132077,0.0,False
+83,"GC-ILA, original nonwhite rule",gc_literal,full scan,30.05191565728941,2,-0.047207706177702015,0.0,True
+83,"GC-ILA, original nonwhite rule",gc_literal,object,21.072864723708946,2,-0.03848568813662939,0.0,True
+63,"GC-ILA, foreground fit",gc_mixed,full scan,3.2510982615289947,2,0.026232802508893333,0.0,False
+63,"GC-ILA, foreground fit",gc_mixed,object,2.8999953950192947,2,-0.042943988010831095,0.0,True
+83,"GC-ILA, foreground fit",gc_mixed,full scan,-4.3451976557562135,2,0.047063263784210406,0.0,False
+83,"GC-ILA, foreground fit",gc_mixed,object,-6.308713188833296,2,0.07355582811798904,0.0,False
+63,Learned 5×5 predictor,learned_field,full scan,-3.308524967734158,1,0.03281797759645955,0.0,False
+63,Learned 5×5 predictor,learned_field,object,4.533515721086821,3,-0.0483451266221628,0.0,True
+83,Learned 5×5 predictor,learned_field,full scan,12.857318792530725,1,-0.01191142853222634,0.0,False
+83,Learned 5×5 predictor,learned_field,object,-8.378377404363583,1,0.07590830994796464,0.0,False
+63,Classical dense 5×5 (weaker prior),local_weak_prior,full scan,-32.23539250061814,0,0.09557556495711217,0.0,False
+63,Classical dense 5×5 (weaker prior),local_weak_prior,object,0.8173860367853472,1,-0.06233693605867636,0.0,False
+83,Classical dense 5×5 (weaker prior),local_weak_prior,full scan,-8.629173560796488,2,-0.018999501572525983,0.0,False
+83,Classical dense 5×5 (weaker prior),local_weak_prior,object,-23.979787157143164,1,0.0729341121062189,0.0,False
+63,Saturation-mask-only control,sat_only,full scan,-4.1336546242408145,1,0.023894122680370573,0.0,False
+63,Saturation-mask-only control,sat_only,object,-2.1269875241487384,1,-0.007702632205110489,0.0,False
+83,Saturation-mask-only control,sat_only,full scan,13.154103223445375,3,-0.001082469212019747,0.0,True
+83,Saturation-mask-only control,sat_only,object,9.110299209683118,2,0.00968507352269408,0.0,False

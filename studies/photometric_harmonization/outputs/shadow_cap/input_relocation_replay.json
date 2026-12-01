@@ -1,0 +1,19 @@
+{
+  "relocated": true,
+  "cpu": true,
+  "scenes": 6,
+  "exported_images": 144,
+  "reproduced": {
+    "outputs/shadow_cap/input_effects_by_camera.csv": "dfe9f9e6686d3401a21cf90eaa7d14ae40fa51cb3bdc41e9121675b7db643308",
+    "outputs/shadow_cap/input_effects_by_scene.csv": "48e77af21e108cbeeeb32f597e1fb0f6d7165e590009f912b0ebebef54894f9b",
+    "outputs/shadow_cap/input_effects_summary.csv": "28ccb0161ef84ab226ae976d6f7048a302aa37621e2fe39e4dc1e429062cbbc8",
+    "outputs/shadow_cap/input_effects.md": "90f5959af5e10427016eec7efbae7774c5ac1ebef08a93ac1dc83f7f6917823e",
+    "outputs/shadow_cap/cap_input_audit.json": "53a90add74f4252db80ffd10f0c3f771babc506a29fe518885edc825d04510e1",
+    "work/shadow-cap-exports/scan105/manifest.json": "3a810ed766d35e145db2f6181790852b764e959c8300f204a29a1dca39872d72",
+    "work/shadow-cap-exports/scan106/manifest.json": "6a856a68f7ee02a92328f323879c5557d663660b9daddb582e49abfd1117ff26",
+    "work/shadow-cap-exports/scan110/manifest.json": "618602d78798ddb7cbb605aed37177e467034dbb99b3868a72e5b3c7ef007290",
+    "work/shadow-cap-exports/scan114/manifest.json": "f667214857a6ac23abd529990d583fed3bf80ea63ca4260e9299638c5b48bdd0",
+    "work/shadow-cap-exports/scan118/manifest.json": "e282caedaf299cf96a9bc3f973355ab56fdeb1205af3fa944558e664900a277a",
+    "work/shadow-cap-exports/scan122/manifest.json": "1619bc207a55f0f625251cf3259b47a149a387497cdef04998e8206a9b70f998"
+  }
+}

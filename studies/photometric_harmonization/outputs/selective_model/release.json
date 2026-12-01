@@ -1,0 +1,17 @@
+{
+  "model.zip": {
+    "entries": 96,
+    "bytes": 4728384,
+    "sha256": "57f2edb8062a1f1dadf1732c509565a39226a213e3eb313b8676b9f7d26d1bb5"
+  },
+  "prepared_data.zip": {
+    "entries": 132,
+    "bytes": 160411275,
+    "sha256": "0f9ee0efe37550a6394ce57916e870b6b977b8fbf13cc4f8267c44211834d566"
+  },
+  "geometry_evidence.zip": {
+    "entries": 547,
+    "bytes": 249851219,
+    "sha256": "5931e827a5f91163bc1cdbd5bcf808b9232fac783021521c2bf8f76533068096"
+  }
+}

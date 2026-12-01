@@ -1,0 +1,61 @@
+{
+  "scenes": [
+    {
+      "scene": 105,
+      "manifest_sha256": "3a810ed766d35e145db2f6181790852b764e959c8300f204a29a1dca39872d72",
+      "target_sha256": "e86c5bc6278175b3d77bfe2cf681931e34909956facb1efbf8f3df971e32631e",
+      "matched_four_archived_masked_diagnostics": true,
+      "previously_scored_full_rmse_verified": true,
+      "unchanged_pixel_fraction": 0.9619827178030304
+    },
+    {
+      "scene": 106,
+      "manifest_sha256": "6a856a68f7ee02a92328f323879c5557d663660b9daddb582e49abfd1117ff26",
+      "target_sha256": "6d43cf256f4acdaa95353dea76a05ecccaf3f7e28132869f16b689f293bcacc5",
+      "matched_four_archived_masked_diagnostics": true,
+      "previously_scored_full_rmse_verified": true,
+      "unchanged_pixel_fraction": 0.9728894412878788
+    },
+    {
+      "scene": 110,
+      "manifest_sha256": "618602d78798ddb7cbb605aed37177e467034dbb99b3868a72e5b3c7ef007290",
+      "target_sha256": "9b2adc2a49596344b6d2c592246ba3b457ecfeaf2bdb49056bcbacfaf26e0a01",
+      "matched_four_archived_masked_diagnostics": true,
+      "previously_scored_full_rmse_verified": true,
+      "unchanged_pixel_fraction": 0.9905326704545454
+    },
+    {
+      "scene": 114,
+      "manifest_sha256": "f667214857a6ac23abd529990d583fed3bf80ea63ca4260e9299638c5b48bdd0",
+      "target_sha256": "7c8e1fb32f0b1ef5bc884a8a236a8ac30282c38e4b90713f73a9d30ccee25460",
+      "matched_four_archived_masked_diagnostics": true,
+      "previously_scored_full_rmse_verified": true,
+      "unchanged_pixel_fraction": 0.8997679924242424
+    },
+    {
+      "scene": 118,
+      "manifest_sha256": "e282caedaf299cf96a9bc3f973355ab56fdeb1205af3fa944558e664900a277a",
+      "target_sha256": "a412f640802b3689b878f13cf447c178a53133d05563fa947c83059c05ba1672",
+      "matched_four_archived_masked_diagnostics": true,
+      "previously_scored_full_rmse_verified": true,
+      "unchanged_pixel_fraction": 0.9979734848484848
+    },
+    {
+      "scene": 122,
+      "manifest_sha256": "1619bc207a55f0f625251cf3259b47a149a387497cdef04998e8206a9b70f998",
+      "target_sha256": "16babf4638f6ad6df9a573c65742ee2a5e973863d9583af18bfc23f61bfbb920",
+      "matched_four_archived_masked_diagnostics": true,
+      "previously_scored_full_rmse_verified": true,
+      "unchanged_pixel_fraction": 0.9982634943181818
+    }
+  ],
+  "images_verified": 144,
+  "canonical_score_cameras": 66,
+  "previous_measurements_verified": 48,
+  "reference_table_sha256": "fbc81da3c071aa0ef30cbbc30b2aae1b4e191f7bfb6e6c85a755f0f46a9a5512",
+  "export_source_sha256": "aa9782da8355b119ccf5cb0f9cef166be71b844f13adc0b11160b697f6ff9024",
+  "score_source_sha256": "23a20a3f2e62256f09e7ba21c32fac5ebc51c888b81157c6592606afbb5e5a3e",
+  "cap_applied_after_support_and_gamut": true,
+  "new_model_fits": 0,
+  "repeat_image_source": "full"
+}

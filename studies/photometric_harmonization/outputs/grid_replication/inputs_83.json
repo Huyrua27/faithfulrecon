@@ -1,0 +1,69 @@
+{
+  "arms": [
+    "mixed_raw",
+    "oracle_5",
+    "oracle_10"
+  ],
+  "input_hashes": {
+    "mixed_raw": {
+      "images/007.png": "2ce6e5f28f39c1642db4b74227a0ed3699dc154d78a891880f9022f2655acced",
+      "images/008.png": "61e3e08e8b0ebfcbb1bf0032a970b17979724d2f546eb46843ad24cd6847fa8a",
+      "images/010.png": "f5cae78590a0d3220b8323fcb9d279ce285148a0eaacfb22f2e9f3ed5b2685e8",
+      "images/013.png": "93c47965023f5c72ece8539ad250350160db8d0902b88f4ddbbd182e4bd43d9a",
+      "images/015.png": "bb87c030f70f20c328b79efa9f0ce74516e8940be2b9199a0ce8106d37f1f339",
+      "images/018.png": "a99098806b91a9a78c6c54406cecc2e967e2bd66d8b50d407a6867d288633a52",
+      "images/022.png": "763e5c6d782fdff1dae9371c601593f3ce997fc71dd8c0d1337b748cf8ccc29d",
+      "images/023.png": "193dd261e11bd38cebc67bf604e93274f28b56cd4095bd407dc25fa6c59de2b2",
+      "images/026.png": "6a3c5c6e0c84a1d59503f193c6502dcb650a1a419027f882a16b221da128aba0",
+      "images/027.png": "ba7280798713f97ffb9ae489b6778a1eb446ba31de8e0ad84b370e23cdd8b318",
+      "images/032.png": "0af9c1238665c2b2a03cc68613b9007c39747ebee0394a45087eba1aa3928670",
+      "images/034.png": "69ffa654c5bf29ee6dd1925150cc8fd1a8501d3ecbd4e8555b914887a1d2a1ae",
+      "sparse/0/cameras.txt": "15ff05a051a93fbb9f7321c7833aac17848e53d0e245884c4eddbc10883ba7df",
+      "sparse/0/images.txt": "f891f3d999be0a068bbf1edd24e97b2a2323bb7c252e6e81d05fff5a13079b9e",
+      "sparse/0/points3D.ply": "48008f6b51882a04c762957d002a33d67202ab09e04aff19efde2c0bab6296b3"
+    },
+    "oracle_10": {
+      "images/007.png": "29bef1b49e6981b0a6b672ae1535d689588def8dbfe0ce6678c278cfd42ea19c",
+      "images/008.png": "2c21d00031558df96f3171a2cefea51d7426d9aaebbe152fe63765e85233842f",
+      "images/010.png": "1fd7f08abb3ef39abc7172078468978e408f9b5bfb38c1494ab05f92d03fb9f3",
+      "images/013.png": "d2f30a2a0375ded4795fba48199ec9eab4b43aabb163e7c2dd4d71a4df2f769b",
+      "images/015.png": "eb2356f917581e23dfeacbcc7fcc564285ce6f8894cc102d1a31034fb559cad3",
+      "images/018.png": "a99098806b91a9a78c6c54406cecc2e967e2bd66d8b50d407a6867d288633a52",
+      "images/022.png": "cc6fe14f1330db024237ba86eedd33bd450888d40a1f2c9d554ff604b63dcc7b",
+      "images/023.png": "3841a4fa10bc23a5c31f24aa663fe322b3872771e0e1526858ea74dc28f63754",
+      "images/026.png": "b0d2e9c37ae405b148608aaf97a93373bbf14de779f2ccef9b27d8c2fdfaf8b8",
+      "images/027.png": "a5aff5efd86c6db5e8624ec422caf22d8de227799c569e783b7afc8c14469151",
+      "images/032.png": "642e3b4f151f57ce20ce955363e9ed623d824a3fa83b07b7944fb2c8cdf48b9e",
+      "images/034.png": "8183adb67c84ac9d1239e5a00f09df1dbdee1b6dabe845d00b8147356f84e768",
+      "sparse/0/cameras.txt": "15ff05a051a93fbb9f7321c7833aac17848e53d0e245884c4eddbc10883ba7df",
+      "sparse/0/images.txt": "f891f3d999be0a068bbf1edd24e97b2a2323bb7c252e6e81d05fff5a13079b9e",
+      "sparse/0/points3D.ply": "48008f6b51882a04c762957d002a33d67202ab09e04aff19efde2c0bab6296b3"
+    },
+    "oracle_5": {
+      "images/007.png": "a13ce96798fc8c9f68c7b79b129925c7775e7562cf6cff13d3cebf31414abb42",
+      "images/008.png": "17aa89e493777c34ec4aae5f546aeea7e6dbb97bcf0b0b91704fa69e3871c908",
+      "images/010.png": "0c580d767d06fdd054b9cfdf06269bf709b714f169fbbc0f1177e7b26d632f99",
+      "images/013.png": "bfbb559f73f8b22142ca1abcd783d2db6eb2529ce84d0ce2b0dc2cfd0f50b09e",
+      "images/015.png": "2edee782fe4b3be0dd66459ff608b30300b3ad9b682d8c582ad4651802127be4",
+      "images/018.png": "a99098806b91a9a78c6c54406cecc2e967e2bd66d8b50d407a6867d288633a52",
+      "images/022.png": "c267d8cf6d0fd03e6a7575b9db7df2517f2cb2979fe53626c22aa31cade96c44",
+      "images/023.png": "fe6e9ff6f0571a675b85a3e8cca025ab08924686922863dc3dee467f92cef6b2",
+      "images/026.png": "9ac09376e795e7944fb751c04dfb09f7a06fe0495251f2a9191f6c5a1dfbb986",
+      "images/027.png": "36c7f388aa98574e1a277a58425c2dce52f6699631f1b8e6b40fa4b76ef447c5",
+      "images/032.png": "ae8b1ee331f17f6840df16b643e49d24b3cd2a17a6ba1d46cbe559c3013495c4",
+      "images/034.png": "c2f744d20d1d0cf5ff3526ef16a4ba2a9fae89fb57491523bc9950251d93906f",
+      "sparse/0/cameras.txt": "15ff05a051a93fbb9f7321c7833aac17848e53d0e245884c4eddbc10883ba7df",
+      "sparse/0/images.txt": "f891f3d999be0a068bbf1edd24e97b2a2323bb7c252e6e81d05fff5a13079b9e",
+      "sparse/0/points3D.ply": "48008f6b51882a04c762957d002a33d67202ab09e04aff19efde2c0bab6296b3"
+    }
+  },
+  "original_reference": "109382df5b04a6e3e0a90f08ec55678b12fca7c796117cd0940045776c9ec895",
+  "protocol_sha256": "87de6037ed91d18d5b87cbfb4f089af97d5f6cd995f1446238dfccafb6b02401",
+  "scene": 83,
+  "seeds": [
+    3,
+    4,
+    5
+  ],
+  "source_sha256": "fc7abdfece06f8f8d3b5ba219776f1c4f4fc6beaf2db073bf95f2df07a62c5f8"
+}

@@ -1,0 +1,138 @@
+{
+  "actual_models": 108,
+  "candidate": "capped",
+  "combined_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "file_sha256": {
+    "common_rays_by_camera.csv": "f5cf99cb1d13ff7b1f94ad3c065b2c50cfdb2474fcfb2262d19326e9e63e5496",
+    "geometry_audit.json": "6f2be9a28de12dc23033326e6a9ca0f090b1484e92e9efb43e8543e2218bab7b",
+    "geometry_by_camera.csv": "50838cd0f3c01eecadf1296c8959d93bc7ebb88a9b1852ae748f01690199362d",
+    "geometry_by_scene.csv": "bb2043df1eb96956bfcac478a767fdd98fb9b370e5643bb0d12ddcf7210a59e1",
+    "geometry_by_seed.csv": "2e8c04e561148339541c02221679e931711a7e357a4c43baf9f988d60c8e5f12",
+    "geometry_overall.csv": "9c8bbbb203544bfd55399873da751cf329d156e73aae3e5ba282da2921fcc22c",
+    "geometry_report.md": "f96fbb6fce7a1d5e4954e6f54b4e8a4b0d77a4fd91883a93f45eacc69eaba930",
+    "paired_scenes.csv": "2067f75a0ea271f18188309df5287dbd60e95962455f2234456bf4f4b508dab6",
+    "paired_seeds.csv": "f5f34c02c9dd291aceac41041fa6a0be52a35fc2906f43bb56ff8e87a91ddd39",
+    "paired_summary.csv": "1c95a68df887828b74e8648df2fd203fb0fd1cdaa748f69e6b0f1ee2486b18f1",
+    "reconstructions.csv": "9aeb8dc02bd83446aaa81ead730d3986adebb875eac65de0ee0e1d760e8f3230",
+    "rgb_by_camera.csv": "dba42db311ae2cd4a6d8af28da2919474f7d19da7db204dab7720334c6ee7476",
+    "rgb_by_scene.csv": "bdfe55c5877785297ef3f534f95837789c11f4ced1208d45546370cec2bda31c",
+    "rgb_by_seed.csv": "57ed279b827ac6d674fabe3e09e9b4aea9e82938d99386ed65541c1a71e69494",
+    "rgb_overall.csv": "db78edd0df7d71e7e47dd374cf44d922d492c97ba0ed6ec648875e9ccc1ada12",
+    "rgb_paired_scenes.csv": "c961e7177ba878af816f460fe839fb8f49df01a956c785462c0ff22c4ae9b7ec",
+    "rgb_paired_seeds.csv": "aeed12821974441abb36ba8a8dcb65d85aff8a74424333a2531f664f3e152492"
+  },
+  "method_contrasts": {
+    "gc_literal": {
+      "both_combined_sign_tests_below_005": false,
+      "combined_tests": [
+        {
+          "common_depth_gain_mm": 0.6184088685153963,
+          "common_fraction": 0.9964296580358386,
+          "comparator": "gc_literal",
+          "coverage_delta_pp": 0.0037711237923127583,
+          "depth_gain_mm": 0.5446388274138053,
+          "group": "combined",
+          "loss_scenes": 2,
+          "opacity20_delta": 0.02016521650763008,
+          "p_one_sided": 0.34375,
+          "region": "full scan",
+          "scorable_scenes": 6,
+          "tie_scenes": 0,
+          "win_scenes": 4
+        },
+        {
+          "common_depth_gain_mm": 1.9053014916706372,
+          "common_fraction": 0.9987782018686064,
+          "comparator": "gc_literal",
+          "coverage_delta_pp": 0.05272503193584046,
+          "depth_gain_mm": 1.874706494370168,
+          "group": "combined",
+          "loss_scenes": 3,
+          "opacity20_delta": 0.01555235320457503,
+          "p_one_sided": 0.65625,
+          "region": "object",
+          "scorable_scenes": 6,
+          "tie_scenes": 0,
+          "win_scenes": 3
+        }
+      ],
+      "passing_both_supports_by_triplet": {
+        "both": [],
+        "fresh": [],
+        "original": [
+          114,
+          118
+        ]
+      }
+    },
+    "gc_mixed": {
+      "both_combined_sign_tests_below_005": false,
+      "combined_tests": [
+        {
+          "common_depth_gain_mm": 3.884030752126344,
+          "common_fraction": 0.996465369634652,
+          "comparator": "gc_mixed",
+          "coverage_delta_pp": -0.04684555531004886,
+          "depth_gain_mm": 4.0090819321156745,
+          "group": "combined",
+          "loss_scenes": 1,
+          "opacity20_delta": 0.011911205214507871,
+          "p_one_sided": 0.109375,
+          "region": "full scan",
+          "scorable_scenes": 6,
+          "tie_scenes": 0,
+          "win_scenes": 5
+        },
+        {
+          "common_depth_gain_mm": 3.3069862199946436,
+          "common_fraction": 0.998947034461764,
+          "comparator": "gc_mixed",
+          "coverage_delta_pp": 0.03584177262008615,
+          "depth_gain_mm": 3.2974342675891126,
+          "group": "combined",
+          "loss_scenes": 2,
+          "opacity20_delta": 0.006162392335423174,
+          "p_one_sided": 0.34375,
+          "region": "object",
+          "scorable_scenes": 6,
+          "tie_scenes": 0,
+          "win_scenes": 4
+        }
+      ],
+      "passing_both_supports_by_triplet": {
+        "both": [],
+        "fresh": [
+          105,
+          110,
+          114
+        ],
+        "original": []
+      }
+    }
+  },
+  "new_gc_models": 72,
+  "preprocessing_checkpoint_sha256": "06deea5877887dbc9366fb7089d3b1712903ce6018dd74d091447f462f6ee229",
+  "previous_release_sha256": "9aed1a2aa880a1cbd88d4df34d93ecbfc13098feaacc5a3b495441d29c2c3581",
+  "primary_advantage": false,
+  "primary_comparator": "gc_mixed",
+  "protocol_sha256": "26895fe40019b882e8b659d775d3985d02a078ff8675da4a1cd09f2112bcf2d5",
+  "reused_capped_models": 36,
+  "scenes": [
+    105,
+    106,
+    110,
+    114,
+    118,
+    122
+  ],
+  "scorer_sha256": "9554afd045653de6480c6f7fdceb4ec5414cc1a868698d0849e832dc710e66a7",
+  "secondary_comparator": "gc_literal",
+  "shadow_masks_sha256": "c8db83ebdde2c7eb057fa8fe7235c7a6de57dd260a2e26c3d7c6cdeb0001dfda"
+}

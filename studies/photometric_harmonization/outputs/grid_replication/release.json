@@ -1,0 +1,12 @@
+{
+  "fresh_runs.zip": {
+    "bytes": 104705807,
+    "entries": 276,
+    "sha256": "c5391ab4a197faab1bf86f0fde60b6c1a6a65fcf25f3bb51a4245e853c2a5e56"
+  },
+  "replication.zip": {
+    "bytes": 6670536,
+    "entries": 115,
+    "sha256": "e8a07da47f8d3a8af44064b877800be56d65f2e5487cc8ded6da15cf6ddaf13a"
+  }
+}

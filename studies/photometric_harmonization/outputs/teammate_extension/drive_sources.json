@@ -1,0 +1,219 @@
+{
+  "run_entries": 628,
+  "run_folder_count": 628,
+  "results_collections": [
+    "v5",
+    "v3",
+    "v2",
+    "final",
+    "rq1b",
+    "photometric"
+  ],
+  "inspected_files": [
+    {
+      "path": "colab_v4_v5_cags.ipynb",
+      "size": 883493,
+      "sha256": "c6af228e2e3b1fa2d612bacc34e658f80c2944a533455f1e3e9d3dde2191590b"
+    },
+    {
+      "path": "colab_v3_causal.ipynb",
+      "size": 575265,
+      "sha256": "12fb1bd68550a79ec03097ba53193c954e19e574f9de77f96bd5d85482682429"
+    },
+    {
+      "path": "colab_v2_mechanism.ipynb",
+      "size": 441718,
+      "sha256": "882d620e67cf1f489348d489020c646a91e8c2b9f48b2204f3a2b2aaab1082ee"
+    },
+    {
+      "path": "colab_rq1_final.ipynb",
+      "size": 110501,
+      "sha256": "76e0af6f7ecac801d1290c672e9eae9d1ba4d6f4a927769511cf646ddfcc2e49"
+    },
+    {
+      "path": "colab_photometric_rq1.ipynb",
+      "size": 1189859,
+      "sha256": "d4c90428c571b23413900026691959b8bb9f6e16c2884b11a947d4502847ce13"
+    },
+    {
+      "path": "colab_rq1_followup.ipynb",
+      "size": 132312,
+      "sha256": "78917fc2e69a63d96e3fde019c56308b70daefe6b4920b386d70ae8827c3779e"
+    },
+    {
+      "path": "results/v5/v5_final.csv",
+      "size": 171617,
+      "sha256": "acc2e86f774726624b1040f337da9e4cea6156ff1bcbac066124adf605043593"
+    },
+    {
+      "path": "results/v5/v4_coverage.csv",
+      "size": 1243,
+      "sha256": "8d3f07fb8ebeeff28b0f94e4a57ed04e6e15ac2f7abbb1d1f7982d06077a3f5c"
+    },
+    {
+      "path": "results/v3/v3_final.csv",
+      "size": 418609,
+      "sha256": "d61f837cd67d6451b19e30af573c6e72117094959ef8794a5d6f8b2f0d7860db"
+    },
+    {
+      "path": "results/v2/old_v2eval.csv",
+      "size": 137530,
+      "sha256": "e216813422a841014e3f07e746917ff230abdd8c76e737bbb9e379e4ddc47748"
+    },
+    {
+      "path": "results/final/default_pool16.csv",
+      "size": 19470,
+      "sha256": "38b0e461c5e925fd2f8236712e757d603956fd03077574e7db58dea15d187dc2"
+    },
+    {
+      "path": "results/final/final_strict_pool16.csv",
+      "size": 166141,
+      "sha256": "1cb4565dd5b73e08deed33825970415e1f2d6ec9430f8457b56c485d8aeba2a9"
+    },
+    {
+      "path": "results/rq1b/E3_views.csv",
+      "size": 16400,
+      "sha256": "a6aaf8191b56bd6fc1a80ca3931a9087e1fd7b6560f8642f850bc90b3ec02ecf"
+    },
+    {
+      "path": "results/rq1b/E1_pixel.csv",
+      "size": 5863,
+      "sha256": "8fc4f4eed15df41ca6d3fac82236427661dc772057cd39a751924750de7abbf2"
+    },
+    {
+      "path": "results/rq1b/E4_affine.csv",
+      "size": 8508,
+      "sha256": "60e22c7134c70c2465744555c49339d62b5c68b7b1e7e0d913f35163011ce1ce"
+    },
+    {
+      "path": "results/rq1b/E0_scan63_83.csv",
+      "size": 8512,
+      "sha256": "63e3472ed95c4d2ce2b4180f518805eee92053964ddf221d082ec085bbd99442"
+    },
+    {
+      "path": "results/rq1b/E6_compare.csv",
+      "size": 16847,
+      "sha256": "4994fe6bdde0bf58bf607f1092b73f97d006c9db54504045bb5daa9b631abe23"
+    },
+    {
+      "path": "results/photometric/floater_metrics_all.csv",
+      "size": 5143,
+      "sha256": "b70647dd9a3cbea938aae89b889c2aa2dd0a2e243553f613183a451121449da5"
+    },
+    {
+      "path": "runs/v5_pc_std_cags_dtu_scan83_v8/config.yaml",
+      "size": 1266,
+      "sha256": "9a7228ad9d5483e82cb6e118f7327c8e1f3590338daab311a1ff9fb072e6edd2"
+    },
+    {
+      "path": "runs/v5_pac_std_van_dtu_scan63_v8/config.yaml",
+      "size": 1192,
+      "sha256": "7535669d2d3a13bb0f9009efe6c80364730e4cdb6f03a2b19c41deca08870a38"
+    },
+    {
+      "path": "results/v5/det/r0_metrics.csv",
+      "size": 38261,
+      "sha256": "472c5e3350d8a0ae8264389cfd013a90bb5add0c4920eab94bc194b517b80a6f"
+    },
+    {
+      "path": "runs/v5_pc_std_van_dtu_scan83_v8/seed_1/base.pt",
+      "size": 26087901,
+      "sha256": "f0951364aa42317de279f8a983230c7f9d074a8ac9f9d62df1a9844afc14c42d"
+    },
+    {
+      "path": "runs/v5_pc_std_van_dtu_scan83_v8/seed_0/base.pt",
+      "size": 25408029,
+      "sha256": "45010769651558e5a895fd8b89e8823fe3968b6dd4334bc103a4d68732bba15a"
+    },
+    {
+      "path": "runs/v5_none_std_van_dtu_scan83_v8/seed_1/base.pt",
+      "size": 19444317,
+      "sha256": "0288524151e73f2593ff83e28ed4c2624dfa18e51ff6ea7b71a3dd3991792b4d"
+    },
+    {
+      "path": "runs/v5_none_std_van_dtu_scan83_v8/seed_0/base.pt",
+      "size": 19903965,
+      "sha256": "16a2e8405e1ec800b62e42e745f084dcf57e965f18e77f46a8f5ec8e02b7dcc6"
+    },
+    {
+      "path": "runs/v5_pc_std_van_dtu_scan63_v8/seed_1/base.pt",
+      "size": 33287901,
+      "sha256": "b7786c952722c2557c8a33606072ba46c897552ee1dff500a47acea008c1e0ad"
+    },
+    {
+      "path": "runs/v5_pc_std_van_dtu_scan63_v8/seed_0/base.pt",
+      "size": 32313693,
+      "sha256": "555be491a8a9f058b54c4a6f8609d2929c8e239656957cd6f2ecbdd9fd5bc8a7"
+    },
+    {
+      "path": "runs/v5_none_std_van_dtu_scan63_v8/seed_1/base.pt",
+      "size": 22992477,
+      "sha256": "3e0724148b180ab493a0b77005d426b6f3323d4f8208ac06bcfd12397263d0a8"
+    },
+    {
+      "path": "runs/v5_none_std_van_dtu_scan63_v8/seed_0/base.pt",
+      "size": 22474845,
+      "sha256": "e3d9c7e271013d88b849e3238801fa2c0928a73a734c514f8e99a6acdbbc8799"
+    },
+    {
+      "path": "runs/v5_pc_std_van_dtu_scan83_v8/config.yaml",
+      "size": 1139,
+      "sha256": "93035258304a98e22d880c07cf71091038dd83c67c629940a1ae69324429b36f"
+    },
+    {
+      "path": "runs/v5_none_std_van_dtu_scan83_v8/config.yaml",
+      "size": 1082,
+      "sha256": "a25020a9aa591ecedf70ff9dc9ae1da818da33f7ce7afc6dd7d06849fd40b38d"
+    },
+    {
+      "path": "runs/v5_pc_std_van_dtu_scan63_v8/config.yaml",
+      "size": 1139,
+      "sha256": "992d970efd31fe1e9a7c541e354ed6503ebb1ed488077c252ef36d06d9c6225f"
+    },
+    {
+      "path": "runs/v5_none_std_van_dtu_scan63_v8/config.yaml",
+      "size": 1082,
+      "sha256": "b858c732e9567066ea2bfc15cb6faca11e9b4ede4ba3940f5e31556f2aace1a9"
+    },
+    {
+      "path": "data/dtu/scan63/cameras_sphere.npz",
+      "size": 95354,
+      "sha256": "784989db8e96b43fe4723dfe2fbcb86d3d65612cd1e1ee20a5bdbda52ad74a90"
+    },
+    {
+      "path": "data/dtu/scan83/cameras_sphere.npz",
+      "size": 124574,
+      "sha256": "b4f8932da24d5f3bbf3b2823298685cb8aced6e70ca384a968783d4f2043f03a"
+    },
+    {
+      "path": "data/dtu/scan63/mask/011.png",
+      "size": 52702,
+      "sha256": "6dc34b8eee1ec2b3f671b1910ba2d86ab446f3cc9c0f664da60ff4ed50911d38"
+    },
+    {
+      "path": "data/dtu/scan63/mask/018.png",
+      "size": 42479,
+      "sha256": "5e7d9ad106083ed4f493eaa90309a8c83b2db0a6d338e1af3f5389cee3ea7e7f"
+    },
+    {
+      "path": "data/dtu/scan63/mask/027.png",
+      "size": 74331,
+      "sha256": "db0cf8a12deff4c6542e61c5083807f611c08c1e26c139713bb075e78ae33095"
+    },
+    {
+      "path": "data/dtu/scan83/mask/011.png",
+      "size": 58472,
+      "sha256": "37ad4c41f1df9092ccda33c777ff0d162ca23c23aac82590989e57f791168430"
+    },
+    {
+      "path": "data/dtu/scan83/mask/018.png",
+      "size": 62898,
+      "sha256": "a479fa02d908ccdd19554483f7c4ee6fddbc2e569fe83dc3e4a51b7bdb167c25"
+    },
+    {
+      "path": "data/dtu/scan83/mask/027.png",
+      "size": 56958,
+      "sha256": "b61b2793fa8273a206c3c6e17f205f42f5da7e9b6eab834723a5316854d93bd4"
+    }
+  ]
+}

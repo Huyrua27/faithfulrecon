@@ -1,0 +1,8 @@
+{
+  "source_sha256": "6f6381657c9dd202ac61650429217d28427895a26030806686649fc5c55ee67d",
+  "score_files": {
+    "lpips_by_camera.csv": "b5f93db9fa43831cfc432709e8d275ec194e88745fc7bd334036d781ac2c950e",
+    "lpips_by_scene.csv": "4d92912ab2ce7922380599092de6ab599432940e0681c0f1101567aa932bbbb2"
+  },
+  "byte_identical": true
+}

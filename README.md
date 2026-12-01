@@ -217,6 +217,10 @@ All stages are cached under `runs/`, so interrupted runs resume where they stopp
   identification.
 - Phase 0 used 3 seeds; its decision rule is a pilot heuristic, not a significance test.
 
+## Related research
+
+[Photometric harmonization for sparse-view 3DGS](studies/photometric_harmonization/) tests how correcting mixed-light input photographs affects held-out appearance, scanned depth and premature opacity. The study includes the classical controls, learned model, comparisons with GC-ILA and CHROMA, and reproduction instructions.
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow, and [docs/data_format.md](docs/data_format.md)

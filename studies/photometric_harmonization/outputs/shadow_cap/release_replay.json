@@ -1,0 +1,62 @@
+{
+  "byte_identical_score_tables": 26,
+  "hashes": {
+    "cap_surface_camera.csv": "8ec619a54012c44bda016aa0fd0704d7c522800d7eae7e11dcfa572325ea36b3",
+    "cap_surface_contrasts.csv": "0c22dd9d8d84212f1d48398942d453ceeba6967aa372ad71df23a5e9870baf5d",
+    "cap_surface_counts.csv": "fac1cdb35ddc88d391aeb3742f6caf4fb105814f7d67e80f06abde6a0ad840af",
+    "cap_surface_object.csv": "f8cf4169b59e6f84b20ce52575463b3f29bea241f3ae0b5e4d38621f796175e4",
+    "cap_surface_seed.csv": "06114dec4f3dd79eccba6eb37f915d4ee021dd5954e1387d3783e77a5b8f7cd0",
+    "cap_surface_specificity.csv": "68dea63f32bf4770f12dcbc94f93c701c48c9c43ed8b6f8a35727f1a5f4caf4e",
+    "common_rays_by_camera.csv": "898c5fb5f5194607c5a4ed5580252a7ad1646f05071840817986b298ed6f92e1",
+    "control_geometry_by_camera.csv": "00efe1402d8deebcd765843605b00eeb4d5f302cf2a6b3c071a52e8792e3b0bc",
+    "control_geometry_by_seed.csv": "242445a54122aef2f7a5eaffe8837396bc6143e5dedaf764bea2ca665c1a8c4c",
+    "curve_replication_by_scene.csv": "37e900159efa311563689efa3c3829e282775cf8381a8f09da8d34b1fd1aaf69",
+    "exploratory_cap_vs_curve.csv": "cfb4598acdd097bff6d7e208d9d6d2163c9b164dafc8588c10d32ef357c681af",
+    "fresh_method_overview.csv": "edc4f954c5d9c1d4aad70fb2eb26b05e587474ac40317bf644c2c4d680335f3d",
+    "geometry_by_camera.csv": "81af343a9bb63071548babdb2f6fc6c28cded8219e523eb35c93deafb3566ddc",
+    "geometry_by_scene.csv": "b49d8a7a1167098d7440489d9e000d3966da1ddef7f0cca63f59c9c4c3107362",
+    "geometry_by_seed.csv": "b921375c85df463265040f7c73bbb538e19060baed9259a5b09cbf09cc01bf25",
+    "input_effects_by_camera.csv": "dfe9f9e6686d3401a21cf90eaa7d14ae40fa51cb3bdc41e9121675b7db643308",
+    "input_effects_by_scene.csv": "48e77af21e108cbeeeb32f597e1fb0f6d7165e590009f912b0ebebef54894f9b",
+    "input_effects_summary.csv": "28ccb0161ef84ab226ae976d6f7048a302aa37621e2fe39e4dc1e429062cbbc8",
+    "paired_seeds.csv": "71750d4a8b3ad865b29022f7ae2493fa0c6ad02c6b8fd7740d7ffd38be85b076",
+    "reconstructions.csv": "6154d31ee17856883dd562f5eee58db48d4773ff36bff7b6f9e695626c472625",
+    "rgb_by_camera.csv": "0d5362e3a2b38a12f9eb11b0ca0d739fda627dc078c802ffc9c62e8362d65b97",
+    "rgb_by_scene.csv": "9573f360b388c906dd0b618a3d23e36350ebc840dff4911b79b8a8496e94a901",
+    "same_input_repeat_minus_first.csv": "c6d0b72c62edec6142902e4f6b1ea4dfa1f0bb531d17c068f8705bd316d9ab40",
+    "same_input_trained_again_vs_cap.csv": "d127a1fd71f9675562f666d5a793ddc1126b748c838a8e91ce32d0b1acca025e",
+    "scene_comparisons.csv": "de8163c1d66a463367e717ec58aa075d74d99fe1358dd61a7304714a765af540",
+    "scene_sign_tests.csv": "6614bfb8d45a39eab469d9d85582c7bdbe1744094bfdf0a938b4941c1e256d98"
+  },
+  "reproduced_support": {
+    "cap_surface_masks.npz": "0b9476e8f0e3f5f54a1554789456ecbc6f69c919462a5cee8ec244cf2c11e41d",
+    "cap_surface_manifest.json": "00ecb186a98e07065d203849bcb21755c727b2320c1154830cb998766401fd21"
+  },
+  "reproduced_verdicts": {
+    "geometry_verdict.json": "ffc5d4d05568ac71f12391b8fb5a6167b20dd556fa44f0b1a60e9e99ce357103",
+    "independent_check.json": "2221f615845641a07b8b66c51f95fe6359ed7f6376fed5e5c734bd07d0b1af35",
+    "replication_summary.json": "7932ca0d3c1951ecae183ea43e4ed82f82a8270f0c40528fd8d28cc30e1f6ba2"
+  },
+  "independent_primary_check": {
+    "geometry_verdict_sha256": "ffc5d4d05568ac71f12391b8fb5a6167b20dd556fa44f0b1a60e9e99ce357103",
+    "fresh_tests_match": true,
+    "all_24_scene_arm_support_MAEs_match": true,
+    "all_12_object_support_gate_decisions_and_seed_directions_match": true,
+    "max_scene_arm_mae_difference_mm": 0.0,
+    "max_abs_test_differences": {
+      "mean_depth_gain_mm": 0.0,
+      "mean_opacity20_delta": 2.168404344971009e-18,
+      "mean_coverage_delta_pp": 4.3298697960381105e-15,
+      "mean_common_depth_gain_mm": 9.992007221626409e-16,
+      "positive_scenes": 0.0,
+      "non_tied": 0.0,
+      "engineering_passes": 0.0,
+      "one_sided_sign_p": 0.0
+    },
+    "independent_source_sha256": "b2cfdcfd699b5c52b5447e0253d0d6042723d8fbd55d49f2c5088f0b7b9b6031"
+  },
+  "archive_sha256": "9aed1a2aa880a1cbd88d4df34d93ecbfc13098feaacc5a3b495441d29c2c3581",
+  "archive_bytes": 1690583508,
+  "extracted_from_verified_zip": true,
+  "all_payloads_sha256_checked": true
+}

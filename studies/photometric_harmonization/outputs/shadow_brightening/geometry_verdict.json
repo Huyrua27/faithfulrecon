@@ -1,0 +1,136 @@
+{
+  "contrasts": [
+    {
+      "candidate": "direct_one",
+      "engineering_passes": 1,
+      "mean_common_gain_mm": -1.2911043290351147,
+      "mean_depth_gain_mm": -1.4195190880901087,
+      "non_tied": 6,
+      "one_sided_sign_p": 0.890625,
+      "reference": "current",
+      "region": "full scan",
+      "ties": 0,
+      "wins": 2
+    },
+    {
+      "candidate": "direct_two",
+      "engineering_passes": 1,
+      "mean_common_gain_mm": 5.333098602651962,
+      "mean_depth_gain_mm": 5.34076526810959,
+      "non_tied": 6,
+      "one_sided_sign_p": 0.65625,
+      "reference": "current",
+      "region": "full scan",
+      "ties": 0,
+      "wins": 3
+    },
+    {
+      "candidate": "direct_two",
+      "engineering_passes": 2,
+      "mean_common_gain_mm": 6.645332102708918,
+      "mean_depth_gain_mm": 6.760284356199699,
+      "non_tied": 6,
+      "one_sided_sign_p": 0.34375,
+      "reference": "direct_one",
+      "region": "full scan",
+      "ties": 0,
+      "wins": 4
+    },
+    {
+      "candidate": "direct_two",
+      "engineering_passes": 3,
+      "mean_common_gain_mm": 8.785944539137233,
+      "mean_depth_gain_mm": 8.741199675294574,
+      "non_tied": 6,
+      "one_sided_sign_p": 0.109375,
+      "reference": "raw",
+      "region": "full scan",
+      "ties": 0,
+      "wins": 5
+    },
+    {
+      "candidate": "direct_one",
+      "engineering_passes": 1,
+      "mean_common_gain_mm": -0.44119073182702867,
+      "mean_depth_gain_mm": -0.45205631817817754,
+      "non_tied": 6,
+      "one_sided_sign_p": 0.984375,
+      "reference": "current",
+      "region": "object",
+      "ties": 0,
+      "wins": 1
+    },
+    {
+      "candidate": "direct_two",
+      "engineering_passes": 1,
+      "mean_common_gain_mm": 5.4874919454484505,
+      "mean_depth_gain_mm": 5.506782826521234,
+      "non_tied": 6,
+      "one_sided_sign_p": 0.890625,
+      "reference": "current",
+      "region": "object",
+      "ties": 0,
+      "wins": 2
+    },
+    {
+      "candidate": "direct_two",
+      "engineering_passes": 2,
+      "mean_common_gain_mm": 5.9560110434991484,
+      "mean_depth_gain_mm": 5.958839144699411,
+      "non_tied": 6,
+      "one_sided_sign_p": 0.34375,
+      "reference": "direct_one",
+      "region": "object",
+      "ties": 0,
+      "wins": 4
+    },
+    {
+      "candidate": "direct_two",
+      "engineering_passes": 4,
+      "mean_common_gain_mm": 7.883611557731256,
+      "mean_depth_gain_mm": 7.876045703824936,
+      "non_tied": 6,
+      "one_sided_sign_p": 0.015625,
+      "reference": "raw",
+      "region": "object",
+      "ties": 0,
+      "wins": 6
+    }
+  ],
+  "evidence_sha256": "899209b1657647300d740516ff55e9655d08391f2ece54ab7ade8edf3f530ec2",
+  "file_sha256": {
+    "common_rays_by_camera.csv": "5b336a4739e672b65a6512ebcba6b8add84d05997d1c2295cda6a203a13df4ac",
+    "comparisons.csv": "c4229ba584214f13a5284c95bd153e48b674a01b0d9f7cbcdad793d7321f0ad3",
+    "geometry_audit.json": "899209b1657647300d740516ff55e9655d08391f2ece54ab7ade8edf3f530ec2",
+    "geometry_by_camera.csv": "d12bf1878df2f6452ad5e06d75b8c088e818cfeafaded328089ed2e059e6e500",
+    "geometry_by_scene.csv": "9c8d18d556e0a998d04b0a6b2976b57bb2cd15bf410b8c6b43cfeb4778b72f6c",
+    "geometry_by_seed.csv": "7257f8b81685e2b9417776a0757ff03ea8c5b866b2514fc22d8c018c5664abc7",
+    "geometry_report.md": "472699562fa8be02f0a3cee3f853fa204d72f71f9ce0460adaecc6568cbe2d49",
+    "identical_input_repeatability.csv": "02974b790ac3a3ee32b89e11a20da8fe2dc0db7e9f9bcc6e0d96c93b6be9f911",
+    "input_identity.csv": "f6caf7c058d73d56ed505eaffe7e67733bc852e64a3b07d270ba925d8848a038",
+    "paired_seeds.csv": "4a81b27bb2a6df9cbbed80b71035e8ac38198b63f622786ee2233c97296cf3ff",
+    "reconstructions.csv": "5dd895745efc113fa2e07b6dadeb7cb9c8cc78b1a82bb55e28151eda941ac43f",
+    "rgb_by_camera.csv": "2f85a75f2fef246ce723984dfad01ae1ab82e3451168c788e0641eb1f09d0a8a",
+    "rgb_by_scene.csv": "dbe7a8f4e55b2deaec299129d9fedb443881fbe653cf092b0ae77ec09e6171c9",
+    "scene_sign_tests.csv": "7fb2a0c84d5f8e4473f7e0292bb96b1d4953e9bae0483f975527829a7ae05461"
+  },
+  "jointly_passing_scenes": [],
+  "meets_general_benefit": false,
+  "model_protocol_sha256": "01904a8aa881d95f6128dcae57db8d4073828de0ee8580620c5db533f9ed852d",
+  "protocol_sha256": "2f44921454302e51b8b13603c959a50dc64abc418029a52cdc7f0378fa7fa23d",
+  "reconstructions": 72,
+  "scenes": [
+    105,
+    106,
+    110,
+    114,
+    118,
+    122
+  ],
+  "scorer_sha256": "128856a35d23eed558e944285515ec5c1c03b105890b846f2c512df6dd6b988d",
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}

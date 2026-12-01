@@ -1,0 +1,97 @@
+{
+  "checkpoints": {
+    "tone_residual": "02542c105bdd55a45cf9157b26476f46ec7f0041fbf4752d572fbe5f4cf2136a",
+    "tone_no_color": "0684615fd7f4b7b8fa8a2bcb0e04f9525ae26a32303a0049a78b35381a7f67f4",
+    "guide_aligned": "ec0c266682ecf0ba0c6e10a2a8b80067f951afe8fdc79743d87b6fe44d4ad1ad",
+    "guide_shuffled": "938a4924fdaac2a821d84518de984da00f5eeae61cb781186efabe323c01915f"
+  },
+  "scenes": {
+    "37": {
+      "inputs_sha256": "ffb194ba2d9ec4b68c26e8af278b7c9bb2289c612f3edb402ac41d9e22abf7e0",
+      "exports": [
+        "d2c45f79dc8d8ef8fe88dfbb709aab0e072edae0530b8e2e39c9ea36778bf71d",
+        "3fdc7bc514fa6936500ce92ee61375741e445e946f0bce1e9229eba8dbedae2b"
+      ],
+      "cameras": 12,
+      "separately_verified_images": 72,
+      "base_equals_no_color": true,
+      "anchor_is_canonical": true,
+      "recomputed_nonanchor_rmse": true
+    },
+    "40": {
+      "inputs_sha256": "0a0d4b2df3226c70a0b7e3a2f6363ec202a69a8b411f9c234797eaebdb4849a5",
+      "exports": [
+        "0f0ba05447e1765e34dfd95451feb8df583e03c3e0a4f6aaff8c96cddc41676b",
+        "b69b42a14e3a64f1df4c7b856cbfa406e78cebdf4d81594b678a85346f6ff940"
+      ],
+      "cameras": 12,
+      "separately_verified_images": 72,
+      "base_equals_no_color": true,
+      "anchor_is_canonical": true,
+      "recomputed_nonanchor_rmse": true
+    },
+    "55": {
+      "inputs_sha256": "3ed9c1d50ae27d8616d18169a1d9edfcba451d6d0d838ed1958abdc2cf871c0c",
+      "exports": [
+        "40e0ccc9f8463d097eadb0aa83a76fd9415818e1cda9bd0a3f813d88f6186f51",
+        "78f9ce51c368674e1cd981acb3374c27379db918b8170797ad309f50033057ae"
+      ],
+      "cameras": 12,
+      "separately_verified_images": 72,
+      "base_equals_no_color": true,
+      "anchor_is_canonical": true,
+      "recomputed_nonanchor_rmse": true
+    },
+    "65": {
+      "inputs_sha256": "38dce37bd0a396c2ae772d3221e77d926354ba56912c06b426fea1d00e695596",
+      "exports": [
+        "a62a6245a45c95da5c2c80446e5e4c4673c7a0c804e219662682e020a7227aa0",
+        "a524d900908911e009146d28f1ddfa588842c77f2b45b7e03c306c09f1160e31"
+      ],
+      "cameras": 12,
+      "separately_verified_images": 72,
+      "base_equals_no_color": true,
+      "anchor_is_canonical": true,
+      "recomputed_nonanchor_rmse": true
+    },
+    "69": {
+      "inputs_sha256": "209210b1ed3b9df34164fd5ed360465d4b9044a2bd61a32bbd343fe6ed35abdf",
+      "exports": [
+        "be81d89a6c88319fca8660e49ea28099a01318706514533fada1e2970cd3032a",
+        "cd81c98b9b64eebc11f4437f2853dfc01ee08074eddc986c41ff8f9d99951aae"
+      ],
+      "cameras": 12,
+      "separately_verified_images": 72,
+      "base_equals_no_color": true,
+      "anchor_is_canonical": true,
+      "recomputed_nonanchor_rmse": true
+    },
+    "97": {
+      "inputs_sha256": "ea85ca796690e32cde4495861f42c937cf76998fcb7a02e4a8cd6625b8d2201c",
+      "exports": [
+        "48efdb9c6011aaee9e824c920d077563e4e0e515be64160910bcd0ed598d4fb7",
+        "fe8702a04a91984b0ddf690c2281a750dacf154b830337e174b23f897149467e"
+      ],
+      "cameras": 12,
+      "separately_verified_images": 72,
+      "base_equals_no_color": true,
+      "anchor_is_canonical": true,
+      "recomputed_nonanchor_rmse": true
+    }
+  },
+  "training_replay": {
+    "validation.csv": "c1185a619f7d90a2c763ba5b5d478d4165cebf6a6ff0ad37fa8f8cdec2ac3707",
+    "tone_residual.pt": "02542c105bdd55a45cf9157b26476f46ec7f0041fbf4752d572fbe5f4cf2136a",
+    "tone_no_color.pt": "0684615fd7f4b7b8fa8a2bcb0e04f9525ae26a32303a0049a78b35381a7f67f4"
+  },
+  "source_sha256": {
+    "field_predictor.py": "e72f99eae0e58c35dd892ffe000fd7759d81947043ae3712f7359018ab3661ec",
+    "selective_data.py": "9f77501dceead2d511f5fac298e571ad96e1547f3fb0656c4188aedd5d686bd9",
+    "selective_model.py": "8bedf4d95178626640dfe45422b820835cd1baa69a162102ab09b5f428e21142",
+    "tone_boundaries.py": "9d99e8e140b113572d9ba9616639f36e2c3ca733edb98f90ad1459146c076933",
+    "tone_guides.py": "313ee74b2a8d25620cb3d0a5d72ba8a59bbf6eff32bf8c573ad812ba1e1eadf0",
+    "tone_photo.py": "5877bdf8d3ed72883ad3ee8fd0ed2f6f0ba9f7e2cb0f72a321ab2caffe93a6e6",
+    "tone_report.py": "4417027bd3cdba251bcac9f7b80ab0f9f50c245e1abd8d311e6fcf8e1db3d9a0",
+    "tone_residual.py": "9be54a1e97104ac1f2fbc4f5830d28e3896bb67b6dda25cbcf4d856b40f3de13"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "decisions": [
+    {
+      "candidate": "gc_mixed",
+      "coverage_delta_pp": 0.0,
+      "depth_gain_mm": 3.2510982615289947,
+      "meets_rule": false,
+      "n_seed": 3,
+      "opacity20_delta": 0.026232802508893333,
+      "positive_depth_seeds": 2,
+      "reference": "mixed_raw",
+      "region": "full scan",
+      "scene": 63
+    },
+    {
+      "candidate": "gc_mixed",
+      "coverage_delta_pp": 0.0,
+      "depth_gain_mm": -4.3451976557562135,
+      "meets_rule": false,
+      "n_seed": 3,
+      "opacity20_delta": 0.047063263784210406,
+      "positive_depth_seeds": 2,
+      "reference": "mixed_raw",
+      "region": "full scan",
+      "scene": 83
+    },
+    {
+      "candidate": "gc_mixed",
+      "coverage_delta_pp": 0.0,
+      "depth_gain_mm": 2.8999953950192947,
+      "meets_rule": true,
+      "n_seed": 3,
+      "opacity20_delta": -0.04294398801083112,
+      "positive_depth_seeds": 2,
+      "reference": "mixed_raw",
+      "region": "object",
+      "scene": 63
+    },
+    {
+      "candidate": "gc_mixed",
+      "coverage_delta_pp": 0.0,
+      "depth_gain_mm": -6.308713188833295,
+      "meets_rule": false,
+      "n_seed": 3,
+      "opacity20_delta": 0.07355582811798907,
+      "positive_depth_seeds": 2,
+      "reference": "mixed_raw",
+      "region": "object",
+      "scene": 83
+    }
+  ],
+  "meets_all_four": false,
+  "passed_cells": 1,
+  "tested_cells": 4
+}

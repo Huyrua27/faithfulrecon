@@ -1,0 +1,17 @@
+{
+  "source_sha256": "6f6381657c9dd202ac61650429217d28427895a26030806686649fc5c55ee67d",
+  "evaluator_sha256": "b4a867d7e98a269d25fe180e2d39699b6d9cf0f8d654e5c2f04d529e1a74de8c",
+  "model_protocol_sha256": "01904a8aa881d95f6128dcae57db8d4073828de0ee8580620c5db533f9ed852d",
+  "available_ram_bytes_before_import": 5535367168,
+  "available_commit_bytes_before_import": 4876222464,
+  "weights_and_runtime": {
+    "lpips_version": "0.1.4",
+    "net": "vgg",
+    "version": "0.1",
+    "torch": "2.8.0+cu129",
+    "device": "cpu",
+    "backbone_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+    "calibration_sha256": "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868"
+  },
+  "nonanchor_rows": 264
+}

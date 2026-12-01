@@ -1,0 +1,91 @@
+{
+  "scenes": [
+    6
+  ],
+  "training_views": [
+    7,
+    9,
+    11,
+    13,
+    16,
+    18,
+    21,
+    24,
+    26,
+    29,
+    31,
+    34
+  ],
+  "initialization_views": [
+    7,
+    11,
+    18,
+    24,
+    29,
+    34
+  ],
+  "training_neighbor_count": 5,
+  "heldout_views": [
+    12,
+    19,
+    28
+  ],
+  "canonical_light": 3,
+  "anchor": 18,
+  "mixed_lighting": {
+    "7": 0,
+    "9": 6,
+    "11": 0,
+    "13": 6,
+    "16": 0,
+    "18": 3,
+    "21": 6,
+    "24": 0,
+    "26": 6,
+    "29": 0,
+    "31": 6,
+    "34": 0
+  },
+  "width": 320,
+  "seed": 53,
+  "max_exposure_stops": 0.8,
+  "max_white_balance_log": 0.24,
+  "stride": 4,
+  "confidence_min": 0.4,
+  "fb_limit_px": 2.0,
+  "epipolar_limit_px": 1.5,
+  "matcher_curves": [
+    0.25,
+    0.4,
+    0.6,
+    0.8,
+    0.95
+  ],
+  "local_penalty": 0.012,
+  "local_smooth": 0.08,
+  "local_grid": 5,
+  "free_space_tolerances_m": [
+    0.01,
+    0.02,
+    0.04
+  ],
+  "free_space_bin_m": 0.01,
+  "training": {
+    "iterations": 1500,
+    "position_lr_max_steps": 1500,
+    "densify_from_iter": 350,
+    "densify_until_iter": 1150,
+    "densification_interval": 100,
+    "opacity_reset_interval": 3000
+  },
+  "schedule": {
+    "clean": [
+      "raw"
+    ],
+    "E3": [
+      "raw",
+      "global",
+      "local"
+    ]
+  }
+}

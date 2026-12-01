@@ -1,0 +1,63 @@
+{
+  "curve": {
+    "fresh_full scan": {
+      "mean_coverage_delta_pp": 0.050086047426178226,
+      "mean_gain_mm": 7.367435613305363,
+      "mean_opacity_delta": -0.021297373442779266,
+      "median_gain_mm": 9.228044776597645,
+      "passes": 3,
+      "positive": 5
+    },
+    "fresh_object": {
+      "mean_coverage_delta_pp": -0.03299663780013673,
+      "mean_gain_mm": 5.649441037039836,
+      "mean_opacity_delta": -0.0030445291620312238,
+      "median_gain_mm": 7.7318108057956945,
+      "passes": 2,
+      "positive": 4
+    },
+    "original_full scan": {
+      "mean_coverage_delta_pp": 0.07937391207354556,
+      "mean_gain_mm": 5.340765268109592,
+      "mean_opacity_delta": 0.00656093951311705,
+      "median_gain_mm": -0.8738224778194189,
+      "passes": 1,
+      "positive": 3
+    },
+    "original_object": {
+      "mean_coverage_delta_pp": 0.045028207134110515,
+      "mean_gain_mm": 5.506782826521235,
+      "mean_opacity_delta": 0.010815117324376252,
+      "median_gain_mm": -0.5742111693393799,
+      "passes": 1,
+      "positive": 2
+    }
+  },
+  "repeat": {
+    "105_full scan": {
+      "maximum_mm": -1.9774804742721273,
+      "mean_absolute_mm": 25.532222660020448,
+      "mean_signed_mm": -25.532222660020448,
+      "minimum_mm": -70.76193185710449
+    },
+    "105_object": {
+      "maximum_mm": 2.163973017472337,
+      "mean_absolute_mm": 35.082323086562816,
+      "mean_signed_mm": -33.639674408247934,
+      "minimum_mm": -101.98795019934212
+    },
+    "122_full scan": {
+      "maximum_mm": 14.901512916423286,
+      "mean_absolute_mm": 9.866140038086419,
+      "mean_signed_mm": 7.630598908470233,
+      "minimum_mm": -3.353311694424278
+    },
+    "122_object": {
+      "maximum_mm": 16.00601122675622,
+      "mean_absolute_mm": 6.365930919534692,
+      "mean_signed_mm": 5.437042448137685,
+      "minimum_mm": -1.3933327070955102
+    }
+  },
+  "repeat_definition": "Second full export reconstruction minus first full export reconstruction, same seed and trainer input"
+}

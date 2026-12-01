@@ -1,0 +1,62 @@
+{
+  "105": {
+    "full": {
+      "manifest_sha256": "f2fb081e0d7d861f55cc19826bee5e5ab228ec466582335d13619fc711582ede",
+      "inputs": "C:\\Users\\phatl\\Documents\\Codex\\2026-11-25\\read-3dgs-photometric-harmonization-research-plan\\work\\shadow-runs\\scan105\\direct_two\\input"
+    },
+    "capped": {
+      "manifest_sha256": "328b34222c60ce2451ff4fc198df287e26efe397d7369a7613da6a02048443e7",
+      "inputs": "C:\\Users\\phatl\\Documents\\Codex\\2026-11-25\\read-3dgs-photometric-harmonization-research-plan\\work\\shadow-cap-runs\\scan105\\capped\\fresh\\input"
+    }
+  },
+  "106": {
+    "full": {
+      "manifest_sha256": "77b01b344bd1d927b07fff31becb33ce4ec5c53396292de52e8c27043453bff1",
+      "inputs": "C:\\Users\\phatl\\Documents\\Codex\\2026-11-25\\read-3dgs-photometric-harmonization-research-plan\\work\\shadow-runs\\scan106\\direct_two\\input"
+    },
+    "capped": {
+      "manifest_sha256": "3bc9a7fe28cd83827ef60c8b052ccdc39c781e9ea1d0ca36f5d243bdbc021a3b",
+      "inputs": "C:\\Users\\phatl\\Documents\\Codex\\2026-11-25\\read-3dgs-photometric-harmonization-research-plan\\work\\shadow-cap-runs\\scan106\\capped\\fresh\\input"
+    }
+  },
+  "110": {
+    "full": {
+      "manifest_sha256": "4ce62559c7166c9807b9c12b72106ba859f5867af1b815a956376ef48d530a05",
+      "inputs": "C:\\Users\\phatl\\Documents\\Codex\\2026-11-25\\read-3dgs-photometric-harmonization-research-plan\\work\\shadow-runs\\scan110\\direct_two\\input"
+    },
+    "capped": {
+      "manifest_sha256": "ae6d851f7241c1a5e78b258a4a0590133024043cb3c804fb25d8804e09891e52",
+      "inputs": "C:\\Users\\phatl\\Documents\\Codex\\2026-11-25\\read-3dgs-photometric-harmonization-research-plan\\work\\shadow-cap-runs\\scan110\\capped\\fresh\\input"
+    }
+  },
+  "114": {
+    "full": {
+      "manifest_sha256": "3037c10f6d9481fa90446225ed56d7e34749ece52a4e3482810b1adcb45c9ab7",
+      "inputs": "C:\\Users\\phatl\\Documents\\Codex\\2026-11-25\\read-3dgs-photometric-harmonization-research-plan\\work\\shadow-runs\\scan114\\direct_two\\input"
+    },
+    "capped": {
+      "manifest_sha256": "80dee29998afdb14f8bd797cb89f6cfa830cfdf9e69ddf24d5b0459bf2409aba",
+      "inputs": "C:\\Users\\phatl\\Documents\\Codex\\2026-11-25\\read-3dgs-photometric-harmonization-research-plan\\work\\shadow-cap-runs\\scan114\\capped\\fresh\\input"
+    }
+  },
+  "118": {
+    "full": {
+      "manifest_sha256": "6732c4dc8cabc875cc1c89a3ed6fcc2c6bc03029ec192ad4d3e8d00dc2461e37",
+      "inputs": "C:\\Users\\phatl\\Documents\\Codex\\2026-11-25\\read-3dgs-photometric-harmonization-research-plan\\work\\shadow-runs\\scan118\\direct_two\\input"
+    },
+    "capped": {
+      "manifest_sha256": "0f0af231473915b82a3fe89e8a543b01dc6e8323ed198d8339a52677a95c2e3b",
+      "inputs": "C:\\Users\\phatl\\Documents\\Codex\\2026-11-25\\read-3dgs-photometric-harmonization-research-plan\\work\\shadow-cap-runs\\scan118\\capped\\fresh\\input"
+    }
+  },
+  "122": {
+    "full": {
+      "manifest_sha256": "6efc06545070fe775b3a597baaade9601ed75ed3a132859e1a6cc01f58ca5f87",
+      "inputs": "C:\\Users\\phatl\\Documents\\Codex\\2026-11-25\\read-3dgs-photometric-harmonization-research-plan\\work\\shadow-runs\\scan122\\direct_two\\input"
+    },
+    "capped": {
+      "manifest_sha256": "25e798d444d06c17d28f95fa1458559b6aff52dd95148ef4ee28e9f0df9a6669",
+      "inputs": "C:\\Users\\phatl\\Documents\\Codex\\2026-11-25\\read-3dgs-photometric-harmonization-research-plan\\work\\shadow-cap-runs\\scan122\\capped\\fresh\\input"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "known": {
+    "mean_absolute_srgb_codes_before": 11.43074074074074,
+    "mean_absolute_srgb_codes_after": 0.11287037037037037,
+    "coefficients": [
+      [
+        1.217785374913539,
+        0.025460367745164678
+      ],
+      [
+        0.8330090099774605,
+        0.016506629181627923
+      ],
+      [
+        1.1161781312842372,
+        -0.013516007680208025
+      ]
+    ]
+  },
+  "identity": {
+    "mean_absolute_srgb_codes_before": 0.0,
+    "mean_absolute_srgb_codes_after": 0.0,
+    "coefficients": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ]
+  },
+  "partial_oracle_clean_identity": true,
+  "affine_disconnected_identity": true,
+  "affine_anchor_identity": true
+}

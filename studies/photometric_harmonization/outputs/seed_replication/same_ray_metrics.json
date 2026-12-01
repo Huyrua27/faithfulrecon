@@ -1,0 +1,159 @@
+{
+  "per_seed": {
+    "0": {
+      "fraction_better_depth": 0.61579211,
+      "fraction_both_all": 0.22947875,
+      "fraction_higher_opacity_given_better_depth": 0.37359423,
+      "fraction_over_1mm_and_0.01_all": 0.17688151,
+      "opacity_delta_10mm": 0.01537453,
+      "opacity_delta_20mm": 0.01267168,
+      "opacity_delta_40mm": 0.00658526
+    },
+    "1": {
+      "fraction_better_depth": 0.60587997,
+      "fraction_both_all": 0.17397125,
+      "fraction_higher_opacity_given_better_depth": 0.28915849,
+      "fraction_over_1mm_and_0.01_all": 0.12551278,
+      "opacity_delta_10mm": 0.00906094,
+      "opacity_delta_20mm": 0.00061427,
+      "opacity_delta_40mm": 0.00615646
+    },
+    "2": {
+      "fraction_better_depth": 0.56804315,
+      "fraction_both_all": 0.14207849,
+      "fraction_higher_opacity_given_better_depth": 0.24852388,
+      "fraction_over_1mm_and_0.01_all": 0.09580704,
+      "opacity_delta_10mm": 0.00716287,
+      "opacity_delta_20mm": 0.00666088,
+      "opacity_delta_40mm": 0.00388251
+    }
+  },
+  "equal_camera_seed_mean": {
+    "fraction_better_depth": 0.59657174,
+    "fraction_both_all": 0.18184283,
+    "fraction_higher_opacity_given_better_depth": 0.30375887,
+    "fraction_over_1mm_and_0.01_all": 0.13273378,
+    "opacity_delta_10mm": 0.01053278,
+    "opacity_delta_20mm": 0.00664894,
+    "opacity_delta_40mm": 0.00554141
+  },
+  "per_camera_seed": [
+    {
+      "seed": 0,
+      "camera": 12,
+      "scan_supported": 36820,
+      "common_rays": 36820,
+      "fraction_better_depth": 0.6374524714828897,
+      "fraction_both_all": 0.2655621944595329,
+      "fraction_higher_opacity_given_better_depth": 0.4165992075326999,
+      "fraction_over_1mm_and_0.01_all": 0.21292775665399238,
+      "opacity_delta_10mm": 0.012406050186618932,
+      "opacity_delta_20mm": 0.012485879197406104,
+      "opacity_delta_40mm": 0.004359043702609141
+    },
+    {
+      "seed": 0,
+      "camera": 19,
+      "scan_supported": 38501,
+      "common_rays": 38501,
+      "fraction_better_depth": 0.6247629931690086,
+      "fraction_both_all": 0.170592971611127,
+      "fraction_higher_opacity_given_better_depth": 0.2730522989939303,
+      "fraction_over_1mm_and_0.01_all": 0.13085374405859587,
+      "opacity_delta_10mm": -0.0030139019008865115,
+      "opacity_delta_20mm": -0.008111694537219577,
+      "opacity_delta_40mm": -0.013904167301288593
+    },
+    {
+      "seed": 0,
+      "camera": 28,
+      "scan_supported": 37483,
+      "common_rays": 37482,
+      "fraction_better_depth": 0.5851608772210661,
+      "fraction_both_all": 0.2522810949255643,
+      "fraction_higher_opacity_given_better_depth": 0.4311311722062645,
+      "fraction_over_1mm_and_0.01_all": 0.1868630275865749,
+      "opacity_delta_10mm": 0.03673144445488872,
+      "opacity_delta_20mm": 0.03364086688990284,
+      "opacity_delta_40mm": 0.029300918558010765
+    },
+    {
+      "seed": 1,
+      "camera": 12,
+      "scan_supported": 36820,
+      "common_rays": 36813,
+      "fraction_better_depth": 0.5971803439002527,
+      "fraction_both_all": 0.14057534023306983,
+      "fraction_higher_opacity_given_better_depth": 0.23539847161572053,
+      "fraction_over_1mm_and_0.01_all": 0.10439247005134056,
+      "opacity_delta_10mm": 0.016265916943672454,
+      "opacity_delta_20mm": 0.008587772636838407,
+      "opacity_delta_40mm": 0.010152790083148703
+    },
+    {
+      "seed": 1,
+      "camera": 19,
+      "scan_supported": 38501,
+      "common_rays": 38492,
+      "fraction_better_depth": 0.5763275485815235,
+      "fraction_both_all": 0.21931829990647408,
+      "fraction_higher_opacity_given_better_depth": 0.38054453660295706,
+      "fraction_over_1mm_and_0.01_all": 0.15377221240777306,
+      "opacity_delta_10mm": -0.00408227488843115,
+      "opacity_delta_20mm": -0.013297708425334549,
+      "opacity_delta_40mm": 0.0039829441006067464
+    },
+    {
+      "seed": 1,
+      "camera": 28,
+      "scan_supported": 37483,
+      "common_rays": 37483,
+      "fraction_better_depth": 0.6441320065096177,
+      "fraction_both_all": 0.1620201157858229,
+      "fraction_higher_opacity_given_better_depth": 0.25153247183565275,
+      "fraction_over_1mm_and_0.01_all": 0.11837366272710295,
+      "opacity_delta_10mm": 0.014999174450769162,
+      "opacity_delta_20mm": 0.0065527434822683665,
+      "opacity_delta_40mm": 0.004333660604417665
+    },
+    {
+      "seed": 2,
+      "camera": 12,
+      "scan_supported": 36820,
+      "common_rays": 36601,
+      "fraction_better_depth": 0.5331548318351957,
+      "fraction_both_all": 0.1106800360645884,
+      "fraction_higher_opacity_given_better_depth": 0.20759454750435585,
+      "fraction_over_1mm_and_0.01_all": 0.07721100516379334,
+      "opacity_delta_10mm": -0.0035680936628983717,
+      "opacity_delta_20mm": 0.001599950849716178,
+      "opacity_delta_40mm": 0.004699509807161757
+    },
+    {
+      "seed": 2,
+      "camera": 19,
+      "scan_supported": 38501,
+      "common_rays": 38488,
+      "fraction_better_depth": 0.6167376844730825,
+      "fraction_both_all": 0.17158594886717937,
+      "fraction_higher_opacity_given_better_depth": 0.2782154442431647,
+      "fraction_over_1mm_and_0.01_all": 0.1181147370609021,
+      "opacity_delta_10mm": 0.023172993919197714,
+      "opacity_delta_20mm": 0.016200761930641783,
+      "opacity_delta_40mm": 0.002901187332870578
+    },
+    {
+      "seed": 2,
+      "camera": 28,
+      "scan_supported": 37483,
+      "common_rays": 37244,
+      "fraction_better_depth": 0.5542369240683063,
+      "fraction_both_all": 0.14396949844270218,
+      "fraction_higher_opacity_given_better_depth": 0.2597616510028098,
+      "fraction_over_1mm_and_0.01_all": 0.09209537106648051,
+      "opacity_delta_10mm": 0.0018836989855883285,
+      "opacity_delta_20mm": 0.0021819243449231643,
+      "opacity_delta_40mm": 0.00404684251053952
+    }
+  ]
+}

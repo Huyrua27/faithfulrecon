@@ -1,0 +1,52 @@
+{
+  "jointly_passing_scenes": [],
+  "meets_general_benefit": false,
+  "models": 60,
+  "protocol_sha256": "1a4e03e0b00219e740a3b55f0f6e9e254bf61ed37013355af8a1195b08680c24",
+  "scenes": [
+    37,
+    40,
+    55,
+    65,
+    69,
+    97
+  ],
+  "signs": [
+    {
+      "mean_depth_gain_mm": 0.6809517137408907,
+      "non_tied": 6,
+      "one_sided_sign_p": 0.34375,
+      "reference": "raw",
+      "region": "full scan",
+      "scene_gate_passes": 2,
+      "wins": 4
+    },
+    {
+      "mean_depth_gain_mm": 7.903058828191448,
+      "non_tied": 6,
+      "one_sided_sign_p": 0.109375,
+      "reference": "selective",
+      "region": "full scan",
+      "scene_gate_passes": 4,
+      "wins": 5
+    },
+    {
+      "mean_depth_gain_mm": -0.04044793458181969,
+      "non_tied": 6,
+      "one_sided_sign_p": 0.65625,
+      "reference": "raw",
+      "region": "object",
+      "scene_gate_passes": 1,
+      "wins": 3
+    },
+    {
+      "mean_depth_gain_mm": 7.37849973973545,
+      "non_tied": 6,
+      "one_sided_sign_p": 0.34375,
+      "reference": "selective",
+      "region": "object",
+      "scene_gate_passes": 3,
+      "wins": 4
+    }
+  ]
+}

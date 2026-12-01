@@ -1,0 +1,212 @@
+{
+  "63/constant/0": {
+    "checkpoint": "0b4d5fe6f555d7331749c4f43cf2070ee718f6db4860831629943e35950cf89f",
+    "maps": {
+      "12": "e5decee5114b4045fe53016247637b322925df6ce7cd1a6d139f527d8b8efed2",
+      "19": "bd3d1f812380935f9d94eee42ccb8400b1830a17d913c5f31a957ce8ac2e3fd8",
+      "28": "93625509514b8d661fd2d1b13bc1513f4ec1d1b1e95a9eceb6ccffbe17caaa7d"
+    }
+  },
+  "63/constant/1": {
+    "checkpoint": "cf45d3041dd16bf176fb60c4e570c5b08a0bee1772e29a1dca9bb6d216166fb0",
+    "maps": {
+      "12": "b598c15f9d4050039917cf21ccceb744b949c7a262bdfef51581ff992fda8328",
+      "19": "5a2f91cd520c2ebb8b135db8d416c12083f33d0c851573664c2cf4814a2858ef",
+      "28": "fbd331b9cb2dfebb5f0eee140f27d1a5bca94e97f34e4ac17c0ecc5955e989ec"
+    }
+  },
+  "63/constant/2": {
+    "checkpoint": "cff66e9c48a1ccb0342ee8de76ed78f90a2f56e6004f2a0ad4e05a3895453fe0",
+    "maps": {
+      "12": "100864d163696b19e23e5b67754dd76e91755e30174a7d09effd684605f27206",
+      "19": "5afda2898c3a495eeddc3925182132e79730a7e95d6817464c9cc7ec03478f66",
+      "28": "5686828821f42a63ecbf771b287fe0ac4ab1dd3502bdb38bd49b31ff152c34de"
+    }
+  },
+  "63/no_neighbors/0": {
+    "checkpoint": "aab732302d1964b0ee8406d7c1d66006805b0eb83518b1a45b6f48037a66004f",
+    "maps": {
+      "12": "6f905ee09e80b47e4c207a2862cc42d55f6ce316e9538676d0fb1b11a62a914e",
+      "19": "ea165e7fd91c638d6126c0a077ac428fc4297233ce8b9860141565455930e351",
+      "28": "94d3c5d549070b34e10d093cc6f92a00a6fcd017a95cf3d03db12f2e7dd137a6"
+    }
+  },
+  "63/no_neighbors/1": {
+    "checkpoint": "5326d9b1ef024a23f28b34ba09f2f1d5ca7f72ea4774542430650acd7c0aa28e",
+    "maps": {
+      "12": "921b28f592edb95f4322512843dca8aac922d717d67377ce30f2a394a2e53923",
+      "19": "6ae67674f684a60e7055af188f45cd20cfbdc43ee09b598fa83454c884b3c1d8",
+      "28": "5772c1dce230a4040ff3c6ad9979ca577137b62bfe5f7774ca5dff48104ae154"
+    }
+  },
+  "63/no_neighbors/2": {
+    "checkpoint": "e9021652502b772b6730bf5e8892396f2e283e3d0f6eb0ea6f8f91d530bcf2ce",
+    "maps": {
+      "12": "d878855d38e35515aa32c9dd340a0a727c2eec20c91ec66e37538102fa33bf0b",
+      "19": "e9beea23b4e42ebd3b0d1b078f60daad9029ca1c9e10fc126c7e89df5ff114ea",
+      "28": "45557a6edb38f0cb9956486a281c014643da124543a842f4c3bd1c4ffd8161be"
+    }
+  },
+  "63/selective/0": {
+    "checkpoint": "5a2950de1d88b8594ecbbc53b2f025aef2ec3927d546799521232581398d5d9e",
+    "maps": {
+      "12": "98888440e7da912e7fb7651b8cbf50887b8fd2c72188ac16c5a7277faa422295",
+      "19": "f64885518addefd5cd0c7dbac673f5068f7974081adbc47a27e5de98c351b596",
+      "28": "37895b00222b557609df22322e5723511588d03d0a9ce335826b6d504b6ac886"
+    }
+  },
+  "63/selective/1": {
+    "checkpoint": "b4789dc10450e68b45fadd64acb9737f0c3d315ae6e3600365e0bfc03ef2ec55",
+    "maps": {
+      "12": "f73abf0b024c1c73792fbdd06467951bfbed993bf534e93808ed4f10bd0fe3f8",
+      "19": "460f4e43819911493c5aa1a332cc5b2077e4cbb5740d084eeec52ae31d1cb575",
+      "28": "86334ade20fcced87ab32b9b6d327427bc2356a4bb4b5f184e02ff49db378fb6"
+    }
+  },
+  "63/selective/2": {
+    "checkpoint": "8d1a7cf9982e702d21419eae873816453a31349f6220a9f888f75a970988f2ce",
+    "maps": {
+      "12": "54098dfcc0a396daee6f06d1acd38a01c671e629dc123e522e185f78de3bc3c3",
+      "19": "822eecacd7123da14b0ec0fac4eefbdc72993230e0d56c544cb9e62d34a130f2",
+      "28": "146e0cad54d25a42a38ebe535d2f438c7b4d211f0fb52251af80321b4e815191"
+    }
+  },
+  "83/constant/0": {
+    "checkpoint": "8fe007bd048f72c334d548ecee76f9300065d099ec4fb3284760187a8b1d6953",
+    "maps": {
+      "12": "934d57eefa5210aa08c8a261224b9579c99a47840b73eca92c15514269e0253f",
+      "19": "3d28f74431d1a41aa30200ba2d095573cd85426549ef1c9f37cffcee0b36b422",
+      "28": "1c55c5daadd426994f3346d899b60f28501ab87a59f277d72583504c4649e617"
+    }
+  },
+  "83/constant/1": {
+    "checkpoint": "26c6e9b4969e9fef58a994dcaac4159569bfff00b30b0bb7000bd2dc3d5d6c7c",
+    "maps": {
+      "12": "49eab01f6e2e8c3cf4243c8188bd474b44fdc4441cfe116d7313a558ace69d2d",
+      "19": "18f3f9ce678faf136ff3a2a1b49d8404dd3ae18056aa04cf8704919b87ef68a4",
+      "28": "6f1dac411928fb6ab2e5a41daea103e8bd1ede6fc49ad202112add1d1e6a5390"
+    }
+  },
+  "83/constant/2": {
+    "checkpoint": "0ba2ba592ae490e546bcdd07ca26df38328a975cdc81f670d0c8ef1200c4dd81",
+    "maps": {
+      "12": "e71fbbc43c8ac55405dd62c000c68e07c6d3c5afedb81af371a9208304f920e1",
+      "19": "cb4cd721b80f2e84628a3bb69a21553baf14696b116a36e952a5d2abcd3fbde1",
+      "28": "b91b2e52277d133f4a1d62ef25e5be63bdfc8db53cee9317f1b6902ae4a5682a"
+    }
+  },
+  "83/no_neighbors/0": {
+    "checkpoint": "983a6a197240ede6e8f726724ab6f5ee3d269270896d8ef52a684d25b1f6ad37",
+    "maps": {
+      "12": "23b7bd35286ab307ffea241525c00ba7db3fe1c234f5bc094554878c7cd30771",
+      "19": "4c18f28731ce09f122ad306a8bf477ed318a88c969b04790cff7157cc93b17f9",
+      "28": "bb2a200e9c4801d0f020db1eea46bacf5e5b8840fc47d33cc35b26cb5fa98e8b"
+    }
+  },
+  "83/no_neighbors/1": {
+    "checkpoint": "dc9a37d5b03632a90cf614d567355320eb5439c1aa26399e25804cba998ad4f9",
+    "maps": {
+      "12": "e1c3417c09ef6afc3a100b9ec3f394b52d7aa4ea46804ab968131a29a7941ffa",
+      "19": "5303db89e9faf8e0d9f879c0034ddf905c1ff12df18b844092d46ca4229b8ca4",
+      "28": "45cb9e304444a80944d3528774d02cd8214dd3bfe7d974a20da6abbaa821f9c3"
+    }
+  },
+  "83/no_neighbors/2": {
+    "checkpoint": "809f4f116a6d59b4d8845ad68d9f534606dc47e11f750109cd9288d896637fe6",
+    "maps": {
+      "12": "3ee2812365b3a269a733826b805f1b0e5e544e75126348f67790cd241d1526f6",
+      "19": "f568387961c286668eeff10d67f514476e3669d2726c1aa9b539f3a32e740339",
+      "28": "852287bec39679e203495feb748f34f9796680eb63f8094521403e1d8638c11c"
+    }
+  },
+  "83/selective/0": {
+    "checkpoint": "3e0122ab180ef20874941a960ec5d253c6eb49452ad1e00c927beb6587e6aa3f",
+    "maps": {
+      "12": "3ada2211b43c172f2b37559a515c8b9f2564c19d35f5f428d477ec089b3810c9",
+      "19": "697e5f94e131558f394bab493215972fc30872bd5f55860f0581b6ee83703c7e",
+      "28": "1ec496bfd7fcb8a76d1fa1f3a6ed1d6d4bff684cef0ff886d6f3198dab23be3f"
+    }
+  },
+  "83/selective/1": {
+    "checkpoint": "1bfc210c1963255a91847b8c2530c84d95cabc06befa2bbc9856ade2c6a851be",
+    "maps": {
+      "12": "dc6967db78123522d52ca5d488b76d3f8d1c21e93a2aced22f6d085d5cda4573",
+      "19": "96dc2d8711c57e2ff1385e037d1ee581f16faa09b709ea125c10924c4e2709ce",
+      "28": "d80e77bd66d88406ccb8b798f371b4030ca00b064a5465aee2e4f804c6637aae"
+    }
+  },
+  "83/selective/2": {
+    "checkpoint": "c5ecaa4f3b6d589ffd1778c4f64a0755e6c2291d974eae9ec4cf20120f0bbd6f",
+    "maps": {
+      "12": "085d764e5c012b7772112c5a2483e6ffb75f6b13cc50692c9e8945d9805f5818",
+      "19": "fddc21ee2d0d0bd0b191f9b9cbc5fbd824eb4e38920b7ea2e2e70b81d9fa41c8",
+      "28": "2aaaca7cbc012e13b84cb93c7c7d4d190ad2161adcd3c350e537f4bad2f60257"
+    }
+  },
+  "scan63_registration": {
+    "scan_reference_sha256": "3ae88554beadba02b3d47fc0edda8c4fd88237d699d9ac0b11227131ca030e57",
+    "teammate_train_physical_ids": [
+      1,
+      6,
+      16,
+      27,
+      39,
+      42,
+      45,
+      49
+    ],
+    "views": {
+      "12": {
+        "center_difference_mm": 9.81224545972713e-06,
+        "mask_sha256": "6dc34b8eee1ec2b3f671b1910ba2d86ab446f3cc9c0f664da60ff4ed50911d38",
+        "object_scan_rays": 16467,
+        "reprojection_roundtrip_max_px": 9.094947017729282e-13
+      },
+      "19": {
+        "center_difference_mm": 1.2238530940178547e-05,
+        "mask_sha256": "5e7d9ad106083ed4f493eaa90309a8c83b2db0a6d338e1af3f5389cee3ea7e7f",
+        "object_scan_rays": 12519,
+        "reprojection_roundtrip_max_px": 9.094947017729282e-13
+      },
+      "28": {
+        "center_difference_mm": 1.8718856731243077e-05,
+        "mask_sha256": "db0cf8a12deff4c6542e61c5083807f611c08c1e26c139713bb075e78ae33095",
+        "object_scan_rays": 16177,
+        "reprojection_roundtrip_max_px": 9.094947017729282e-13
+      }
+    }
+  },
+  "scan83_registration": {
+    "scan_reference_sha256": "109382df5b04a6e3e0a90f08ec55678b12fca7c796117cd0940045776c9ec895",
+    "teammate_train_physical_ids": [
+      1,
+      20,
+      29,
+      45,
+      52,
+      54,
+      60,
+      64
+    ],
+    "views": {
+      "12": {
+        "center_difference_mm": 9.81224545972713e-06,
+        "mask_sha256": "37ad4c41f1df9092ccda33c777ff0d162ca23c23aac82590989e57f791168430",
+        "object_scan_rays": 11992,
+        "reprojection_roundtrip_max_px": 9.094947017729282e-13
+      },
+      "19": {
+        "center_difference_mm": 1.2238530940178547e-05,
+        "mask_sha256": "a479fa02d908ccdd19554483f7c4ee6fddbc2e569fe83dc3e4a51b7bdb167c25",
+        "object_scan_rays": 10802,
+        "reprojection_roundtrip_max_px": 9.094947017729282e-13
+      },
+      "28": {
+        "center_difference_mm": 1.8718856731243077e-05,
+        "mask_sha256": "b61b2793fa8273a206c3c6e17f205f42f5da7e9b6eab834723a5316854d93bd4",
+        "object_scan_rays": 12168,
+        "reprojection_roundtrip_max_px": 9.094947017729282e-13
+      }
+    }
+  }
+}

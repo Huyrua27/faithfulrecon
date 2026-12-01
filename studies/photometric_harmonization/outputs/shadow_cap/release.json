@@ -1,0 +1,13 @@
+{
+  "shadow_cap_evidence.zip": {
+    "entries": 3214,
+    "bytes": 1690583508,
+    "sha256": "9aed1a2aa880a1cbd88d4df34d93ecbfc13098feaacc5a3b495441d29c2c3581",
+    "models": {
+      "new": 78,
+      "reused": 36
+    },
+    "indexed_members": 3213,
+    "inventory_sha256": "2a674b94adc007cc303d13f365373c60c5e29af2e0f660d08015439a498e494b"
+  }
+}

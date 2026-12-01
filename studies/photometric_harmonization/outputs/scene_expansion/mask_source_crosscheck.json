@@ -1,0 +1,22 @@
+{
+  "63": {
+    "upstream": "https://huggingface.co/datasets/turandai/gaussian-surfels-dtu/resolve/70ec15cd824556d17493e1c18e7e6c8b79f3ad94/scan63",
+    "mask_sha256": {
+      "mask/011.png": "6dc34b8eee1ec2b3f671b1910ba2d86ab446f3cc9c0f664da60ff4ed50911d38",
+      "mask/018.png": "5e7d9ad106083ed4f493eaa90309a8c83b2db0a6d338e1af3f5389cee3ea7e7f",
+      "mask/027.png": "db0cf8a12deff4c6542e61c5083807f611c08c1e26c139713bb075e78ae33095"
+    },
+    "max_abs_world_matrix_difference": 0.0,
+    "max_abs_scale_matrix_difference": 76.98403930664062
+  },
+  "83": {
+    "upstream": "https://huggingface.co/datasets/turandai/gaussian-surfels-dtu/resolve/70ec15cd824556d17493e1c18e7e6c8b79f3ad94/scan83",
+    "mask_sha256": {
+      "mask/011.png": "37ad4c41f1df9092ccda33c777ff0d162ca23c23aac82590989e57f791168430",
+      "mask/018.png": "a479fa02d908ccdd19554483f7c4ee6fddbc2e569fe83dc3e4a51b7bdb167c25",
+      "mask/027.png": "b61b2793fa8273a206c3c6e17f205f42f5da7e9b6eab834723a5316854d93bd4"
+    },
+    "max_abs_world_matrix_difference": 0.0,
+    "max_abs_scale_matrix_difference": 75.55116271972656
+  }
+}

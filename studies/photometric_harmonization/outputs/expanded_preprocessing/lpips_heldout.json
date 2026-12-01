@@ -1,0 +1,9 @@
+{
+  "backbone_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+  "calibration_sha256": "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868",
+  "device": "cpu",
+  "lpips_version": "0.1.4",
+  "net": "vgg",
+  "torch": "2.8.0+cu129",
+  "version": "0.1"
+}

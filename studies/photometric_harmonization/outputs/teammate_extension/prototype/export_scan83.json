@@ -1,0 +1,10 @@
+{
+  "scene": 83,
+  "input_sha256": "580bf9ba425c6c5bd880971b070b1ac5de66305d1f41f0a405696794d49d3da4",
+  "checkpoint_sha256": "7a6cb18e83868b55e72ce69bd8c73fd3974c192ad6a2c1b6ad7aa759b323a353",
+  "zero_residual_coefficients_exact": true,
+  "zero_vs_saved_classical_max_code": 1,
+  "zero_vs_saved_classical_fraction_different": 5.787037037037037e-06,
+  "anchor_exact": true,
+  "match_keys_identical_to_pilot": true
+}

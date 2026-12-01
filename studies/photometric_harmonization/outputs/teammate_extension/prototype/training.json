@@ -1,0 +1,53 @@
+{
+  "training": [
+    2,
+    4,
+    13,
+    38
+  ],
+  "validation": 24,
+  "cases": [
+    "mixed",
+    "swapped",
+    "clean",
+    "exposure"
+  ],
+  "selection": "equal-case non-anchor full-resolution uint8 sRGB RMSE",
+  "seed": 131,
+  "updates": 400,
+  "optimizer": "Adam, lr .001, default betas and eps",
+  "model_parameters": 9411,
+  "training_objective": "mean non-anchor sRGB L1 + .10 luma gradient L1 + .02 confidence-weighted correspondence L1 + .002 residual-field mean square",
+  "training_raster": "endpoint-aligned nearest integer 60 by 80 subsample; up to 512 verified correspondences per case",
+  "selected_step": 320,
+  "best_validation_rmse": 0.08804710116237402,
+  "elapsed_seconds": 16.135387099988293,
+  "clock_scope": "load, fit and validation, excluding frozen matching",
+  "torch_version": "2.8.0+cu129",
+  "execution_device": "cpu",
+  "threads": 2,
+  "source_sha256": "e72f99eae0e58c35dd892ffe000fd7759d81947043ae3712f7359018ab3661ec",
+  "checkpoint_sha256": "7a6cb18e83868b55e72ce69bd8c73fd3974c192ad6a2c1b6ad7aa759b323a353",
+  "data_manifests": {
+    "scan2/mixed": "3a7a7dae712cbd91cf49fd35ee2df10c16751e92af9df4d07faabcf9f1a431ad",
+    "scan2/swapped": "18fae7db9aa8381b3e483201f03f85c07180b3023c2a0b044a13f958e56fc0e8",
+    "scan2/clean": "893b57002f150555d46f74f0a6b6b084ab1aaa54cc2485e3d2ad0f08f0778362",
+    "scan2/exposure": "ec0fe83496d6c7636dab4b71e7909add816a7fd95f2b71f18c9c1fa810b7ed57",
+    "scan4/mixed": "8d0863d46b6daa0ebbcd2b13ed966d586718d8192510433a5fe17485e2357867",
+    "scan4/swapped": "330474704bf6695e20bd23da898f736059cf5722573e4ae79f0c352827ef84dc",
+    "scan4/clean": "c58f11b2cb55ccb1765d1a97131726fb0ce90029b816f8c024caffed2e6fb732",
+    "scan4/exposure": "d83c74be9005488c56764286e1707a68c4cc8b88c31cf47542ea90ca388e898f",
+    "scan13/mixed": "676a5dbcb73dde762c3cee74366cfca5652a9f7f4069b11456d2787ad6af452b",
+    "scan13/swapped": "95a283ef7dce328fa99e9a77ee07fdd126385f8e1f6b5cbea5f19d2707b9cf5f",
+    "scan13/clean": "b432d21466762dbd7241b8bb0e70f22c40cd67523f44ed2ecbc05a9eb489fced",
+    "scan13/exposure": "40fe0bd5606d93475097d1dd3e5e10ae4aa187d2681933df0868ddc6d4024564",
+    "scan38/mixed": "8ed6d113a9a091a1991d7d330dd902f066bc645d942369b9f4d22015113505ff",
+    "scan38/swapped": "d15727d9bc6fe7d48b6691d9d9246102dedc52f2dd020f1faa27a11c302d9a3a",
+    "scan38/clean": "7e80f88d7cbd7724890933a264fd7ca1ddad38fec35a756be5d58f7d1d231026",
+    "scan38/exposure": "c478b7f91b02628445f9ef2e296eddeeddd7252cbaa17a1aab38f9f9d3a797a3",
+    "scan24/mixed": "c326b9ea1585c298ead710950fd0f6f372c00e7df0b0016053253202de5bb3ce",
+    "scan24/swapped": "8b3ac6981ca1f9218e8acdc646483a9003d585a13ffcc4f73d59530b2368bfc6",
+    "scan24/clean": "de35f165da611b1456b68f1def67c3d5718cf104e26fae14a39ffba591756f68",
+    "scan24/exposure": "1aa0dc4040464a2eb1bacf5d06c504fea2e059b98ead14cb817310b4a2247af0"
+  }
+}

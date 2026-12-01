@@ -1,0 +1,35 @@
+{
+  "tables_checked": 13,
+  "byte_exact_tables": [
+    "by_camera.csv",
+    "by_scene.csv",
+    "by_seed.csv",
+    "common_by_camera.csv",
+    "contrasts.csv",
+    "input_by_camera.csv",
+    "input_by_scene.csv",
+    "overall.csv",
+    "paired_seeds.csv",
+    "raw_context_seeds_0_2.csv",
+    "reconstructions.csv",
+    "rgb_by_camera.csv",
+    "sign_tests.csv"
+  ],
+  "physical_camera_rows": 432,
+  "reconstructed_models": 72,
+  "figures": {
+    "paired_chroma.png": {
+      "pixel_mae_0_255": 0.0,
+      "byte_exact": true
+    },
+    "input_example.png": {
+      "pixel_mae_0_255": 0.0,
+      "byte_exact": true
+    }
+  },
+  "public_assets": {
+    "shadow_cap--shadow_cap_evidence.zip": "1048325ecc32bc3de68d29b07e9aeb37a7549a21aaf1bcfa6a1f9b900589a906",
+    "gc_benchmark--gc_benchmark_delta.zip": "072d451c6e6a182f40aca684387ef3687fee4798a780546be4c12cdf22434650",
+    "published_comparison--chroma_reconstructions.zip": "fd2e81e03ead91f3c224ba7376bc322e1bcf6fab8dcc42cfb0ba8d2477be604e"
+  }
+}

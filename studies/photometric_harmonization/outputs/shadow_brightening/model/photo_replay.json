@@ -1,0 +1,18 @@
+{
+  "source_sha256": "2eb5ab759d64d2b54adb233edb653410248eaeb3e7951356c489473cf9ec747b",
+  "files": {
+    "photo_by_camera_scan105.csv": "e2228be42b34109b08e2b2ad6403b4e486e247d9346acbb2e213a0ce705ad964",
+    "photo_by_scene_105.csv": "9b2dd2926c3cef8249b37f83868af9538273f3d539b3bb2aaf1b1589f0f360f5",
+    "photo_by_camera_scan106.csv": "b0435f7441b658ce028e5ff9fc8307707f7260217672fce497cf4048ff0fb732",
+    "photo_by_scene_106.csv": "3d34e1cb7dce85a2b8abfc2de31b5df36cfaa1cdef6d6ecc570e8fa0b93a3faa",
+    "photo_by_camera_scan110.csv": "a2d40380021545f121e4cae370e44d7bed69919360722c75ba5c87bde77bf483",
+    "photo_by_scene_110.csv": "47419f655efb3f4fc7b9d831463fb431396b3ccce3ad62ed8725e07ef85af1af",
+    "photo_by_camera_scan114.csv": "bea03c251e6ed36ef37a63f9dfe74810fd78d07b8dae2ce8a32d153448915eef",
+    "photo_by_scene_114.csv": "d4a90e95b548a6fe3570cd0acd78a4fff4e7bf6baff2b7a5999b526fc7babc17",
+    "photo_by_camera_scan118.csv": "01b9a2c3330c6636edb7710845f550fcee75d52e8e948c91c86fb6c2d39eac25",
+    "photo_by_scene_118.csv": "9601bd717a62868718e5200dce5765347b57564fc5bfb8d3ce1a273da2d036dd",
+    "photo_by_camera_scan122.csv": "e4447c6a7ffcad0c0207e3708f9fb9790ab08246ce78bce4f96217241a63d514",
+    "photo_by_scene_122.csv": "bf1b73f15cfc78b97abe6213e4e8d13ef988f24f46b3a221e7f5ce7e8cdd05f5"
+  },
+  "all_identical": true
+}

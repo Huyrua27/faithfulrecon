@@ -1,0 +1,29 @@
+{
+  "arm": "tone_residual",
+  "bundle_sha256": "7c6207973f62a4b45359d760eee98362d9cba0aa565b5090eae87d2840341c89",
+  "changed_channels": 0,
+  "differing_views": {},
+  "exact_images": 12,
+  "export_checks": {
+    "bypass_exact": true,
+    "node_max": 0.6931350827217102,
+    "node_min": -0.03343100845813751,
+    "permutation_max_abs": 5.960464477539063e-08,
+    "saturated_exact": true,
+    "step": 320,
+    "weights_sha256": "02542c105bdd55a45cf9157b26476f46ec7f0041fbf4752d572fbe5f4cf2136a",
+    "zero_is_frozen": true
+  },
+  "input_sha256": "ffb194ba2d9ec4b68c26e8af278b7c9bb2289c612f3edb402ac41d9e22abf7e0",
+  "machine": "x86_64",
+  "max_node_error": 5.960464477539063e-08,
+  "max_uint8_error": 0,
+  "numpy": "2.4.6",
+  "os": "Linux",
+  "pillow": "11.3.0",
+  "python": "3.13.18",
+  "scene": 37,
+  "torch": "2.14.1+cpu",
+  "total_channels": 2764800,
+  "views": 12
+}

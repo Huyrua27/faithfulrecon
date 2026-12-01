@@ -1,0 +1,12 @@
+{
+  "reproduction.zip": {
+    "entries": 138,
+    "bytes": 1524732,
+    "sha256": "6f0948020c557f71c097d6645ff7cb30fac8d1c064941831c61af6b7c4715ff1"
+  },
+  "reconstructions.zip": {
+    "entries": 192,
+    "bytes": 127495529,
+    "sha256": "aaf0e90f4ac1c81dbce918288c88066ee9fc5025a1bbf79130ba49278ff9c37f"
+  }
+}

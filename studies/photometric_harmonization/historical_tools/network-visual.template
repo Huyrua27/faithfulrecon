@@ -1,0 +1,55 @@
+<div id="dtu-correction-lab">
+<style>
+#dtu-correction-lab{display:grid;gap:1em;color:var(--foreground);font-family:var(--font-sans,system-ui)}
+#dtu-correction-lab .subtitle{color:var(--muted-foreground);margin-top:.2em}
+#dtu-correction-lab figure{margin:0;min-width:0}
+#dtu-correction-lab figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.15em .5em;margin:.35em 0}
+#dtu-correction-lab img,#dtu-correction-lab canvas{width:100%;height:auto;display:block;border-radius:.35em}
+#dtu-correction-lab .photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7em}
+#dtu-correction-lab .frame{position:relative}
+#dtu-correction-lab .point{position:absolute;border:2px solid white;box-shadow:0 0 0 1.5px black,inset 0 0 0 1px black;width:1em;height:1em;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
+#dtu-correction-lab .panel{display:grid;gap:.75em}
+#dtu-correction-lab [hidden]{display:none!important}
+#dtu-correction-lab .controls{display:flex;gap:1em;flex-wrap:wrap}
+#dtu-correction-lab .controls label{flex:1;min-width:125px}
+#dtu-correction-lab .reading{font-variant-numeric:tabular-nums;color:var(--muted-foreground)}
+#dtu-correction-lab .tools{display:flex;flex-wrap:wrap;align-items:center;gap:.5em}
+@media(max-width:480px){#dtu-correction-lab .photos{grid-template-columns:repeat(2,minmax(0,1fr))}#dtu-correction-lab .photos figure:first-child{grid-column:1/-1;max-width:70%}}
+</style>
+<header><h2>How should this view be corrected?</h2><div class="subtitle">Proposed network · DTU scan 83 · camera 7</div></header>
+<div class="tools" role="group" aria-label="Network walkthrough"><button type="button" class="btn" data-page="0">1 · Match views</button><button type="button" class="btn" data-page="1">2 · Control gains</button><button type="button" class="btn" data-page="2">3 · Check geometry</button></div>
+<section class="panel" data-section="0"><h3>What do neighboring cameras see at the same point?</h3>
+<label class="form-label">Verified match <select class="form-select" id="dtu-match"><option>Neighbors agree most closely</option><option>Neighbors disagree most strongly</option></select></label>
+<div class="photos" id="dtu-views"></div>
+<div class="reading" id="dtu-evidence" aria-live="polite"></div>
+</section>
+<section class="panel" data-section="1" hidden><h3>Try the two gains the network would control</h3>
+<div class="photos"><figure><canvas id="dtu-raw" width="320" height="240" role="img" aria-label="Original mixed-light photograph"></canvas><figcaption>Mixed-light input</figcaption></figure><figure><canvas id="dtu-edit" width="320" height="240" role="img" aria-label="Live manually adjusted photograph"></canvas><figcaption>Manual correction</figcaption></figure><figure><canvas id="dtu-truth" width="320" height="240" role="img" aria-label="Same camera with captured canonical lighting"></canvas><figcaption>Canonical target</figcaption></figure></div>
+<div class="controls"><label class="form-label">Whole-view gain · <output id="dtu-gval">0%</output><input class="form-range" type="range" min="0" max="100" value="0" id="dtu-global"></label><label class="form-label">Local field strength · <output id="dtu-lval">0%</output><input class="form-range" type="range" min="0" max="100" value="0" id="dtu-local"></label></div>
+<div class="reading" aria-live="polite">Image RMSE against canonical target <b id="dtu-error"></b> · lower is better</div>
+<small>The local slider scales all 25 field knots together. The proposed CNN would choose each knot separately.</small></section>
+<section class="panel" data-section="2" hidden><h3>Did better-looking images yield better geometry?</h3>
+<div class="subtitle">Earlier 5×5 prototype · scan 83 · three reconstruction seeds</div>
+<div class="table-responsive"><table class="table table-sm"><thead><tr><th>Measured outcome</th><th>Raw input</th><th>Earlier predictor</th></tr></thead><tbody><tr><td>Input image RMSE ↓</td><td>0.196</td><td>0.163</td></tr><tr><td>Full-scan depth error ↓</td><td>113.89 mm</td><td>101.03 mm</td></tr><tr><td>Object depth error ↓</td><td>42.88 mm</td><td>51.26 mm</td></tr><tr><td>Object premature opacity ↓</td><td>0.205</td><td>0.281</td></tr></tbody></table></div>
+<div>Corrected training images → vanilla 3DGS → held-out depth and opacity checks.</div></section>
+<script type="application/json" class="dataset">DATASET_PLACEHOLDER</script>
+<script>
+(()=>{
+const root=document.getElementById('dtu-correction-lab'),q=s=>root.querySelector(s),all=s=>[...root.querySelectorAll(s)];
+const data=JSON.parse(q('.dataset').textContent),W=320,H=240;
+const unpack=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),raw=unpack(data.raw),truth=unpack(data.truth),support=unpack(data.support);
+function paint(id,a){let ctx=q(id).getContext('2d'),im=ctx.createImageData(W,H);for(let i=0,j=0;i<a.length;i+=3,j+=4){im.data[j]=a[i];im.data[j+1]=a[i+1];im.data[j+2]=a[i+2];im.data[j+3]=255}ctx.putImageData(im,0,0)}
+paint('#dtu-raw',raw);paint('#dtu-truth',truth);
+const lin=Array.from({length:256},(_,i)=>{let x=i/255;return x<=.04045?x/12.92:((x+.055)/1.055)**2.4});
+const field=new Float32Array(raw.length),edited=new Uint8Array(raw.length);
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){let u=x*4/(W-1),v=y*4/(H-1),i=Math.min(3,Math.floor(u)),j=Math.min(3,Math.floor(v)),p=y*W+x;
+for(let c=0;c<3;c++){let d=0;for(let b=0;b<2;b++)for(let a=0;a<2;a++)d+=data.prior[((j+b)*5+i+a)*3+c]*(a?u-i:1-u+i)*(b?v-j:1-v+j);let z=lin[raw[p*3+c]];field[p*3+c]=z>.005&&z<.955?d*support[p]/255:0}}
+function changeGain(){const g=Number(q('#dtu-global').value),l=Number(q('#dtu-local').value);q('#dtu-gval').textContent=g+'%';q('#dtu-lval').textContent=l+'%';let sum=0;
+for(let i=0;i<raw.length;i++){let x=Math.min(1,lin[raw[i]]*Math.exp((g*data.gain[i%3]+l*field[i])/100));edited[i]=Math.round(255*(x<=.0031308?12.92*x:1.055*x**(1/2.4)-.055));sum+=(edited[i]-truth[i])**2}paint('#dtu-edit',edited);q('#dtu-error').textContent=(Math.sqrt(sum/raw.length)/255).toFixed(4)}
+function match(){let m=data.examples[q('#dtu-match').selectedIndex];q('#dtu-views').replaceChildren();m.forEach((v,k)=>{let f=document.createElement('figure'),frame=document.createElement('div'),img=document.createElement('img'),dot=document.createElement('span'),cap=document.createElement('figcaption');frame.className='frame';dot.className='point';img.src=data.photos[v.id];img.alt='Camera '+v.id+' with the matched surface point marked';dot.style.left=(100*v.x)+'%';dot.style.top=(100*v.y)+'%';frame.append(img,dot);cap.textContent=(k?'Neighbor ':'Input ')+v.id+(k?' · '+(v.ev>=0?'+':'')+v.ev.toFixed(2)+' stops':'');f.append(frame,cap);q('#dtu-views').append(f)});q('#dtu-evidence').textContent='Neighbor difference after global calibration · '+Math.abs(m[1].ev-m[2].ev).toFixed(2)+' stops. Each ring marks the corresponding location.'}
+let page=0;function openPage(n){page=n;all('[data-section]').forEach((s,i)=>s.hidden=i!==n);all('[data-page]').forEach((b,i)=>{b.classList.toggle('btn-primary',i===n);b.setAttribute('aria-pressed',String(i===n))})}
+function save(){window.openai?.setWidgetState?.({modelContent:{stage:page,match:q('#dtu-match').selectedIndex,global:Number(q('#dtu-global').value),local:Number(q('#dtu-local').value)},privateContent:null})?.catch(()=>{})}
+function restore(st){let s=st?.modelContent||{};openPage([0,1,2].includes(s.stage)?s.stage:0);q('#dtu-match').selectedIndex=s.match===1?1:0;for(let k of ['global','local'])q('#dtu-'+k).value=Number.isFinite(s[k])?s[k]:0;match();changeGain()}
+all('[data-page]').forEach((b,i)=>b.onclick=()=>{openPage(i);save()});q('#dtu-match').onchange=()=>{match();save()};for(let id of ['#dtu-global','#dtu-local']){q(id).oninput=changeGain;q(id).onchange=save}restore(window.openai?.widgetState);window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals?.widgetState)restore(e.detail.globals.widgetState)})
+})();
+</script></div>

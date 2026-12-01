@@ -1,0 +1,42 @@
+{
+  "runs": [
+    {
+      "arm": "selective",
+      "selected": 400,
+      "parameters": 15418,
+      "seconds": 19.360093600000255,
+      "weights_sha256": "4e590d44abfa6dd1dc348a6ef62da3afe1822c52240b6c81f0d2ed033ac0a700"
+    },
+    {
+      "arm": "no_neighbors",
+      "selected": 200,
+      "parameters": 15418,
+      "seconds": 14.211947900010273,
+      "weights_sha256": "500fd80c06de5c4c006d1d2779661f0f45675ede4441541a691ac71e210b543d"
+    },
+    {
+      "arm": "constant",
+      "selected": 40,
+      "parameters": 2,
+      "seconds": 12.806921700015664,
+      "weights_sha256": "8823b479db4f29c87556617ded2ec5cfdb0a91c9157909f276004c4f8b3e9717"
+    }
+  ],
+  "torch": "2.8.0+cu129",
+  "device": "cuda",
+  "seed": 131,
+  "updates": 400,
+  "train": [
+    2,
+    4,
+    13,
+    38
+  ],
+  "validation": 24,
+  "sources": {
+    "selective_model.py": "791da7d4b00e266b7c01d2b32f1c282dcd5df6813f1ccc37e353c6c0547b6245",
+    "selective_data.py": "2a58ef95bea80c750866a5fbb7cc37510dd6a196d440e4b15b823160e12487f5",
+    "selective_inputs.py": "a97fd433c0cdcf2d871b6058e15dcb6d9e0f92aa43d90189d936a36b9af8593a"
+  },
+  "protocol_sha256": "709d2031230e70d559d3bacf6d2b7cbd88ab1cbbcb2946cc240ec4221e902cb8"
+}

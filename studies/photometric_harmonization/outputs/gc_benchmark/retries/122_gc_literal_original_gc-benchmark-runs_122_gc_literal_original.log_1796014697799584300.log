@@ -1,0 +1,13 @@
+Training 122 gc_literal seed 0
+Evaluated 122 gc_literal seed 0
+Training 122 gc_literal seed 1
+Evaluated 122 gc_literal seed 1
+Training 122 gc_literal seed 2
+Traceback (most recent call last):
+  File "C:\Users\phatl\OneDrive\Documents\ChatGPT\MVRL\scripts\gc_benchmark_run.py", line 282, in <module>
+    train_group(a.root.resolve(), a.scene, a.arm, a.group)
+  File "C:\Users\phatl\OneDrive\Documents\ChatGPT\MVRL\scripts\gc_benchmark_run.py", line 162, in train_group
+    subprocess.run(cmd, cwd=root, env=env, stdout=log, stderr=subprocess.STDOUT, check=True)
+  File "C:\Users\phatl\anaconda3\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\phatl\\anaconda3\\python.exe', 'C:\\Users\\phatl\\OneDrive\\Documents\\ChatGPT\\MVRL\\scripts\\replicate_training_seeds.py', '_train', '2', 'C:\\Users\\phatl\\Documents\\Codex\\2026-11-25\\read-3dgs-photometric-harmonization-research-plan\\work\\gc-benchmark-runs\\scan122\\gc_literal\\original\\train_gc.py', '-s', 'C:\\Users\\phatl\\Documents\\Codex\\2026-11-25\\read-3dgs-photometric-harmonization-research-plan\\work\\extension-base\\scan122\\mixed_raw', '-m', 'C:\\Users\\phatl\\Documents\\Codex\\2026-11-25\\read-3dgs-photometric-harmonization-research-plan\\work\\gc-benchmark-runs\\scan122\\gc_literal\\original\\seed_2\\gc_literal\\model', '--disable_viewer', '--quiet', '--resolution', '1', '--test_iterations', '6001', '--save_iterations', '6000', '--depth_l1_weight_init', '0', '--depth_l1_weight_final', '0', '--densification_interval', '100', '--densify_from_iter', '350', '--densify_until_iter', '1150', '--iterations', '6000', '--opacity_reset_interval', '3000', '--position_lr_max_steps', '1500']' returned non-zero exit status 1.

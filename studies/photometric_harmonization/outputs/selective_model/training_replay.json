@@ -1,0 +1,19 @@
+{
+  "arms": {
+    "constant": {
+      "selected_step": 40,
+      "max_abs_tensor_difference": 1.862645149230957e-09
+    },
+    "selective": {
+      "selected_step": 400,
+      "max_abs_tensor_difference": 0.0016935653984546661
+    },
+    "no_neighbors": {
+      "selected_step": 200,
+      "max_abs_tensor_difference": 9.370967745780945e-06
+    }
+  },
+  "validation_byte_identical": false,
+  "validation_max_score_difference": 3.5749981179833412e-06,
+  "dataset_sha256": "0f9ee0efe37550a6394ce57916e870b6b977b8fbf13cc4f8267c44211834d566"
+}

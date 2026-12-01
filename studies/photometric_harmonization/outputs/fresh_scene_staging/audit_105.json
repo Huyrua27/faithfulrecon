@@ -1,0 +1,94 @@
+{
+  "scene": 105,
+  "training_physical_views": [
+    7,
+    8,
+    10,
+    13,
+    15,
+    18,
+    22,
+    23,
+    26,
+    27,
+    32,
+    34
+  ],
+  "heldout_physical_views": [
+    12,
+    19,
+    28
+  ],
+  "canonical_initialization_physical_views": [
+    8,
+    13,
+    18,
+    23,
+    27,
+    32
+  ],
+  "frozen_support": {
+    "scan_reference_sha256": "e886e7ae5b5c3f4408a8da58ca67b8cb4be7f82b422682ab0883d6879738ef9f",
+    "camera_sha256": "281e80c7496ced7687723bc7a116304eb996587acdf4a3a0ad11c1f5b8648892",
+    "views": {
+      "12": {
+        "center_difference_mm": 9.81224545972713e-06,
+        "reprojection_roundtrip_max_px": 9.094947017729282e-13,
+        "mask_sha256": "cdc64e4a35a2325fa9fc56346a5636c992636e58c8e1c544fafd3e38d49760e7",
+        "object_scan_rays": 26713,
+        "source_projection_max_difference_px": 8.526407376295847e-05
+      },
+      "19": {
+        "center_difference_mm": 1.2238530940178547e-05,
+        "reprojection_roundtrip_max_px": 9.094947017729282e-13,
+        "mask_sha256": "de3a64848ff3324828fc6794bffedcc3a8b902e8094b4b9bc7d4d2ec22de2e85",
+        "object_scan_rays": 22565,
+        "source_projection_max_difference_px": 6.138434288139708e-05
+      },
+      "28": {
+        "center_difference_mm": 1.8718856731243077e-05,
+        "reprojection_roundtrip_max_px": 9.094947017729282e-13,
+        "mask_sha256": "da1773a22f7b8dca3b2cbb51cd726959e76c2ded3aab9c5a820a892cfe623987",
+        "object_scan_rays": 27302,
+        "source_projection_max_difference_px": 0.00011653402224845982
+      }
+    },
+    "mask_source": "https://huggingface.co/datasets/turandai/gaussian-surfels-dtu/resolve/70ec15cd824556d17493e1c18e7e6c8b79f3ad94/scan105"
+  },
+  "initialization_points": 340,
+  "heldout_track_method": "dense_3cycle_fallback",
+  "heldout_tracks": 363,
+  "heldout_pseudo_scan_agreement": {
+    "12": {
+      "coverage": 1.0,
+      "mae_m": 0.0019123887209311482,
+      "reference_n": 347,
+      "rmse_m": 0.0037330175387527307,
+      "signed_bias_m": 0.0012989844888495893
+    },
+    "19": {
+      "coverage": 1.0,
+      "mae_m": 0.0018205512074203328,
+      "reference_n": 340,
+      "rmse_m": 0.0022439185229853483,
+      "signed_bias_m": 0.0015441929742055402
+    },
+    "28": {
+      "coverage": 1.0,
+      "mae_m": 0.0016323751349638482,
+      "reference_n": 348,
+      "rmse_m": 0.0020492551180520745,
+      "signed_bias_m": 0.0013892734978311425
+    }
+  },
+  "correction_graph_edges": 33,
+  "supported_training_views": 12,
+  "anchor_sha256": "91033fef5e06fdf15c120679390e21e4a0154536b9f412ba78efe5e9621bec24",
+  "fixed_sparse_sha256": {
+    "cameras.txt": "15ff05a051a93fbb9f7321c7833aac17848e53d0e245884c4eddbc10883ba7df",
+    "images.txt": "f891f3d999be0a068bbf1edd24e97b2a2323bb7c252e6e81d05fff5a13079b9e",
+    "points3D.ply": "6d3ae284678c1a2b9f68b0c52057db8d979b719cb01775c37b3f4151f29a71a1"
+  },
+  "selective_input_sha256": "84abb41834e7752322e1dcdda97301481417368410c8ec9213fe7159fd2ab3fb",
+  "source_sha256": "979df5368afcf68bd9fbb4e9fcfa503f011ac60d7b7280aeaba2dea9feec636d"
+}

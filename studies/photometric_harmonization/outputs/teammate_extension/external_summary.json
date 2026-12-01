@@ -1,0 +1,6 @@
+{
+  "n_scenes": 15,
+  "median_ratio": -0.016807515371433355,
+  "num_smaller_delta_chamfer": 15,
+  "median_clean_psnr_penalty_db": -0.6866084734598772
+}

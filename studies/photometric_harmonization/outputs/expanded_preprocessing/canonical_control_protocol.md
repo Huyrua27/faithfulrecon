@@ -1,0 +1,5 @@
+# What would perfect input-image restoration achieve?
+
+Secondary diagnostic fixed before opening any held-out reconstruction metric for the new scenes. Use the true canonical-light photographs from the same 12 training cameras. These photographs are available in DTU and represent a privileged reference. A deployed correction method would have only the observed anchor and mixed-light inputs.
+
+Use all six scenes, original seed triplet, 6,000 steps, the same calibration, initialization, GPU, renderer and held-out references. Eighteen additional reconstructions will supplement the sixty prespecified primary and ablation runs. Compare canonical to raw using full-scan and object depth, opacity and coverage under the unchanged engineering rule. Also compare canonical to the new residual for scale. Report every object and continuous difference. Use these comparisons descriptively to interpret whether exact input restoration helps downstream geometry on this acquisition. They do not change the primary significance test or constitute a theoretical geometry bound.

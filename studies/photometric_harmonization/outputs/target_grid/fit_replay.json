@@ -1,0 +1,44 @@
+[
+  {
+    "exact_loss_history": true,
+    "exact_multiplier_tensors": true,
+    "identical_pngs": 12,
+    "scene": 63,
+    "size": 5
+  },
+  {
+    "exact_loss_history": true,
+    "exact_multiplier_tensors": true,
+    "identical_pngs": 12,
+    "scene": 63,
+    "size": 7
+  },
+  {
+    "exact_loss_history": true,
+    "exact_multiplier_tensors": true,
+    "identical_pngs": 12,
+    "scene": 63,
+    "size": 10
+  },
+  {
+    "exact_loss_history": true,
+    "exact_multiplier_tensors": true,
+    "identical_pngs": 12,
+    "scene": 83,
+    "size": 5
+  },
+  {
+    "exact_loss_history": true,
+    "exact_multiplier_tensors": true,
+    "identical_pngs": 12,
+    "scene": 83,
+    "size": 7
+  },
+  {
+    "exact_loss_history": true,
+    "exact_multiplier_tensors": true,
+    "identical_pngs": 12,
+    "scene": 83,
+    "size": 10
+  }
+]

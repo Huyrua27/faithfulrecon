@@ -1,0 +1,70 @@
+{
+  "archived_full": 18,
+  "candidate": "full",
+  "file_sha256": {
+    "common_rays_by_camera.csv": "898c5fb5f5194607c5a4ed5580252a7ad1646f05071840817986b298ed6f92e1",
+    "geometry_audit.json": "484dee84a6bcef49467762b79a09596d0d9dc53a34ebc833871f5e85c3926c4d",
+    "geometry_by_camera.csv": "81af343a9bb63071548babdb2f6fc6c28cded8219e523eb35c93deafb3566ddc",
+    "geometry_by_scene.csv": "b49d8a7a1167098d7440489d9e000d3966da1ddef7f0cca63f59c9c4c3107362",
+    "geometry_by_seed.csv": "b921375c85df463265040f7c73bbb538e19060baed9259a5b09cbf09cc01bf25",
+    "geometry_report.md": "86f7def5ebc1052c50b00f76a62da55f83c2de4fbf16b9c2a0b6850b22e59233",
+    "paired_seeds.csv": "71750d4a8b3ad865b29022f7ae2493fa0c6ad02c6b8fd7740d7ffd38be85b076",
+    "reconstructions.csv": "6154d31ee17856883dd562f5eee58db48d4773ff36bff7b6f9e695626c472625",
+    "rgb_by_camera.csv": "0d5362e3a2b38a12f9eb11b0ca0d739fda627dc078c802ffc9c62e8362d65b97",
+    "rgb_by_scene.csv": "9573f360b388c906dd0b618a3d23e36350ebc840dff4911b79b8a8496e94a901",
+    "scene_comparisons.csv": "de8163c1d66a463367e717ec58aa075d74d99fe1358dd61a7304714a765af540",
+    "scene_sign_tests.csv": "6614bfb8d45a39eab469d9d85582c7bdbe1744094bfdf0a938b4941c1e256d98"
+  },
+  "historical_release_sha256": "d14f253dfcc4f3a073b5813001126845899c8a9f95aad9d4067fc0f89013d483",
+  "jointly_passing_scenes": [
+    118
+  ],
+  "meets_general_benefit": false,
+  "newly_trained": 54,
+  "preprocessing_checkpoint_sha256": "06deea5877887dbc9366fb7089d3b1712903ce6018dd74d091447f462f6ee229",
+  "primary_seeds": [
+    3,
+    4,
+    5
+  ],
+  "primary_tests": [
+    {
+      "engineering_passes": 2,
+      "group": "fresh",
+      "mean_common_depth_gain_mm": 0.8175165986390304,
+      "mean_coverage_delta_pp": 0.10429489082738763,
+      "mean_depth_gain_mm": 0.7804427390970418,
+      "mean_opacity20_delta": 0.0030612960132740375,
+      "non_tied": 6,
+      "one_sided_sign_p": 0.109375,
+      "positive_scenes": 5,
+      "region": "full scan",
+      "scorable_scenes": 6
+    },
+    {
+      "engineering_passes": 1,
+      "group": "fresh",
+      "mean_common_depth_gain_mm": -2.51427564378141,
+      "mean_coverage_delta_pp": -0.021409041525862395,
+      "mean_depth_gain_mm": -2.501485472793905,
+      "mean_opacity20_delta": 0.01733484850160567,
+      "non_tied": 6,
+      "one_sided_sign_p": 0.34375,
+      "positive_scenes": 4,
+      "region": "object",
+      "scorable_scenes": 6
+    }
+  ],
+  "protocol_sha256": "22254160e29ee41b3650ead47df5ea3b117229d6ee4d2ce082c15f6efc50860e",
+  "reconstructions": 72,
+  "reference": "capped",
+  "scenes": [
+    105,
+    106,
+    110,
+    114,
+    118,
+    122
+  ],
+  "scorer_sha256": "df287ca42262ae36cca62969ece163d1e3121406331ebe8652cdccff297d6c55"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "New object split",
+  "upstream_tree": "https://huggingface.co/api/datasets/turandai/gaussian-surfels-dtu/tree/70ec15cd824556d17493e1c18e7e6c8b79f3ad94",
+  "source_revision": "70ec15cd824556d17493e1c18e7e6c8b79f3ad94",
+  "all_public_object_ids": [
+    24,
+    37,
+    40,
+    55,
+    63,
+    65,
+    69,
+    83,
+    97,
+    105,
+    106,
+    110,
+    114,
+    118,
+    122
+  ],
+  "excluded_ids": [
+    1,
+    2,
+    4,
+    6,
+    13,
+    15,
+    24,
+    37,
+    38,
+    40,
+    55,
+    63,
+    65,
+    69,
+    83,
+    97
+  ],
+  "reserved_untouched": 15,
+  "fresh_ids": [
+    105,
+    106,
+    110,
+    114,
+    118,
+    122
+  ],
+  "selection_rule": "All remaining objects in ascending numeric order, selected before opening any of their photographs or measuring results"
+}

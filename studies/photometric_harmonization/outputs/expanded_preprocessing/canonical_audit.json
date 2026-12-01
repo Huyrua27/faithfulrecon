@@ -1,0 +1,350 @@
+{
+  "37": {
+    "registration": {
+      "camera_sha256": "fbd4d03e10457cc36522f5a29d311ac50db867236bc4786c8c5a2a9c596c49ed",
+      "mask_source": "https://huggingface.co/datasets/turandai/gaussian-surfels-dtu/resolve/70ec15cd824556d17493e1c18e7e6c8b79f3ad94/scan37",
+      "scan_reference_sha256": "811747918726a623f45eb2ca1143adca94e859777f4f4492af84132db9ae95ca",
+      "views": {
+        "12": {
+          "center_difference_mm": 9.81224545972713e-06,
+          "mask_sha256": "3aec1c2ebb01b173cb9089d533e97f892983a41e4fc7ac1c6e4387ce1245c677",
+          "object_scan_rays": 32248,
+          "reprojection_roundtrip_max_px": 9.094947017729282e-13
+        },
+        "19": {
+          "center_difference_mm": 1.2238530940178547e-05,
+          "mask_sha256": "d00aa2be4d2518bfb1f9e4d844853f4f4db4134285923e903e5a8265794612c6",
+          "object_scan_rays": 20826,
+          "reprojection_roundtrip_max_px": 6.821210263296962e-13
+        },
+        "28": {
+          "center_difference_mm": 1.8718856731243077e-05,
+          "mask_sha256": "aa8fc224c2a0e3becf7dffc4e8e4d07b15b28c914119cde40eb4d114f26d5b8c",
+          "object_scan_rays": 26785,
+          "reprojection_roundtrip_max_px": 6.821210263296962e-13
+        }
+      }
+    },
+    "runs": {
+      "canonical": {
+        "checkpoints_and_maps": {
+          "canonical/0": {
+            "checkpoint_sha256": "9f6709782247ac462a3af44fc8e4ff150e8d54d246d8a874134e51a1906bc26b",
+            "map_hashes": {
+              "12": "7ae708e357e0336154dc2c3f7e9442888e368b9b2b5dd067e0a9fe7232ecb0a2",
+              "19": "be1fec555d5434cce05de41d97a60227589c48eeaf515501607fa1689015889c",
+              "28": "1cbb6c7e21c3e974d22f150ae29d7e9c6f2528dc955053fe606cfc91e73bb104"
+            }
+          },
+          "canonical/1": {
+            "checkpoint_sha256": "85fe58214b42e4b51e90443677871e7e8599a34f12d6c5e9c5b4c39e7e0142e7",
+            "map_hashes": {
+              "12": "54cad12e9465bfb801c516e7a346243728c1bdb1da6957c3b0ad63a4ffcf8208",
+              "19": "8f5b7c1d625bcb008a7070969767bcade87e7be638c3744bc87096d9ea63b8b3",
+              "28": "5c8dd0a1e0334a5e1c552a64ea84d668a099fb45d7bc4b1c7a10eadb0350d851"
+            }
+          },
+          "canonical/2": {
+            "checkpoint_sha256": "2a2f91ec36022cfa8ec584775b5114c18cc8f8d5cb161d3c99a3c987c7117acf",
+            "map_hashes": {
+              "12": "5d50e4ac3afa39e9a85c97bb4fa475de72f885fcf0e75ad447bb74d92e2c9c59",
+              "19": "535db7bbef69577f7868b7fd2c692faa8698eb3f4d99b82613954b6ddc08ccfa",
+              "28": "0b72edbaeada3aaee2e80b6209d894ca67f13c6ea91d20654a48091f90ec48b3"
+            }
+          }
+        },
+        "manifest": "f402385ed23bd615427a4682641c3865fcd534294804e6e47913f2e63c6abfa4"
+      }
+    }
+  },
+  "40": {
+    "registration": {
+      "camera_sha256": "af1ba75cbb137e5e9c83036a8db6da463365c6f54079ec31d8b8a162779fad78",
+      "mask_source": "https://huggingface.co/datasets/turandai/gaussian-surfels-dtu/resolve/70ec15cd824556d17493e1c18e7e6c8b79f3ad94/scan40",
+      "scan_reference_sha256": "14945c7ba311a6812bb9137795fbff2c51381dc4864dc45f6fe54fda1ff2e761",
+      "views": {
+        "12": {
+          "center_difference_mm": 9.81224545972713e-06,
+          "mask_sha256": "7781cc70a3a58839d3355aacc80fed14be60e850bd2bc2d64324aee7751eab87",
+          "object_scan_rays": 40478,
+          "reprojection_roundtrip_max_px": 9.094947017729282e-13
+        },
+        "19": {
+          "center_difference_mm": 1.2238530940178547e-05,
+          "mask_sha256": "bac3328b6665f70a455ac7f14c24997e1d3e7a633af3f7a96fc7fa926b9b9d53",
+          "object_scan_rays": 35899,
+          "reprojection_roundtrip_max_px": 6.821210263296962e-13
+        },
+        "28": {
+          "center_difference_mm": 1.8718856731243077e-05,
+          "mask_sha256": "e9de06066b9cf27abea0e9d7a7e621210b3c2c38ad8a42b06d64f7b13ed71473",
+          "object_scan_rays": 44632,
+          "reprojection_roundtrip_max_px": 9.094947017729282e-13
+        }
+      }
+    },
+    "runs": {
+      "canonical": {
+        "checkpoints_and_maps": {
+          "canonical/0": {
+            "checkpoint_sha256": "045e48e3967ab1d4dbad2991f72868cec603caa2f137fe56edabac07b629c854",
+            "map_hashes": {
+              "12": "d31b7bf9e56a716d3cd53d0128b4f30c868d569c3cadc8f478587a83893e47a6",
+              "19": "366bf1fccc856446091115a14de71ee20c0cc63a1e6170464925758685f544ce",
+              "28": "ed6f2eda70dc61b2f61fe17e144525884ee99e2169080d4dc3c41daf53068f6d"
+            }
+          },
+          "canonical/1": {
+            "checkpoint_sha256": "5f40f0e28a20590aba0547ef913ec055268167743f7eb3c36ee32b7090440a74",
+            "map_hashes": {
+              "12": "9640984406674d6222edfc5cc5449de7f541ed0fff6a6f3a371016cbfeb03660",
+              "19": "d5284764fed7a9884acd213535412f0769c63cd6ef447af845cf9bd86582370b",
+              "28": "9937ad983e4c58fbc947f30f3373d901c8231e813b999edf64c923c2755c36a4"
+            }
+          },
+          "canonical/2": {
+            "checkpoint_sha256": "c07cbd2cb2fc6dff08016de7abe2dab1a583b4736a52cf21b982378aaadee4c9",
+            "map_hashes": {
+              "12": "09ebffd90ab65fd308b9e7373ebee025c25f1858358e81f76789023d66021933",
+              "19": "03cd5e161499263e8762aed701a57390657ad342c4eb97d47260f9ae8f545e2b",
+              "28": "753823bcd18877597caba96d906d4cfd30794a3b6a660c61c5feb4f37ffb131e"
+            }
+          }
+        },
+        "manifest": "711c07f5e704ad60607a8d2ad7b0e12ea650554684bc4e0a0526081b3c030497"
+      }
+    }
+  },
+  "55": {
+    "registration": {
+      "camera_sha256": "e545d725e1b0b4d8c7600edd4d008fd10624fa3f08e0ffec96cc81953f90d9bf",
+      "mask_source": "https://huggingface.co/datasets/turandai/gaussian-surfels-dtu/resolve/70ec15cd824556d17493e1c18e7e6c8b79f3ad94/scan55",
+      "scan_reference_sha256": "32b38e8e39a91d2fe9a39e07e993848ab65ec4477d66be4a0cac8968a11a7daa",
+      "views": {
+        "12": {
+          "center_difference_mm": 9.81224545972713e-06,
+          "mask_sha256": "a7ee95199e3842b50916aaa55bfea3b9803f2322bb748e18ba6e7b288bd00dc8",
+          "object_scan_rays": 29065,
+          "reprojection_roundtrip_max_px": 6.821210263296962e-13
+        },
+        "19": {
+          "center_difference_mm": 1.2238530940178547e-05,
+          "mask_sha256": "fb8816be2ce99abce37a2bd197a5b0dfe491eed4386c3e308616fef991c13d36",
+          "object_scan_rays": 23799,
+          "reprojection_roundtrip_max_px": 9.094947017729282e-13
+        },
+        "28": {
+          "center_difference_mm": 1.8718856731243077e-05,
+          "mask_sha256": "9f5ae63bc199c5f55cc01b3b95ae6aa326f5c1b29a585d3a608261d2b0215202",
+          "object_scan_rays": 30418,
+          "reprojection_roundtrip_max_px": 9.094947017729282e-13
+        }
+      }
+    },
+    "runs": {
+      "canonical": {
+        "checkpoints_and_maps": {
+          "canonical/0": {
+            "checkpoint_sha256": "b47574876bfd16ad31b6b39ca86c106597f231dd4c6270d303d8fa383522a272",
+            "map_hashes": {
+              "12": "a1907d75fc496a877cc51ef7dce43d2a3b0c33972fed352d85b7565248588637",
+              "19": "eec40a669ce534bb546addb833f55f2508c059122b3d9a2a03b3d51ca0344527",
+              "28": "373fa78fbc6c90d3dc9ab2997be7270e4cf2ba2b7d7cf6ea6c2df32c278225e9"
+            }
+          },
+          "canonical/1": {
+            "checkpoint_sha256": "e969f56592526a7c73a9cb35abc4112e0a0f6c058d63ee6d298295f95d8564c6",
+            "map_hashes": {
+              "12": "bbfc8bcca06e2dd83ff3299f0ae8c3e4b79cdecf16e79681aabfa6dea260229f",
+              "19": "5e2310ce3f173a9767044123a7ad1d8b12c8c46fdcca83fc4afce90791cf421a",
+              "28": "1fd26a338a3c4e7f6e6f0e93dfec5be918dcfb3e2afccb03dbe6e07521262084"
+            }
+          },
+          "canonical/2": {
+            "checkpoint_sha256": "3a25b7b7f2a10dd1621cf878a0e06a1d96d997d884cafea22a6ecd387787c698",
+            "map_hashes": {
+              "12": "2e4170d4ed1dd6ba7eec8ed70932c2a68c8224a9067853abeaff969a25643ee4",
+              "19": "eaec0699e0a4f333ddf27293669a85ab2c39e64747919db32a19da05a0453437",
+              "28": "0257ace4109c785d5b14288c169ff28f060de4ffd558e5e56a33342e6d626fc6"
+            }
+          }
+        },
+        "manifest": "0b389582d1f12c18f25636a769c53d18d15710013a707ca33d1791e2233755a7"
+      }
+    }
+  },
+  "65": {
+    "registration": {
+      "camera_sha256": "1885e958bea92908feedca4a83fe4e83b8eaa0fb7e23409ddb23b1dc045ffe58",
+      "mask_source": "https://huggingface.co/datasets/turandai/gaussian-surfels-dtu/resolve/70ec15cd824556d17493e1c18e7e6c8b79f3ad94/scan65",
+      "scan_reference_sha256": "dbe4e5fdaa86bec9349ad9a4a69c8841ad212be94d5b02dc9eb00864be6a64f4",
+      "views": {
+        "12": {
+          "center_difference_mm": 9.81224545972713e-06,
+          "mask_sha256": "c458d77a56ed647bcb3149374e2a0d5224a18192c2641d66e0f9e5f6f6b39775",
+          "object_scan_rays": 22733,
+          "reprojection_roundtrip_max_px": 9.094947017729282e-13
+        },
+        "19": {
+          "center_difference_mm": 1.2238530940178547e-05,
+          "mask_sha256": "17de2263e7c6ed1f8a16ff6147ac40425a8d943285899babad3f5547416529b9",
+          "object_scan_rays": 24417,
+          "reprojection_roundtrip_max_px": 6.821210263296962e-13
+        },
+        "28": {
+          "center_difference_mm": 1.8718856731243077e-05,
+          "mask_sha256": "5a7d7d66bdbefeccd33870a5ae8b641f867a74d4bf21091a0b9113d2c0e182ec",
+          "object_scan_rays": 20880,
+          "reprojection_roundtrip_max_px": 6.821210263296962e-13
+        }
+      }
+    },
+    "runs": {
+      "canonical": {
+        "checkpoints_and_maps": {
+          "canonical/0": {
+            "checkpoint_sha256": "e4288563d7d4a16de67526a208a63f8fd6e0a377a39a19f72dd64117cca1a918",
+            "map_hashes": {
+              "12": "e858c21ac82e9d1799d7235384515fe923cafe43ba577cb4f5598c6b6ac5b94d",
+              "19": "ed48d0966400bc460d143f0a34ea434a348311ec79446de9c58bbfffc3333453",
+              "28": "11c3e476d6e935aaeab3ff611463928fc6cba69c0988288246efeb05700e8ae7"
+            }
+          },
+          "canonical/1": {
+            "checkpoint_sha256": "e34507341b69b96a793bd88de01184d509e6a543274e7c14ec92979ce29ed8ee",
+            "map_hashes": {
+              "12": "072df2ef6da63cc250490c62bfd4abcedefe00f66b5b3c597ff20b5983c8ad71",
+              "19": "543f92434cabc22903657e73c744180add00e2401847f6759f7ae1eca47bc53b",
+              "28": "9740a2a9ad25e6b194af7174ce0e2a35cf814da3b18de790f9825c8ed34e6f2d"
+            }
+          },
+          "canonical/2": {
+            "checkpoint_sha256": "45a8fccf4b9a7210f39c66cd79a2581275ce8b8b1c6463a6f973b546c512e2cf",
+            "map_hashes": {
+              "12": "aa326dba96188a6d9273983da65f7ce3647522ffa13cbedab71cb2dce067263b",
+              "19": "1ca1b1f89cb583374c52bd62785228477d3a8ba733088f420ee9a191d44ef9e9",
+              "28": "a61ca9c356bcadb8d6210acef7e378a4e739adfe543dbd9d8fef9809811d4fa5"
+            }
+          }
+        },
+        "manifest": "b82ddcb98ede35ca861d0aa75d6ffa793d882136b071fb7aea4ef2c7a46b995b"
+      }
+    }
+  },
+  "69": {
+    "registration": {
+      "camera_sha256": "f671638953608c6bd94b9111032406d389a3c7229bcb730bfa824a116a6fa967",
+      "mask_source": "https://huggingface.co/datasets/turandai/gaussian-surfels-dtu/resolve/70ec15cd824556d17493e1c18e7e6c8b79f3ad94/scan69",
+      "scan_reference_sha256": "3950917e13718172cab9a9d02a462c7b9901f51c87ada6ca88d0d96a651d0c66",
+      "views": {
+        "12": {
+          "center_difference_mm": 9.81224545972713e-06,
+          "mask_sha256": "55ef240b50daba48a4c789fa3692edc9f8bc32056fb851806dabb054233d4000",
+          "object_scan_rays": 28092,
+          "reprojection_roundtrip_max_px": 6.821210263296962e-13
+        },
+        "19": {
+          "center_difference_mm": 1.2238530940178547e-05,
+          "mask_sha256": "9a3c1b23dc4cf2ce5e8d9ae4e03555b76dfa3e8c05362cd610c31a776b232158",
+          "object_scan_rays": 22481,
+          "reprojection_roundtrip_max_px": 6.821210263296962e-13
+        },
+        "28": {
+          "center_difference_mm": 1.8718856731243077e-05,
+          "mask_sha256": "a64a49eb316f645b0663edb00c5ef26ce9b027a1824cb669be8cbb8d56a4e21b",
+          "object_scan_rays": 32517,
+          "reprojection_roundtrip_max_px": 6.821210263296962e-13
+        }
+      }
+    },
+    "runs": {
+      "canonical": {
+        "checkpoints_and_maps": {
+          "canonical/0": {
+            "checkpoint_sha256": "0e2edb27dba4aa54faf771784f50832ceb74e60335165a5c6dc2e3996d176eeb",
+            "map_hashes": {
+              "12": "56b593631589eb4de09232919b87e39ebdbb397e7384fdc025a6b8ab787eb604",
+              "19": "b36f59bbdec5b0366b323d8097701b76ceee6cebbf40ad3e193a8f8c68da46e7",
+              "28": "74f050ff52ff991e88c5ccef5bc8db6a50db8fc658c5561362c1e7cec90004a4"
+            }
+          },
+          "canonical/1": {
+            "checkpoint_sha256": "801504b9c124dbf73f432aa6de9923bc2306723bfa0da47014432aebda13747b",
+            "map_hashes": {
+              "12": "654c9fb6240749b6429c2ed0bd78d322ce5db52d24c8af622639475c46a2a4fe",
+              "19": "28f9eb908b96165f48f4a51724866c2dd2361b3134d680e7ecb212980f0ffe73",
+              "28": "d32b86e66efd00086d2d68fe67852179aeaf60941d9e861b1332147cfcbe470b"
+            }
+          },
+          "canonical/2": {
+            "checkpoint_sha256": "7ee0601a07e428290dc2e796192c6febe1ad8ae47adc3fbed55c4ddc990e9a55",
+            "map_hashes": {
+              "12": "0be29e054aaa250162183826411995643bd72449edc2b08173a0b58d1fded190",
+              "19": "c16abd66efabf0190e581572ab3789a1b35f2a4f0e4234b7a01706dac1ac33d6",
+              "28": "a5dc48982a23511bf6b8221a95fe663125687ed612515df9be6ca0aa1a2a0a88"
+            }
+          }
+        },
+        "manifest": "2a58bdbd19ad5526fc1662052acaf9879926a3f0e29cf1612a4599c281730349"
+      }
+    }
+  },
+  "97": {
+    "registration": {
+      "camera_sha256": "3370b30147395b6cfa1bb877ac6d6c39e62d4894b34fe3819636b72da5d444f2",
+      "mask_source": "https://huggingface.co/datasets/turandai/gaussian-surfels-dtu/resolve/70ec15cd824556d17493e1c18e7e6c8b79f3ad94/scan97",
+      "scan_reference_sha256": "db5f20ff8137aa445e20543287e2c80fce217dfda9afe0c2564d2b19b024fd6b",
+      "views": {
+        "12": {
+          "center_difference_mm": 9.81224545972713e-06,
+          "mask_sha256": "ca1ead12689c1052efa03021e9e1bc08537a2c08f1020921cbfdda68d1114827",
+          "object_scan_rays": 22294,
+          "reprojection_roundtrip_max_px": 9.094947017729282e-13
+        },
+        "19": {
+          "center_difference_mm": 1.2238530940178547e-05,
+          "mask_sha256": "4dce1d081b78736054369fd25ae72be5c47719d9a2f7d6897aea4c51bb8e6d7d",
+          "object_scan_rays": 20305,
+          "reprojection_roundtrip_max_px": 9.094947017729282e-13
+        },
+        "28": {
+          "center_difference_mm": 1.8718856731243077e-05,
+          "mask_sha256": "dd18933d8cd9453a2cab61e7286f3a3b90ae3efced26860316bb0038af1a985b",
+          "object_scan_rays": 24133,
+          "reprojection_roundtrip_max_px": 9.094947017729282e-13
+        }
+      }
+    },
+    "runs": {
+      "canonical": {
+        "checkpoints_and_maps": {
+          "canonical/0": {
+            "checkpoint_sha256": "8367fc76dfbdfd2f0e9e4e311434a61011022f5052772c12bd1ba74e9e2dca18",
+            "map_hashes": {
+              "12": "567edb311508c3bfc1e6c6986d40cddf2a5da25ff27e1d4e56d2d66944b4201f",
+              "19": "357b09d88b0bc2cb9be533228fd1e82a7cdb405e871ab8e51abe789dfdcb7f75",
+              "28": "85fc344528afc97c884ea1bb6f43491319800948a939206a1fecef1521f338cd"
+            }
+          },
+          "canonical/1": {
+            "checkpoint_sha256": "7952d06917df258fb1d5ed11a464ec05f563f3c4dea61a32d8713aa0a57042ab",
+            "map_hashes": {
+              "12": "6154367abada65d85e151b4b1a6bd574d3960d11f640bd259985cc802288ec2c",
+              "19": "dfcf88757a89fa7c64be495749856e590899d25702cdadd19ee91330c4466e4d",
+              "28": "98174d24a1d0d77db36d9ef9d0ee0baf5ead81f2b0ff3f5061124defbbd44b3f"
+            }
+          },
+          "canonical/2": {
+            "checkpoint_sha256": "d88475b96b76106f97e188c5184831d88ed48bb64fc58f3f16191f7d06246cba",
+            "map_hashes": {
+              "12": "b3cf857fe63499fba8b388b3e62b35117499b1ea7e4852edcb28c05a894e291b",
+              "19": "f7bf72cdf110897684265609a050d68d40833eb5f80bb3b52f0606d3527a1518",
+              "28": "4523524524617e33fc2125a0b20fb2b52850c6ed29ee471b62b7003f274a7fad"
+            }
+          }
+        },
+        "manifest": "a73794c1be22b234832fe7e35f9cfe528303e8d354d16a3a321ecfe364a81db0"
+      }
+    }
+  }
+}

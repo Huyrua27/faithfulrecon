@@ -1,0 +1,42 @@
+{
+  "seed": 131,
+  "train": [
+    2,
+    4,
+    13,
+    38
+  ],
+  "validation": 24,
+  "updates": 400,
+  "device": "cpu",
+  "threads": 2,
+  "torch": "2.8.0+cu129",
+  "runs": [
+    {
+      "arm": "guide_aligned",
+      "selected": 320,
+      "best_score": 0.0853662418667227,
+      "parameters": 11114,
+      "seconds": 22.079457000014372,
+      "sha256": "ec0c266682ecf0ba0c6e10a2a8b80067f951afe8fdc79743d87b6fe44d4ad1ad"
+    },
+    {
+      "arm": "guide_shuffled",
+      "selected": 320,
+      "best_score": 0.08540139347314835,
+      "parameters": 11114,
+      "seconds": 19.077597700001206,
+      "sha256": "938a4924fdaac2a821d84518de984da00f5eeae61cb781186efabe323c01915f"
+    }
+  ],
+  "base_sha256": "4e590d44abfa6dd1dc348a6ef62da3afe1822c52240b6c81f0d2ed033ac0a700",
+  "protocol_sha256": "42ee33cbc2174b4715843202b2f6b180f7671396d147c00c06836ac1150ca50c",
+  "primary_training_manifest_sha256": "f2e0155ae2e163571146af8658d756538e7cedfd843dbc0fb16803fa9079540c",
+  "sources": {
+    "tone_guides.py": "313ee74b2a8d25620cb3d0a5d72ba8a59bbf6eff32bf8c573ad812ba1e1eadf0",
+    "tone_residual.py": "9be54a1e97104ac1f2fbc4f5830d28e3896bb67b6dda25cbcf4d856b40f3de13",
+    "selective_model.py": "8bedf4d95178626640dfe45422b820835cd1baa69a162102ab09b5f428e21142",
+    "selective_data.py": "9f77501dceead2d511f5fac298e571ad96e1547f3fb0656c4188aedd5d686bd9",
+    "field_predictor.py": "e72f99eae0e58c35dd892ffe000fd7759d81947043ae3712f7359018ab3661ec"
+  }
+}

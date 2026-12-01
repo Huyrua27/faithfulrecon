@@ -1,0 +1,104 @@
+{
+  "cohorts": {
+    "original": {
+      "full scan": {
+        "depth_gain_mm": -4.680125065431039,
+        "common_depth_gain_mm": -4.748884170941453,
+        "opacity20_delta": 0.06030095894767393,
+        "coverage_delta_pp": -0.15538504615712492,
+        "chroma_mae_mm": 42.133222997871705,
+        "capped_mae_mm": 46.81334806330275,
+        "positive_scenes": 3,
+        "non_tied_scenes": 6,
+        "one_sided_p": 0.65625
+      },
+      "object": {
+        "depth_gain_mm": -3.328787675645637,
+        "common_depth_gain_mm": -3.3539051357176217,
+        "opacity20_delta": 0.060478885049382834,
+        "coverage_delta_pp": -0.021155805380875428,
+        "chroma_mae_mm": 27.39932384051562,
+        "capped_mae_mm": 30.72811151616126,
+        "positive_scenes": 3,
+        "non_tied_scenes": 6,
+        "one_sided_p": 0.65625
+      }
+    },
+    "fresh": {
+      "full scan": {
+        "depth_gain_mm": 9.594598747369874,
+        "common_depth_gain_mm": 9.596363392644333,
+        "opacity20_delta": 0.027927605223814173,
+        "coverage_delta_pp": -0.044850766579504174,
+        "chroma_mae_mm": 49.28589835966667,
+        "capped_mae_mm": 39.691299612296795,
+        "positive_scenes": 5,
+        "non_tied_scenes": 6,
+        "one_sided_p": 0.109375
+      },
+      "object": {
+        "depth_gain_mm": 10.08876532952224,
+        "common_depth_gain_mm": 10.110322234157577,
+        "opacity20_delta": 0.009481754083742971,
+        "coverage_delta_pp": 0.028362085243135687,
+        "chroma_mae_mm": 34.731409206209285,
+        "capped_mae_mm": 24.642643876687046,
+        "positive_scenes": 5,
+        "non_tied_scenes": 6,
+        "one_sided_p": 0.109375
+      }
+    },
+    "combined": {
+      "full scan": {
+        "depth_gain_mm": 2.4572368409694167,
+        "common_depth_gain_mm": 2.4237396108514404,
+        "opacity20_delta": 0.04411428208574405,
+        "coverage_delta_pp": -0.10011790636831452,
+        "chroma_mae_mm": 45.709560678769186,
+        "capped_mae_mm": 43.25232383779977,
+        "positive_scenes": 4,
+        "non_tied_scenes": 6,
+        "one_sided_p": 0.34375
+      },
+      "object": {
+        "depth_gain_mm": 3.379988826938302,
+        "common_depth_gain_mm": 3.3782085492199765,
+        "opacity20_delta": 0.0349803195665629,
+        "coverage_delta_pp": 0.0036031399311301274,
+        "chroma_mae_mm": 31.065366523362453,
+        "capped_mae_mm": 27.685377696424155,
+        "positive_scenes": 4,
+        "non_tied_scenes": 6,
+        "one_sided_p": 0.34375
+      }
+    }
+  },
+  "joint_passes": {
+    "original": [],
+    "fresh": [
+      118
+    ],
+    "both_triplets": []
+  },
+  "camera_rows": 432,
+  "scene_support_cohort_rows": 36,
+  "independently_recomputed_triplet_gates": 24,
+  "max_camera_metric_discrepancy": {
+    "mae_mm": 4.263256414560601e-14,
+    "opacity20": 0.0,
+    "coverage": 0.0
+  },
+  "sign_tests_verified": 6,
+  "max_scene_contrast_discrepancy": {
+    "depth_gain_mm": 2.1316282072803006e-14,
+    "common_depth_gain_mm": 6.217248937900877e-15,
+    "opacity20_delta": 5.551115123125783e-17,
+    "coverage_delta_pp": 1.1102230246251565e-16
+  },
+  "sha256": {
+    "by_camera.csv": "3b1327039f8d129440d9d56f53d88cb7cae6268f5306c88bf86cb7007b140c88",
+    "contrasts.csv": "d9c02daf984372dcb75502db87ea077d078517750a62cb786d0c0bfbeffb589c",
+    "sign_tests.csv": "04b1007a6e3be85567a5df09c2447bf07b2e2dfccb89dc62ebcf8e0eef17a7a8"
+  },
+  "checker_sha256": "40ab4c21d0fc7153f18a6d98546b5aeedf88f415df25523efbf6efaab60d70f8"
+}

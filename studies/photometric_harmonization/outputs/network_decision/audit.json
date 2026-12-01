@@ -1,0 +1,60 @@
+{
+  "primary_reconstructions": 90,
+  "primary_checkpoints": 114,
+  "primary_heldout_maps": 342,
+  "technical_reconstructions": 2,
+  "fixed_masks_verified": true,
+  "camera_and_init_hashes_match_across_families": true,
+  "all_checkpoint_and_input_hashes_verified": true,
+  "technical_trace": {
+    "camera_sequence_equal": true,
+    "initial_xyz_equal": true,
+    "initial_dc_and_opacity_equal": true,
+    "sampled_cuda_rng_equal": true,
+    "first_observed_xyz_difference": 2
+  },
+  "technical_metrics": [
+    {
+      "repeat": "a",
+      "step": 1500,
+      "gaussians": 22724,
+      "depth_mae_mm": 15.57626612057176,
+      "opacity20": 0.09230279362323296
+    },
+    {
+      "repeat": "a",
+      "step": 3000,
+      "gaussians": 22724,
+      "depth_mae_mm": 13.157517414554611,
+      "opacity20": 0.09326072570522491
+    },
+    {
+      "repeat": "a",
+      "step": 6000,
+      "gaussians": 22724,
+      "depth_mae_mm": 11.391141890340842,
+      "opacity20": 0.09590677986472639
+    },
+    {
+      "repeat": "b",
+      "step": 1500,
+      "gaussians": 22893,
+      "depth_mae_mm": 11.230034769960177,
+      "opacity20": 0.08039250902999381
+    },
+    {
+      "repeat": "b",
+      "step": 3000,
+      "gaussians": 22893,
+      "depth_mae_mm": 10.268805626234778,
+      "opacity20": 0.08912272866516179
+    },
+    {
+      "repeat": "b",
+      "step": 6000,
+      "gaussians": 22893,
+      "depth_mae_mm": 10.914569616358941,
+      "opacity20": 0.09450635748586973
+    }
+  ]
+}

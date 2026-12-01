@@ -1,0 +1,28 @@
+# Which teammate results can we reuse?
+
+The strongest external comparison is the v3 study of appearance correction inside reconstruction. It supplies paired clean and perturbed runs, camera splits, settings and scan-derived scores. The eight v5 checkpoints on scans 63 and 83 also support a fresh, physically registered depth evaluation. The teammate's experiments cover synthetic camera and spatial perturbations. Our primary intervention switches among independently captured DTU lights.
+
+| Drive collection | What it contributes | How it enters this study |
+|---|---|---|
+| photometric | Early vanilla runs on scans 24, 63 and 83 | Context for the choice of objects and model generations |
+| rq1b | Threshold, view-count, pixel-noise and per-image affine controls | Mechanism and view-sparsity comparisons under that protocol |
+| final | Strict scan-point filter and fixed pool of 16 test cameras, including reused runs | Evaluation sensitivity and initialization controls |
+| v2 | Standard gsplat and appearance-compensation experiments | Reference family reused in v3 |
+| v3 | Matched eight-view clean/strong series across 15 scans and three seeds, including affine and GC-ILA | Broadest external comparison with scan-derived geometry |
+| v5 | Vanilla series across 15 scans and two seeds. Learned detector and intervention results have narrower coverage | Registered checkpoint comparison and limits of the detector claim |
+
+The root lists 628 run folders. The six notebooks and their result tables reuse earlier runs. The 336 strict-final, 795 v3 and 290 v5 table rows describe overlapping evaluations. Summing those counts would overstate independent evidence. The file inventory records Drive links, sizes and SHA-256 digests. [Source inventory](drive_sources.json)
+
+## Result that transfers across experimental questions
+
+In v3, the median across scenes of the strong-minus-clean change in off-surface blending weight was +0.0964 for vanilla reconstruction, +0.0312 for an affine appearance model and −0.00036 for GC-ILA. We paired each perturbation with its own clean run at the same scan and seed, averaged over seeds, then took the median over scenes. GC-ILA reduced the strong-minus-clean Chamfer change relative to vanilla on all 15 objects. Its clean PSNR had a median paired penalty of 0.69 dB. The perturbation combined synthetic exposure, white balance and gamma. GC-ILA fits a color alignment during reconstruction. These results motivate a reconstruction-stage comparator for our physical-lighting question. Original v3 table (team archive) · [Recomputed scene effects](teammate_scene_effects.csv)
+
+In v5, vanilla reconstruction under P-C, the localized synthetic blob perturbation, increased median off-surface blending weight by 0.0271 across 15 scenes. The P-A global perturbation increased it by 0.0716. For the GC-ILA, CAGS, combined and oracle intervention rows in the final table, only two scenes and one seed per condition are present. The detector predicts a per-Gaussian quantity and CAGS changes reconstruction training. Neither supplies pretrained weights for the proposed input-image correction method. Original v5 table (team archive) · [Matched comparisons](teammate_medians.csv)
+
+## Direct checkpoint comparison
+
+We loaded eight saved 10,000-step v5 vanilla checkpoints, covering clean and P-C input at seeds 0 and 1 on both scenes. We converted their Gaussian positions and scales from normalized coordinates into physical meters, verified the calibrated camera centers, and evaluated the same three held-out camera IDs used by the local experiments. For each camera we used the intersection of the fixed scan-depth support with the teammate's object mask. On this restricted support, the synthetic corruption increased depth MAE from 7.86 to 11.28 mm on scan 63 and from 7.51 to 9.72 mm on scan 83. Both comparisons use camera means weighted equally and then the mean of the two paired seeds. The restriction yields 45,163 object-supported rays on scan 63 and 34,962 on scan 83, summed over the three cameras and counted once per scene. [Re-scored checkpoints](common_object_rays.csv) · [Registration and checkpoint hashes](camera_registration.json)
+
+The archive's Wfloat_01 measures the fraction of held-out blending weight attributed to centers farther than 0.1 normalized units from the reference surface. Our primary premature-opacity metric measures accumulated contribution in front of a measured surface at a 20 mm tolerance. Contributions behind a surface and the normalization scale affect the two measures differently. The common-ray re-score resolves the units and evaluation support for depth and foreground opacity. Remaining protocol differences include eight versus twelve training views, the training masks, input generation, optimizer schedule, two versus three seeds, and gsplat versus the local Graphdeco renderer. Within-family paired effects support causal interpretation within the corresponding experiment. Absolute scores across families remain descriptive.
+
+The strict evaluation also has a twelve-training-view comparison on exactly scans 63 and 83. Restricting the plain random-initialized model to seeds 0, 1 and 2 and the fixed 16-camera test pool, strong synthetic ISP perturbation raised mean Wfloat_01 by 0.1356 and 0.1715 respectively. Mean held-out PSNR fell by 5.77 and 2.86 dB. This is the closest match by scene and camera count. It uses the earlier reconstruction configuration and its own camera split. The per-seed table also covers four, six, eight and sixteen training views using the same three seeds. [Matched view-count results](teammate_view_counts.csv)

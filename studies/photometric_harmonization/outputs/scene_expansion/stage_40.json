@@ -1,0 +1,109 @@
+{
+  "comparison_scene_ids": [
+    40
+  ],
+  "final_scene_files_fetched": 0,
+  "geometry_only_heldout_camera_ids": [
+    12,
+    19,
+    28
+  ],
+  "mask_shape": [
+    341,
+    488,
+    416
+  ],
+  "official_archives": {
+    "Points.zip": "https://roboimagedata2.compute.dtu.dk/data/MVS/Points.zip",
+    "Rectified.zip": "https://roboimagedata2.compute.dtu.dk/data/MVS/Rectified.zip",
+    "SampleSet.zip": "https://roboimagedata2.compute.dtu.dk/data/MVS/SampleSet.zip"
+  },
+  "png_count": 39,
+  "prior_development_scene_ids": [
+    1,
+    6
+  ],
+  "reserved_final_scene_ids": [
+    15
+  ],
+  "sha256": {
+    "Calibration/cal18/pos_007.txt": "eba9bcfb252b997348c9cae16a39dad829a29969bc939e681b55cfc0a36dbe46",
+    "Calibration/cal18/pos_008.txt": "a04b1d0ea0d80980585b562dad17c283cc6e9564996b9fca352bbe6cdf9e3893",
+    "Calibration/cal18/pos_010.txt": "ecc3a331d36a3bc4d8b1c739fb24184a590f017498d2268ab0d52e42a56f6a23",
+    "Calibration/cal18/pos_012.txt": "67858dd75353b8ddaa837d11cfb193d14afb68af7f184274bd55fe3ea5631591",
+    "Calibration/cal18/pos_013.txt": "8f8975bb6e790a4b81a2d9adc62b9c2c074228558e7baae2b3fb4948ff7eb93b",
+    "Calibration/cal18/pos_015.txt": "267e5f2517fefc205492668df0d7585d9d1d3ceafa68f75712988a40a6479148",
+    "Calibration/cal18/pos_018.txt": "f8add6c54af0fc99d08e6c3f234767ae1eaa06f936a9bdb5d40838dd1cc60cfa",
+    "Calibration/cal18/pos_019.txt": "570333481a91c7776e8da0e3e2228c542a512eb1ee202d5d931aa93d368fd966",
+    "Calibration/cal18/pos_022.txt": "0472bff960feb6e256949e9376de19875b6f1311d4ece06d0eb97f292513e5c6",
+    "Calibration/cal18/pos_023.txt": "7b6e4f73b727ef3c83947f09f2a9d74d6eb0d7071ec375eeb380e2eb39882014",
+    "Calibration/cal18/pos_026.txt": "cffb3b8bdda10f8509d457ae23e2841a81d93ba75d878552e8aeb37feea21d10",
+    "Calibration/cal18/pos_027.txt": "52a871abf5aaf2956603339d87b6baeb6576eaf14ee910582a699e09e5069660",
+    "Calibration/cal18/pos_028.txt": "e0b30d843e30842e7525adbef54fdecc916b68ba7b07997b1cd480bc1583eae1",
+    "Calibration/cal18/pos_032.txt": "65f67822f110120233daa92539efe761b3c3e9ac11020dc03aac527a3a2563f6",
+    "Calibration/cal18/pos_034.txt": "0691a51e3064fc67fe03bbfce187dca504bb868fd3916086fd02a62fbc31dfd3",
+    "ObsMask/ObsMask40_10.mat": "8925018daf8a80c3a81d447894198fca6c0857f978710af1440e9f8aee3a8489",
+    "Points/stl/stl040_total.ply": "6f63a55237acbb2e6edcc490628f53f17a43b5298039d6da86024ba3dbc8dc14",
+    "Rectified/scan40/rect_007_0_r5000.png": "e77b1d977d865f4b276fc567212f8cea6c78b46dba367ff797c741d921fecc00",
+    "Rectified/scan40/rect_007_3_r5000.png": "876815b0761850780439a7e374c748a9bc5f37affd0a4f32f0e5bb05ed567028",
+    "Rectified/scan40/rect_007_6_r5000.png": "86860ab3553772f3dff230e6a0a12c1aa3afae85f494a7289be96068bc692ffe",
+    "Rectified/scan40/rect_008_0_r5000.png": "5c10e4404dc136e78c0b011c6ac4357ce740886a2a8b13d37e50d9ac2577a92a",
+    "Rectified/scan40/rect_008_3_r5000.png": "598c3f561345b4a177c95538d49dfa0de553192e7a047764f74bdeb8781345d7",
+    "Rectified/scan40/rect_008_6_r5000.png": "d9b08aaec676fa40414c9c46ae75c0ad91b817bbfe2e62ada8cac084840054ef",
+    "Rectified/scan40/rect_010_0_r5000.png": "858a396da057556de0fcf8257d6e5b7346c849108b5ab81325f96f09dd320bbe",
+    "Rectified/scan40/rect_010_3_r5000.png": "169768465f49c87cc08d4831fee32ff032055f104bb6eab27dc39397dfdb2b48",
+    "Rectified/scan40/rect_010_6_r5000.png": "b0da8e65533eef114a8da8ebc7f178eaeaab33ab233fe793412a3223defd8b3a",
+    "Rectified/scan40/rect_012_3_r5000.png": "302e83800036b0da5e4adf1d175fb9941892647704655eb354d5143c3efff44d",
+    "Rectified/scan40/rect_013_0_r5000.png": "06989bba2030efc99e1ce9822cdac1c4e4705e148465e300a9ce5a1720f0e380",
+    "Rectified/scan40/rect_013_3_r5000.png": "94b06fb6fdb1fee21082e9fdc518865a72f0b2da8a04402912b5750b403e3cdb",
+    "Rectified/scan40/rect_013_6_r5000.png": "1ef1e1a0df0259761b78ef1b85c5dd02ae09f3118544fbe029230e2f6593c157",
+    "Rectified/scan40/rect_015_0_r5000.png": "5207ae86732f01e2761286e32d61d396bcc0accaa315ea80690a5078ba69ee74",
+    "Rectified/scan40/rect_015_3_r5000.png": "f2e6c527b6009abc0d707f3444d07e08524ba8d23e9ce0be323b030f5a7b51f5",
+    "Rectified/scan40/rect_015_6_r5000.png": "a1405ff386df9b085e3948d6b273f0adaf56b874ce6eb2f4cce8c8deaa729c08",
+    "Rectified/scan40/rect_018_0_r5000.png": "30a750e0fbdb4c453a665618c2a3ace16f41e992ca5466ff55a3d1d484330f4d",
+    "Rectified/scan40/rect_018_3_r5000.png": "bb82644fe2b918811cb1998af4f1d220b12c66395f826d0b3f82424b1c7bf036",
+    "Rectified/scan40/rect_018_6_r5000.png": "309e5d5fa26637009fe8729a247315c0be9c4ba973e1ad1dd3900860dff3e760",
+    "Rectified/scan40/rect_019_3_r5000.png": "302bb1029675330219948b2d2ce9773e2ef460e037c7bdd2a77d53f0ff7b08af",
+    "Rectified/scan40/rect_022_0_r5000.png": "2eee08381ff7506613d4d7d07e24724d818918c582736a75aac05bfd420a903f",
+    "Rectified/scan40/rect_022_3_r5000.png": "1e8d74faf9261f5fb27c5a64dc50ef4b3268d69778ebe51a76c2625d60333795",
+    "Rectified/scan40/rect_022_6_r5000.png": "7456ecc42e38aad7c251fe2ab7afdd8c040b9e8a0779368b08e76e59b80131da",
+    "Rectified/scan40/rect_023_0_r5000.png": "adb68edc1868ae7537ab618ec34cd4f754637fc2cf92b4cd8917934364457f93",
+    "Rectified/scan40/rect_023_3_r5000.png": "187a757ae431742390f54e39b99ac78060ec67a5b0ccc7d4e36f3bf0b2e55ae9",
+    "Rectified/scan40/rect_023_6_r5000.png": "6c095a3195476d9639a567db54d3e13e95d0eb67527a9da2c56f89e12f4aaf25",
+    "Rectified/scan40/rect_026_0_r5000.png": "ac308220066eb7b95ccc880ada7e6664d9488abecda102972d82cc86e229fae1",
+    "Rectified/scan40/rect_026_3_r5000.png": "26809ec775e93e3268d7b210fe63d921adbbc36f9d77f8c39604b6b6e03f82a0",
+    "Rectified/scan40/rect_026_6_r5000.png": "237c27d44a4f10373de8d015c472b5637fe9d7e923cd77ee86063d246eeca6e2",
+    "Rectified/scan40/rect_027_0_r5000.png": "896a85ed2a10c03455317f787c8ca11c10133119ecb3c20fa2cb93778306020f",
+    "Rectified/scan40/rect_027_3_r5000.png": "56f9518b0d9aa5c023791df1b665f7e1b6d6a0c7b4423dde571e1a3cb6efb5fe",
+    "Rectified/scan40/rect_027_6_r5000.png": "fd489782367d1c70b3bdfd919b3488bf5775cfc477b6239f6566167d3db4dba9",
+    "Rectified/scan40/rect_028_3_r5000.png": "205e7328e58fcbfd755a63af3342026224ae4edeb6ebc437609fbff922a3431c",
+    "Rectified/scan40/rect_032_0_r5000.png": "bd31614777a46bd3e1761ebaac7ef72c6880b6964a62970eea70689c22ae9b2b",
+    "Rectified/scan40/rect_032_3_r5000.png": "5a994af1bbacd30f9872cd1cd3bc8ff44a8e187aa288e032c2d0daf9e6740b4f",
+    "Rectified/scan40/rect_032_6_r5000.png": "87e6b676d87bbd56ff363523bfa48334c2a0313c4c55016f731f8909022f47b2",
+    "Rectified/scan40/rect_034_0_r5000.png": "2ff14db06effbee46f37635c5f601fda6311be8b3b3f3b5d10ba3eef9a28c36e",
+    "Rectified/scan40/rect_034_3_r5000.png": "d7efcac79fd1447caa09af0a66fcf8a4c2f32ee456e38b8349cd9b67c5c6ff22",
+    "Rectified/scan40/rect_034_6_r5000.png": "cbf47ffd0cd3480e15ca2748f20ca3ff7d624e4fd1470f55cc7ddc015d3d7608"
+  },
+  "source_sha256": "2f8cc69860507ce0f5fdc7692101d6c40b722a0ac748e743778c435b05d4b175",
+  "training_camera_ids": [
+    7,
+    8,
+    10,
+    13,
+    15,
+    18,
+    22,
+    23,
+    26,
+    27,
+    32,
+    34
+  ],
+  "training_image_light_ids": [
+    0,
+    3,
+    6
+  ],
+  "training_scene_ids": [],
+  "validation_scan_points": 4371809
+}
