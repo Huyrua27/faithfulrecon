@@ -1,0 +1,157 @@
+\chapter{Cơ sở lý thuyết và các công trình liên quan}
+\label{ch:related}
+
+\section{3D Gaussian Splatting}
+\subsection{Biểu diễn và kết xuất}
+3DGS~\cite{kerbl3dgs} biểu diễn cảnh bằng tập $N$ Gaussian ba chiều. Gaussian thứ $i$ có các tham số sau:
+\begin{itemize}
+  \item tâm $\mu_i\in\mathbb R^3$;
+  \item hiệp phương sai $\Sigma_i=R_iS_iS_i^\top R_i^\top$ (quay $R_i$, tỉ lệ $S_i$);
+  \item độ mờ (opacity) $o_i$;
+  \item màu $c_i(\mathbf d)$ phụ thuộc hướng nhìn, biểu diễn bằng hệ số điều hoà cầu (SH) bậc 3.
+\end{itemize}
+Màu tại pixel $\mathbf p$ được tính bằng phép trộn alpha các Gaussian theo thứ tự độ sâu:
+\begin{equation}
+\begin{aligned}
+\hat C(\mathbf p)&=\sum_{i} c_i\,w_i(\mathbf p),\qquad
+w_i(\mathbf p)=\alpha_i(\mathbf p)\prod_{j<i}\bigl(1-\alpha_j(\mathbf p)\bigr),\\
+\alpha_i(\mathbf p)&=o_i\exp\!\bigl(-\tfrac12(\mathbf p-\mu'_i)^\top\Sigma_i'^{-1}(\mathbf p-\mu'_i)\bigr),
+\end{aligned}
+\label{eq:blend}
+\end{equation}
+trong đó $\mu'_i,\Sigma'_i$ là tâm và hiệp phương sai sau phép chiếu. Trọng số trộn $w_i(\mathbf p)$ cho biết Gaussian $i$ đóng góp bao nhiêu vào pixel $\mathbf p$. Toàn bộ các chỉ số floater của đồ án được xây dựng trên đại lượng này.
+
+\subsection{Tối ưu}
+Tham số $\Theta$ được tối ưu bằng Adam~\cite{adam} theo hàm mất mát trắc quang trên $n$ ảnh huấn luyện:
+\begin{equation}
+\mathcal L(\Theta)=\sum_{k=1}^{n}(1-\lambda)\,\lVert\hat I_k(\Theta)-I'_k\rVert_1+\lambda\,\mathcal L_{\text{D-SSIM}}\bigl(\hat I_k(\Theta),I'_k\bigr),\qquad\lambda=0.2.
+\label{eq:loss}
+\end{equation}
+Bên cạnh gradient, 3DGS có cơ chế \emph{điều khiển mật độ thích nghi}:
+\begin{itemize}
+  \item nhân bản (clone) hoặc tách (split) Gaussian có gradient vị trí lớn;
+  \item loại Gaussian có độ mờ thấp;
+  \item định kỳ đặt lại độ mờ.
+\end{itemize}
+Cơ chế này rời rạc và không khả vi, nên nghiệm cuối phụ thuộc mạnh vào khởi tạo và lịch mật độ hoá. Hàm~\eqref{eq:loss} chỉ ràng buộc ảnh kết xuất khớp ảnh huấn luyện. Nó không ràng buộc trực tiếp hình học: mọi cấu hình Gaussian tạo ra cùng các ảnh huấn luyện đều tốt như nhau với~\eqref{eq:loss}.
+
+\subsection{Hai giả định nền tảng}
+\begin{enumerate}[label=\textbf{A\arabic*.}]
+  \item \textbf{Độ phủ đa góc nhìn đầy đủ.} Mỗi vùng bề mặt được quan sát từ đủ góc nhìn với baseline phù hợp, để loại các cấu hình hình học sai.
+  \item \textbf{Nhất quán trắc quang.} Sai khác màu giữa các ảnh chỉ đến từ hiệu ứng phụ thuộc hướng nhìn mà SH biểu diễn được; không có biến đổi riêng của từng ảnh như phơi sáng, cân bằng trắng hay ánh xạ tông màu.
+\end{enumerate}
+Đồ án xét trường hợp A2 bị vi phạm, trong điều kiện A1 vốn đã yếu (8 ảnh).
+
+\section{Floater và cách đánh giá}
+Floater là các Gaussian nằm trong không gian trống, không thuộc bề mặt thật của vật thể. Các công trình dùng nhiều tên gọi khác nhau:
+\begin{itemize}
+  \item ``floater'' hoặc ``background collapse''~\cite{fnm,sparsegs};
+  \item ``bright/dark blobs''~\cite{vastgaussian};
+  \item ``black or white splats''~\cite{gaussiandk}.
+\end{itemize}
+Phần lớn công trình chỉ minh hoạ floater định tính và đánh giá bằng PSNR, SSIM, LPIPS. Floater là sai số hình học, nên chỉ số ảnh chỉ phản ánh nó gián tiếp. Một phương pháp có thể tăng PSNR mà không giảm floater, và ngược lại (Mục~\ref{sec:cause-evidence}). Vì vậy đồ án đo floater trực tiếp bằng khoảng cách tới bề mặt tham chiếu (Mục~\ref{sec:metric}).
+
+\section{Các công trình liên quan}
+Bảng~\ref{tab:rwmap} phân loại các công trình thành ba nhóm theo giả định bị vi phạm.
+
+\begin{table}[H]
+\centering\small
+\caption{Phân loại các công trình liên quan.}
+\label{tab:rwmap}
+\begin{tabularx}{\textwidth}{@{}p{3.2cm} Y Y@{}}
+\toprule
+Nhóm & Công trình & Hướng tiếp cận \\
+\midrule
+A. Ít góc nhìn (vi phạm A1) & Floaters No More~\cite{fnm}, SparseGS~\cite{sparsegs}, FSGS~\cite{fsgs}, DNGaussian~\cite{dngaussian}, CoR-GS~\cite{corgs}, AD-GS~\cite{adgs}, ICO-GS~\cite{icogs} & Tiên nghiệm độ sâu, góc nhìn giả lập, đồng chính quy hoá, kiểm soát mật độ hoá, cắt tỉa \\
+B. Mô hình hoá ngoại hình (vi phạm A2) & NeRF-W~\cite{nerfw}, VastGaussian~\cite{vastgaussian}, Bilateral Guided RF~\cite{bilarf}, WildGaussians~\cite{wildgaussians}, Luminance-GS~\cite{luminancegs} & Tham số ngoại hình theo ảnh: embedding, affine, lưới bilateral, đường cong tông màu \\
+C. Floater và sai lệch trắc quang & Gaussian-DK~\cite{gaussiandk}, SparseGS-W~\cite{sparsegsw}, MS-GS~\cite{msgs} & Xét đồng thời sai lệch giữa các ảnh và floater hoặc ít ảnh \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Nhóm A: tái tạo từ ít góc nhìn}
+Với ít ảnh, bài toán tái tạo có nhiều nghiệm: mô hình có thể khớp hoàn hảo các ảnh huấn luyện bằng hình học sai.
+\begin{itemize}
+  \item \textbf{Ràng buộc hình học.} SparseGS~\cite{sparsegs}, FSGS~\cite{fsgs} và DNGaussian~\cite{dngaussian} thêm tiên nghiệm độ sâu đơn ảnh và giám sát trên góc nhìn giả lập. SparseGS còn cắt tỉa floater dựa trên sai khác giữa độ sâu mode và độ sâu trộn alpha.
+  \item \textbf{Mật độ hoá.} AD-GS~\cite{adgs} chỉ ra rằng mật độ hoá không kiểm soát sinh Gaussian sai vị trí. Hàm mất mát trắc quang sau đó \emph{chỉnh màu của floater để khớp ảnh} thay vì loại bỏ chúng.
+  \item \textbf{Ngoại hình bù trừ hình học.} ICO-GS~\cite{icogs} nhận định rằng giám sát trắc quang độc lập theo ảnh cho phép ngoại hình quá khớp từng góc nhìn bằng cách bù trừ sai số hình học.
+  \item \textbf{Bất đồng giữa hai mô hình.} CoR-GS~\cite{corgs} dùng độ bất đồng giữa hai mô hình huấn luyện độc lập làm tín hiệu nhận diện Gaussian sai (Hình~\ref{fig:corgs}).
+\end{itemize}
+Các công trình nhóm A đều giả định A2. Không công trình nào đưa sai lệch trắc quang vào làm biến thực nghiệm.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.72\textwidth]{figures/c_corgs.png}
+\caption{Trích từ CoR-GS~\cite{corgs}, Hình~1: Gaussian có hành vi khác nhau giữa hai mô hình huấn luyện độc lập thường không khớp hình dạng thật.}
+\label{fig:corgs}
+\end{figure}
+\figread Hai mô hình được huấn luyện từ cùng tập ảnh nhưng khác tính ngẫu nhiên. Vùng hai mô hình khác nhau (về vị trí điểm và ảnh kết xuất) trùng với vùng tái tạo sai. Ý tưởng ``dùng thống kê của chính quá trình huấn luyện để nhận diện Gaussian sai'' được đồ án kế thừa ở detector của CAGS (Chương~\ref{ch:method}). Điểm khác là đồ án dùng cách các góc nhìn hỗ trợ một Gaussian, thay vì huấn luyện hai mô hình.
+
+\subsection{Nhóm B: mô hình hoá ngoại hình theo ảnh}
+Hướng phổ biến để xử lý vi phạm A2 là gán cho mỗi ảnh một tập tham số ngoại hình, áp lên ảnh kết xuất trước khi tính mất mát:
+\begin{itemize}
+  \item NeRF-W~\cite{nerfw}: embedding ngoại hình theo ảnh;
+  \item VastGaussian~\cite{vastgaussian}: một CNN sinh bản đồ biến đổi từ ảnh kết xuất và embedding;
+  \item Bilateral Guided RF~\cite{bilarf}: lưới bilateral 3D mô phỏng ISP;
+  \item WildGaussians~\cite{wildgaussians}: biến đổi affine màu sinh từ embedding;
+  \item Luminance-GS~\cite{luminancegs}: ma trận màu và đường cong tông màu theo góc nhìn.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.56\textwidth]{figures/c_vast.png}
+\caption{Trích từ VastGaussian~\cite{vastgaussian}, Hình~2: vùng Gaussian sáng/tối hình thành gần camera để khớp các ảnh có độ phơi sáng khác nhau, trở thành floater ở góc nhìn mới; mô hình hoá ngoại hình tách rời làm giảm floater.}
+\label{fig:vast}
+\end{figure}
+\figread Hình~\ref{fig:vast} là bằng chứng định tính trực tiếp nhất cho hiện tượng mà đồ án nghiên cứu:
+\begin{itemize}
+  \item khi ảnh huấn luyện có độ phơi sáng khác nhau, mô hình tạo các khối Gaussian sáng hoặc tối gần camera để giải thích phần chênh lệch;
+  \item ở góc nhìn khác, các khối này hiện ra thành floater.
+\end{itemize}
+Tuy nhiên, các công trình nhóm B dùng nhiều ảnh (hàng trăm), đánh giá bằng chỉ số ảnh và không đo floater. Ngoài ra, MS-GS~\cite{msgs} nhận xét rằng nhánh affine học được của WildGaussians hấp thụ sai số trắc quang khi ít ảnh. Kết quả của đồ án (Mục~\ref{sec:cause-evidence}) cũng cho thấy affine học bằng gradient chỉ loại được khoảng 40\% mức tăng floater.
+
+\subsection{Nhóm C: liên quan trực tiếp tới floater và sai lệch trắc quang}
+Gaussian in the Dark (Gaussian-DK)~\cite{gaussiandk} là công trình gần nhất với đồ án:
+\begin{itemize}
+  \item với ảnh chụp tối có phơi sáng tự động, tác giả mô hình hoá phản hồi camera theo từng ảnh;
+  \item tác giả \emph{giả định} rằng các floater còn lại là Gaussian bù trừ sai khác độ sáng giữa các góc nhìn, và đặt gần camera để ít ảnh hưởng tới góc nhìn khác (Hình~\ref{fig:gdk});
+  \item để giảm các floater này, tác giả co giãn gradient theo độ sâu.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.6\textwidth]{figures/c_gdk.png}
+\caption{Trích từ Gaussian-DK~\cite{gaussiandk}, Hình~4: với ảnh chụp tối có độ sáng không nhất quán, 3DGS sinh nhiều floater; các phương pháp mô hình hoá ngoại hình như NeRF-W, HDR-NeRF cũng thất bại.}
+\label{fig:gdk}
+\end{figure}
+\figread Với dữ liệu thực có độ sáng không nhất quán, 3DGS gốc sinh nhiều vệt mờ phía trước vật thể, còn mô hình của tác giả cho ảnh sạch hơn.
+\begin{itemize}
+  \item Hình này minh hoạ định tính, không có chỉ số hình học.
+  \item Cơ chế ``Gaussian bù trừ độ sáng'' được nêu dưới dạng giả định, chưa có thí nghiệm cô lập nguyên nhân.
+\end{itemize}
+SparseGS-W~\cite{sparsegsw} và MS-GS~\cite{msgs} xét đồng thời ít ảnh và nhiều điều kiện ngoại hình, dựa trên tiên nghiệm sinh ảnh hoặc độ sâu, cũng chỉ đánh giá bằng chỉ số ảnh.
+
+\section{Khoảng trống nghiên cứu}
+\begin{table}[H]
+\centering\small
+\caption{So sánh các nhóm công trình với hướng tiếp cận của đồ án.}
+\label{tab:gap}
+\begin{tabularx}{\textwidth}{@{}Y c c c c@{}}
+\toprule
+Công trình & Ít ảnh & Sai lệch trắc quang & Đánh giá hình học & Can thiệp có đối chứng \\
+\midrule
+Nhóm A & Có & Không & Một phần & Không \\
+Nhóm B & Không & Có & Không & Không \\
+Gaussian-DK & Không & Có & Không & Không \\
+SparseGS-W, MS-GS & Có & Có & Không & Không \\
+\midrule
+\textbf{Đồ án} & \textbf{Có (8 ảnh)} & \textbf{Có (tổng hợp)} & \textbf{Có (bề mặt DTU)} & \textbf{Có} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+Ba khoảng trống được đồ án nhắm tới:
+\begin{enumerate}[label=\textbf{G\arabic*.}]
+  \item Cơ chế ``floater bù trừ sai lệch trắc quang'' mới được nêu dưới dạng giả định và minh hoạ định tính; chưa được đo bằng chỉ số hình học.
+  \item Chưa có thí nghiệm can thiệp để xác định điều kiện, thời điểm và thuộc tính qua đó floater hình thành.
+  \item Các mô-đun ngoại hình được đánh giá bằng chỉ số ảnh. Chưa rõ mô-đun nào thực sự loại floater, và với chi phí gì.
+\end{enumerate}

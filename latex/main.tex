@@ -1,0 +1,152 @@
+% Biên dịch: xelatex main.tex (chạy 2 lần để cập nhật mục lục và tham chiếu chéo)
+% hoặc: latexmk -xelatex main.tex
+\documentclass[12pt,a4paper,oneside]{report}
+
+%------------------------------------------------------------------ phông, trang
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\setmonofont{Consolas}
+\usepackage[a4paper,left=3cm,right=2cm,top=2.5cm,bottom=2.5cm]{geometry}
+\usepackage{setspace}
+\setstretch{1.25}
+
+%------------------------------------------------------------------ gói
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,array,multirow}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric,fit,backgrounds,decorations.pathreplacing}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[colorlinks=true,linkcolor=bkblue,citecolor=bkblue,urlcolor=bkblue]{hyperref}
+
+%------------------------------------------------------------------ màu, lệnh
+\definecolor{bkblue}{HTML}{1A3E8C}
+\definecolor{bklight}{HTML}{2F9BD8}
+\definecolor{okc}{HTML}{1D7A4F}
+\definecolor{noc}{HTML}{B23A2E}
+\definecolor{partc}{HTML}{9A6A00}
+\newcommand{\W}{W_{\text{float}}}
+\newcommand{\dW}{\Delta W_{\text{float}}}
+\newcommand{\dWc}{\Delta W_{\text{cov}}}
+\newcommand{\interp}{\par\smallskip\noindent\textbf{Diễn giải.}~}
+\newcommand{\figread}{\par\smallskip\noindent\textbf{Cách đọc hình.}~}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\renewcommand{\arraystretch}{1.2}
+\setlist{itemsep=2pt,topsep=4pt}
+\emergencystretch=3em
+
+% Hình chèn từ notebook (Drive): nếu chưa có file, hiển thị khung giữ chỗ để tài liệu vẫn biên dịch được
+\newcommand{\figorplaceholder}[3]{%
+  \IfFileExists{figures/#1}{\includegraphics[width=#2]{figures/#1}}{%
+    \fbox{\parbox[c][5cm][c]{#2}{\centering\small\color{gray}%
+      Chưa có hình \texttt{figures/\detokenize{#1}}\\[2pt]#3}}}}
+
+%------------------------------------------------------------------ tiếng Việt cho nhãn
+\renewcommand{\contentsname}{Mục lục}
+\renewcommand{\listfigurename}{Danh sách hình vẽ}
+\renewcommand{\listtablename}{Danh sách bảng}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\renewcommand{\chaptername}{Chương}
+\renewcommand{\bibname}{Tài liệu tham khảo}
+\renewcommand{\appendixname}{Phụ lục}
+\renewcommand{\abstractname}{Tóm tắt}
+
+%------------------------------------------------------------------ tiêu đề chương
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\color{bkblue}}
+  {\LARGE\chaptertitlename\ \thechapter}{8pt}
+  {\Huge}[\vspace{2pt}{\color{bklight}\titlerule[1.2pt]}]
+\titlespacing*{\chapter}{0pt}{0pt}{24pt}
+\titleformat{\section}{\normalfont\Large\bfseries\color{bkblue}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalfont\large\bfseries}{\thesubsection}{0.8em}{}
+
+\pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{\chaptername\ \thechapter. #1}{}}
+\fancyhf{}
+\fancyhead[R]{\small\color{gray}\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+%==================================================================
+\begin{document}
+
+%------------------------------------------------------------------ trang bìa
+\begin{titlepage}
+\newgeometry{margin=1.6cm}
+\begin{tikzpicture}[remember picture,overlay]
+  \draw[bkblue,line width=3pt] ($(current page.north west)+(1.2cm,-1.2cm)$) rectangle ($(current page.south east)+(-1.2cm,1.2cm)$);
+  \draw[bklight,line width=0.8pt] ($(current page.north west)+(1.45cm,-1.45cm)$) rectangle ($(current page.south east)+(-1.45cm,1.45cm)$);
+  \fill[bkblue] ($(current page.north west)+(1.45cm,-1.45cm)$) rectangle ($(current page.north east)+(-1.45cm,-4.0cm)$);
+\end{tikzpicture}
+\centering
+\vspace*{0.35cm}
+{\color{white}\bfseries
+ {\large ĐẠI HỌC QUỐC GIA THÀNH PHỐ HỒ CHÍ MINH}\\[3pt]
+ {\large TRƯỜNG ĐẠI HỌC BÁCH KHOA}\\[3pt]
+ {\large KHOA KHOA HỌC VÀ KỸ THUẬT MÁY TÍNH}\par}
+\vspace{1.0cm}
+\includegraphics[width=3.6cm]{figures/logo_bk.png}\par
+\vspace{0.6cm}
+{\color{bkblue}\bfseries\Large BÁO CÁO\\[4pt] ĐỒ ÁN CHUYÊN NGÀNH\par}
+\vspace{4pt}
+{\large Học kỳ 261 -- Năm học 2026--2027\par}
+\vspace{0.6cm}
+{\color{bklight}\rule{0.62\textwidth}{1pt}}\par\vspace{10pt}
+{\bfseries\color{bkblue}\LARGE Floater do sai lệch trắc quang giữa các ảnh\\[6pt]
+ trong 3D Gaussian Splatting:\\[6pt]
+ phân tích nguyên nhân và phương pháp giảm thiểu\par}
+\vspace{10pt}
+{\itshape\large Floaters from per-view photometric inconsistency in 3D Gaussian Splatting:\\ cause analysis and mitigation\par}
+\vspace{10pt}{\color{bklight}\rule{0.62\textwidth}{1pt}}\par
+\vspace{0.6cm}
+{\large Ngành: \textbf{KHOA HỌC MÁY TÍNH}\par}
+\vspace{0.6cm}
+\begin{tabular}{@{}l l l@{}}
+\textbf{GIẢNG VIÊN HƯỚNG DẪN:} & TS. Nguyễn Đức Dũng & \\
+                               & ThS. Nguyễn Tuấn Khôi & \\[6pt]
+\textbf{SINH VIÊN THỰC HIỆN:}  & Trần Minh Huy & MSSV: \underline{\hspace{2cm}} \\
+                               & Lê Trần Tấn Phát & MSSV: \underline{\hspace{2cm}} \\
+\end{tabular}
+\vfill
+{\bfseries\color{bkblue} THÀNH PHỐ HỒ CHÍ MINH, THÁNG 12/2026\par}
+\vspace*{0.9cm}
+\restoregeometry
+\end{titlepage}
+
+%------------------------------------------------------------------ phần đầu
+\pagenumbering{roman}
+\chapter*{Lời cam đoan}
+\addcontentsline{toc}{chapter}{Lời cam đoan}
+Nhóm xin cam đoan báo cáo này là kết quả làm việc của nhóm dưới sự hướng dẫn của TS. Nguyễn Đức Dũng và ThS. Nguyễn Tuấn Khôi. Các số liệu và kết quả trình bày trong báo cáo do nhóm tự thực hiện; các tài liệu và hình ảnh tham khảo đều được trích dẫn nguồn đầy đủ. Nhóm chịu hoàn toàn trách nhiệm về tính trung thực của nội dung báo cáo.
+
+\chapter*{Lời cảm ơn}
+\addcontentsline{toc}{chapter}{Lời cảm ơn}
+Nhóm xin chân thành cảm ơn TS. Nguyễn Đức Dũng và ThS. Nguyễn Tuấn Khôi đã định hướng và góp ý trong suốt quá trình thực hiện đồ án, đặc biệt là gợi ý xây dựng một mạng học được để nhận diện floater và can thiệp vào quá trình huấn luyện. Nhóm cũng cảm ơn quý thầy cô Khoa Khoa học và Kỹ thuật Máy tính đã truyền đạt nền tảng kiến thức cho nhóm.
+
+\input{chapters/abstract}
+
+\tableofcontents
+\listoffigures
+\listoftables
+
+%------------------------------------------------------------------ nội dung
+\cleardoublepage
+\pagenumbering{arabic}
+\input{chapters/ch1_introduction}
+\input{chapters/ch2_related}
+\input{chapters/ch3_cause}
+\input{chapters/ch4_method}
+\input{chapters/ch5_results}
+\input{chapters/ch6_conclusion}
+
+\input{chapters/references}
+\end{document}

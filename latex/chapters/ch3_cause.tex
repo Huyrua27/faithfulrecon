@@ -1,0 +1,226 @@
+\chapter{Phân tích nguyên nhân và phát hiện floater}
+\label{ch:cause}
+
+Chương này trình bày phần thứ nhất của phương pháp nghiên cứu:
+\begin{itemize}
+  \item mô hình hoá sai lệch trắc quang;
+  \item đo floater bằng hình học;
+  \item giả thuyết cơ chế hình thành;
+  \item các thí nghiệm can thiệp kiểm chứng giả thuyết;
+  \item tín hiệu có thể dùng để phát hiện floater trong lúc huấn luyện.
+\end{itemize}
+Các kết luận của chương này là cơ sở thiết kế phương pháp ở Chương~\ref{ch:method}.
+
+%=====================================================================
+\section{Mô hình sai lệch trắc quang}
+\label{sec:perturb}
+Sai lệch chỉ được áp lên ảnh huấn luyện, trong mặt nạ vật thể (nền trắng giữ nguyên). Ảnh kiểm định luôn là ảnh sạch.
+
+\paragraph{P-A: ISP toàn cục theo ảnh.} Ảnh $k$ chịu một phép biến đổi gồm phơi sáng, cân bằng trắng theo kênh và gamma:
+\begin{equation}
+\begin{gathered}
+I'_k=\operatorname{clip}\bigl(g_k\,\mathbf w_k\odot I_k\bigr)^{\gamma_k},\\
+g_k=2^{e_k},\ e_k\sim\mathcal U(-1,1);\quad
+\mathbf w_k=e^{\mathbf u_k},\ \mathbf u_k\sim\mathcal U(-0.15,0.15)^3;\quad
+\gamma_k=e^{v_k},\ v_k\sim\mathcal U(-0.2,0.2).
+\end{gathered}
+\label{eq:isp}
+\end{equation}
+Trong miền log, khi chưa bị clip, đây là một phép affine theo kênh: $\log I'_k=\gamma_k\log I_k+\gamma_k\log(g_k\mathbf w_k)$. Điểm này là cơ sở của GC-ILA (Mục~\ref{sec:gcila}).
+
+\paragraph{P-B, P-C: trường nhân thay đổi theo không gian.} $I'_k=\operatorname{clip}\bigl(I_k\cdot 2^{F_k(\mathbf p)}\bigr)$, với $F_k$ là trường log$_2$ riêng cho từng ảnh:
+\begin{itemize}
+  \item \emph{P-B}: đa thức bậc 2 trung bình 0 cộng vignetting, biên độ tới $\pm1$ stop;
+  \item \emph{P-C}: 3--6 đốm Gaussian 2D sáng hoặc tối, $\sigma$ bằng 4--15\% kích thước ảnh, biên độ 0.5--1 stop, lệch màu nhẹ;
+  \item \emph{P-AC}: P-A rồi P-C chồng lên (vừa lệch toàn cục vừa lệch cục bộ).
+\end{itemize}
+P-B và P-C là nhiễu tổng hợp để kiểm tra độ vững, không phải mô hình vật lý của bóng đổ hay phản xạ.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\textwidth]{figures/fig_perturb.png}
+\caption{Minh hoạ năm điều kiện trắc quang trên một vật thể tổng hợp nhìn từ ba góc. Mỗi cột là một ảnh huấn luyện; mỗi hàng là một mức sai lệch, sinh bằng đúng mã nhiễu dùng trong thí nghiệm.}
+\label{fig:perturb}
+\end{figure}
+\figread Hàng đầu là ảnh sạch: cùng một bề mặt có màu nhất quán ở cả ba góc nhìn.
+\begin{itemize}
+  \item \textbf{P-A:} mỗi ảnh có độ sáng và tông màu riêng nhưng đồng đều trên toàn ảnh. View~1 ngả xanh, view~3 tối hẳn.
+  \item \textbf{P-B:} độ sáng thay đổi chậm theo vị trí trong ảnh.
+  \item \textbf{P-C:} xuất hiện các đốm sáng hoặc tối ở vị trí khác nhau trên từng ảnh.
+  \item \textbf{P-AC:} kết hợp cả hai.
+\end{itemize}
+Điểm mấu chốt: trong mọi trường hợp, \emph{cùng một điểm bề mặt có màu khác nhau trên các ảnh}, và không trường màu 3D nào khớp đồng thời cả ba ảnh. Với P-A, sai khác giải thích được bằng một phép biến đổi theo ảnh. Với P-B và P-C, sai khác phụ thuộc vị trí pixel, nên một phép biến đổi toàn cục theo ảnh không khử hết được.
+
+%=====================================================================
+\section{Đo floater bằng hình học}
+\label{sec:metric}
+Gọi $d_i$ là khoảng cách từ tâm Gaussian $i$ tới bề mặt tham chiếu (STL của DTU, trong hệ toạ độ chuẩn hoá với vật thể nằm trong hình cầu bán kính xấp xỉ 1). Chỉ số chính là tỉ lệ trọng số kết xuất do các Gaussian ngoài bề mặt đóng góp, trên tập 16 góc nhìn kiểm định $\mathcal T$:
+\begin{equation}
+\W(\tau)=\frac{\sum_{k\in\mathcal T}\sum_{\mathbf p}\sum_{i:\,d_i>\tau}w_{ik}(\mathbf p)}{\sum_{k\in\mathcal T}\sum_{\mathbf p}\sum_i w_{ik}(\mathbf p)},\qquad\tau=0.1.
+\label{eq:wfloat}
+\end{equation}
+Chỉ số có trọng số theo đóng góp, nên Gaussian ngoài bề mặt gần như trong suốt đóng góp ít. Gaussian lớn che phủ nhiều pixel đóng góp nhiều. Đây đúng là thứ người xem nhìn thấy dưới dạng floater.
+
+\paragraph{Hiệu chỉnh cho bề mặt tham chiếu khuyết.} STL của DTU có lỗ (ví dụ 13.4\% diện tích vật thể ở scan63). Gaussian tái tạo đúng ở vùng khuyết vẫn có $d_i$ lớn, làm $\W$ tuyệt đối bị thổi phồng. Nhóm dùng hai biện pháp:
+\begin{itemize}
+  \item lọc STL chặt: chỉ giữ điểm nằm trong mặt nạ vật thể ở $\ge80\%$ số góc nhìn mà điểm chiếu vào;
+  \item định nghĩa $\W^{\text{cov}}$: chỉ tính trên các pixel có bề mặt tham chiếu.
+\end{itemize}
+
+\paragraph{So sánh theo cặp.} Mọi kết luận dựa trên hiệu
+\[
+\dW=\W(\text{mức nhiễu})-\W(\text{none}),
+\]
+tính trên cùng scan, cùng seed và cùng cấu hình huấn luyện ($\dWc$ tương tự cho $\W^{\text{cov}}$). Cách tính này triệt tiêu phần floater không do sai lệch trắc quang gây ra, ví dụ do khởi tạo hay do lỗ của STL. Ngoài ra nhóm báo cáo Chamfer và F-score giữa đám mây điểm hợp nhất từ độ sâu kết xuất và STL, cùng PSNR trên ảnh kiểm định sạch.
+
+%=====================================================================
+\section{Giả thuyết cơ chế}
+\label{sec:mech-hyp}
+Ký hiệu phần dư của ảnh $k$ là $r_k=I'_k-\hat I_k$. Khi các $\phi_k$ khác nhau, $r_k$ chứa một thành phần hệ thống mà không trường màu nhất quán nào giải thích được. Bộ tối ưu có hai cách giảm phần dư này:
+\begin{enumerate}[label=(\alph*)]
+  \item điều chỉnh màu phụ thuộc hướng nhìn (SH) của Gaussian trên bề mặt;
+  \item dùng \emph{hình học}: đặt Gaussian ngoài bề mặt, phía trước vật thể. Do thị sai, một Gaussian như vậy chiếu lên các pixel khác nhau và che các điểm bề mặt khác nhau ở từng góc nhìn. Nhờ đó nó tạo được sai khác màu riêng cho từng ảnh (Hình~\ref{fig:parallax}).
+\end{enumerate}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[scale=1.05,>=Stealth]
+  % bề mặt thật (y = 0), floater ở x in [-0.55, 0.55], y = 1.6
+  \draw[very thick,bkblue] (-4.4,0) -- (4.4,0);
+  \node[bkblue,font=\small,anchor=north] at (0,-0.05) {bề mặt thật};
+  % camera 1 (trái, ảnh tối) và camera 2 (phải, ảnh sáng)
+  \fill[black!70] (-3.75,4.3) -- (-3.05,4.3) -- (-3.4,3.8) -- cycle;
+  \node[font=\small,black!70,above] at (-3.4,4.3) {Camera 1 (ảnh tối)};
+  \fill[orange!80!black] (3.05,4.3) -- (3.75,4.3) -- (3.4,3.8) -- cycle;
+  \node[font=\small,orange!80!black,above] at (3.4,4.3) {Camera 2 (ảnh sáng)};
+  % tia qua hai mép floater tới bề mặt: camera 1 -> x in [1.52, 3.42]; camera 2 -> x in [-3.42, -1.52]
+  \draw[black!55] (-3.4,3.8) -- (1.52,0);
+  \draw[black!55] (-3.4,3.8) -- (3.42,0);
+  \draw[orange!80!black] (3.4,3.8) -- (-1.52,0);
+  \draw[orange!80!black] (3.4,3.8) -- (-3.42,0);
+  % vùng bề mặt bị che
+  \draw[line width=4pt,black!60,opacity=0.6] (1.52,0) -- (3.42,0);
+  \draw[line width=4pt,orange,opacity=0.7] (-3.42,0) -- (-1.52,0);
+  \node[font=\footnotesize,black!70,anchor=north] at (2.47,-0.1) {bị che ở view 1};
+  \node[font=\footnotesize,orange!80!black,anchor=north] at (-2.47,-0.1) {bị che ở view 2};
+  % floater
+  \fill[red!70,opacity=0.85] (0,1.6) ellipse (0.55 and 0.25);
+  \node[red!70!black,font=\small] at (0,2.15) {Gaussian ngoài bề mặt};
+\end{tikzpicture}
+\caption{Giả thuyết cơ chế (b). Hai camera quan sát cùng vùng bề mặt nhưng ảnh của chúng có độ sáng khác nhau. Một Gaussian đặt phía trước bề mặt che hai vùng bề mặt khác nhau ở hai góc nhìn (thị sai): vùng xám bị che ở view~1, vùng cam bị che ở view~2. Khi chỉnh độ mờ, kích thước và màu của nó, bộ tối ưu tạo được sai khác màu riêng cho từng ảnh, điều mà một trường màu gắn trên bề mặt không làm được.}
+\label{fig:parallax}
+\end{figure}
+
+Giả thuyết này đưa ra các dự đoán kiểm chứng được:
+\begin{itemize}
+  \item một phép biến đổi \emph{chung} cho mọi ảnh không gây floater, vì nó được hấp thụ vào màu;
+  \item độ lớn hiệu ứng phụ thuộc vào xung đột giữa các camera \emph{cùng quan sát} một vùng;
+  \item khử đúng phần sai lệch tại mỗi bước tối ưu sẽ loại được floater;
+  \item floater cần đồng thời độ mờ, kích thước và màu phù hợp.
+\end{itemize}
+
+%=====================================================================
+\section{Bằng chứng thực nghiệm về nguyên nhân}
+\label{sec:cause-evidence}
+
+\subsection{Yếu tố gây floater là sự khác nhau giữa các ảnh}
+Nhóm so sánh ba loại nhiễu có cùng độ lớn (Bảng~\ref{tab:global}). Khi mọi ảnh chịu \emph{cùng một} phép biến đổi, mỗi ảnh vẫn lệch so với ảnh gốc ít nhất bằng ảnh lệch nhất của P-A, và PSNR giảm. Dù vậy, hình học gần như không đổi. Nhiễu theo pixel có kỳ vọng 0 cũng không gây floater, vì nó được trung bình hoá qua các góc nhìn.
+
+\begin{table}[H]
+\centering\small
+\caption{$\dW$ mức strong, 8 ảnh huấn luyện (scan63 / scan83, 3--5 seed). Thí nghiệm chẩn đoán trên pipeline nghiên cứu (SH bậc 0, khởi tạo ngẫu nhiên).}
+\label{tab:global}
+\begin{tabular}{@{}lc@{}}
+\toprule
+Loại nhiễu & $\dW$ \\
+\midrule
+Biến đổi ISP khác nhau theo ảnh (P-A) & $+0.204$ / $+0.324$ \\
+Cùng một biến đổi cho mọi ảnh & $+0.018$ / $-0.020$ \\
+Nhiễu theo pixel, kỳ vọng 0 & $+0.024$ / $-0.006$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Cấu trúc xung đột giữa các camera chồng lấn}
+Nhóm định nghĩa chỉ số xung đột, tính trước khi huấn luyện:
+\[
+I_{\text{conflict}}=\frac{\sum_{i<j}O_{ij}\,\lVert\log\phi_i(\bar I)-\log\phi_j(\bar I)\rVert^2}{\sum_{i<j}O_{ij}},
+\]
+với $O_{ij}$ là tỉ lệ điểm bề mặt nhìn thấy ở cả hai camera $i,j$. Thí nghiệm giữ \emph{nguyên tập 8 phép biến đổi} và chỉ hoán vị cách gán chúng cho các camera. Phân bố nhiễu của từng ảnh vì vậy không đổi; chỉ cấu trúc xung đột thay đổi.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.62\textwidth]{figures/EA_conflict.png}
+\caption{Chỉ số xung đột $I_{\text{conflict}}$ và $\dW$ mức strong cho 7 cấu hình gán nhiễu trên mỗi scan (4 hoán vị cùng tập biến đổi, 3 tập biến đổi khác nhau). $\rho$: hệ số tương quan hạng Spearman.}
+\label{fig:conflict}
+\end{figure}
+\figread Mỗi điểm là một cách gán nhiễu cho camera. Trục hoành đo mức mâu thuẫn trắc quang giữa các cặp camera cùng thấy một vùng; trục tung là mức tăng floater sau huấn luyện.
+\begin{itemize}
+  \item Trên cả hai scan, xung đột càng lớn thì floater càng nhiều ($\rho=+0.79$ và $+0.71$).
+  \item Chỉ cần đổi camera nào nhận biến đổi nào, $\dW$ đã thay đổi 1.7 lần (scan63) và 2.0 lần (scan83).
+  \item Vậy độ lớn hiệu ứng do cấu trúc xung đột trên đồ thị đồng quan sát quyết định, không chỉ do biên độ nhiễu.
+\end{itemize}
+Giới hạn: hai scan, quan hệ chưa đơn điệu hoàn toàn (scan83 có một điểm ở $I_{\text{conflict}}\approx1.52$ cao hơn điểm lớn nhất).
+
+\subsection{Thời điểm hình thành}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_traj.png}
+\caption{Quỹ đạo huấn luyện trên 3DGS chuẩn, trung bình 4 scan (63, 83, 65, 114) và 3 seed. Trái: tỉ lệ khối lượng độ mờ của Gaussian ngoài bề mặt ($d>0.1$). Giữa: độ mờ trung bình của nhóm này. Phải: $\dW$ đo trên các snapshot. Nét đứt: ảnh sạch; nét liền: mức strong. Vạch xám: lần đặt lại độ mờ ở vòng 3000.}
+\label{fig:traj}
+\end{figure}
+\figread Xét đường đen (3DGS gốc):
+\begin{itemize}
+  \item Ở ảnh sạch (nét đứt) và ở mức strong (nét liền), độ mờ trung bình của Gaussian ngoài bề mặt (hình giữa) đều tăng vọt lên khoảng 0.8 ngay trong khoảng 800--1000 vòng đầu.
+  \item Khác biệt nằm ở khối lượng độ mờ (hình trái): ở mức strong, tổng độ mờ ngoài bề mặt cao hơn rõ rệt từ khoảng vòng 1000.
+  \item Sau lần đặt lại độ mờ ở vòng 3000, nó hồi phục lên khoảng 0.13 so với 0.094 khi sạch. Bộ tối ưu chủ động dựng lại các Gaussian ngoài bề mặt vì chúng giúp giảm mất mát trên ảnh bị sai lệch.
+\end{itemize}
+Đường cam (B1, chặn tăng độ mờ của Gaussian ngoài bề mặt theo nhãn GT) giữ khối lượng ngoài bề mặt ở mức khoảng 0.013. Dù vậy, $\dW$ của B1 (hình phải) vẫn còn khoảng 0.15: nhiều Gaussian độ mờ thấp cộng lại, cùng các Gaussian chưa kịp gán nhãn, vẫn đóng góp đáng kể.
+
+Một thí nghiệm bổ sung cho kết quả nhất quán: fork từ cùng checkpoint ở vòng 1500, khoá topology và chặn tăng độ mờ. Can thiệp này không còn tác dụng, vì khi đó đối chứng đã đạt 65\% mức tăng cuối. Kết luận: \textbf{phần lớn floater đã hình thành trước vòng 1500}. Mọi can thiệp phải bắt đầu sớm.
+
+\subsection{Floater hình thành qua nhiều thuộc tính}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_causal.png}
+\caption{Thí nghiệm can thiệp nhân quả, 4 scan $\times$ 3 seed, mức strong. (a) Can thiệp chọn lọc theo nhãn GT từ vòng 0, so với đối chứng B0. B4 và B5 chặn độ mờ trên tập Gaussian có cùng số lượng và cùng phân bố độ mờ, lấy ngẫu nhiên (B4) hoặc lấy gần bề mặt (B5). (b) Đóng băng toàn cục một thuộc tính từ vòng 500; giá trị $<1$ nghĩa là floater giảm.}
+\label{fig:causal}
+\end{figure}
+\figread Hình~\ref{fig:causal}a so sánh can thiệp nhắm đúng Gaussian ngoài bề mặt với các đối chứng có cùng ``liều'':
+\begin{itemize}
+  \item B1 giảm $\dW$ ở cả 4 scan (trung vị 37\%, 17--67\%). Hai đối chứng B4, B5 dao động quanh 0 (trung vị $-2\%$ và $-6\%$; riêng B4 ở scan83 là $-49\%$). Đường dẫn qua độ mờ của Gaussian ngoài bề mặt vì vậy là \emph{đặc hiệu}, nhưng chỉ giải thích một phần.
+  \item Đóng băng vị trí (B2) cho kết quả ngược chiều giữa các scan: $-58\%$ ở scan63, $+73\%$ ở scan83. Dịch chuyển vị trí không phải đường dẫn chính.
+\end{itemize}
+Hình~\ref{fig:causal}b cho thấy:
+\begin{itemize}
+  \item Đóng băng \emph{kích thước} (tỉ lệ 0.33--0.73) hoặc \emph{màu} (0.39--0.79) giảm khoảng một nửa mức tăng. Đóng băng kích thước vẫn giữ chất lượng tái tạo ở ảnh sạch (F-score 0.608 so với 0.617, PSNR 25.31 so với 24.93~dB).
+  \item Đóng băng độ mờ toàn cục không giảm, thậm chí tăng ở scan83, vì tại vòng 500 Gaussian ngoài bề mặt đã có độ mờ cao.
+\end{itemize}
+Kết luận: floater do sai lệch trắc quang là các Gaussian ngoài bề mặt được \textbf{đồng thời tăng độ mờ, phình kích thước và chỉnh màu} trong giai đoạn đầu. Không thuộc tính đơn lẻ nào giải thích toàn bộ.
+
+\subsection{Dung lượng biểu diễn màu không phải nút thắt}
+Nếu floater chỉ xuất hiện vì mô hình thiếu khả năng biểu diễn sai khác màu, thì tăng dung lượng màu sẽ đủ để loại floater. Kết quả cho thấy điều ngược lại:
+\begin{itemize}
+  \item 3DGS chuẩn đã có SH bậc 3 nhưng vẫn tăng floater ở 15/15 scan (Mục~\ref{sec:res-phen}).
+  \item Thêm một phép affine theo ảnh \emph{học bằng gradient} chỉ loại được khoảng 40\% mức tăng (Mục~\ref{sec:res-gc}), dù phép biến đổi thật nằm trọn trong lớp affine (khi bỏ $\gamma$).
+  \item Ngược lại, phép bù \emph{khớp đúng tại mỗi bước} (oracle biết chính xác nhiễu, hoặc GC-ILA giải dạng đóng) loại được hầu hết floater.
+\end{itemize}
+Vấn đề vì vậy nằm ở \emph{động học tối ưu}. Hình học và tham số ngoại hình cùng được học. Hình học phản ứng sớm hơn (theo mục trên) và hấp thụ phần sai lệch trước khi mô-đun ngoại hình hội tụ. Thêm vào đó, với phép affine học tự do, việc tách màu cảnh khỏi hệ số theo ảnh là mơ hồ.
+
+%=====================================================================
+\section{Phát hiện floater trong lúc huấn luyện}
+\label{sec:detect-signals}
+Để can thiệp sớm, cần nhận diện Gaussian ngoài bề mặt \emph{mà không dùng GT}, chỉ từ trạng thái huấn luyện. Phân tích các tín hiệu đơn lẻ (AUROC có trọng số theo đóng góp, nhãn $d>0.1$, scan63 và scan83) cho kết quả:
+\begin{itemize}
+  \item \textbf{Bất đồng giữa hai mô hình} huấn luyện độc lập: AUROC 0.84--0.89. Tín hiệu này không suy giảm khi sai lệch tăng, nhưng cần huấn luyện hai mô hình.
+  \item \textbf{Kích thước lớn}: AUROC 0.78--0.83, nhất quán với vai trò của kích thước ở Hình~\ref{fig:causal}b.
+  \item \textbf{Độ mờ thấp} và \textbf{số góc nhìn quan sát ít}: có chiều ngược (AUROC 0.25--0.65). Floater có độ mờ \emph{cao} hơn và thường được \emph{nhiều} góc nhìn quan sát. Các luật cắt tỉa thông thường dựa trên độ mờ thấp hoặc ít góc nhìn vì vậy không phù hợp.
+\end{itemize}
+Thêm một quan sát từ thí nghiệm oracle (2 scan, mức P-C): khi các luật cứng chặn đúng tập Gaussian có nhãn, phần bù trừ chuyển sang các Gaussian khác. Ví dụ, chặn theo $d>0.1$ xoá 100\% $\W(0.1)$ nhưng chỉ giảm 14\% $\W(0.05)$.
+
+\paragraph{Hệ quả cho thiết kế phương pháp.}
+\begin{enumerate}
+  \item \textbf{Khử nguồn} (sai lệch trắc quang) hiệu quả hơn chặn từng đường dẫn, vì floater dùng nhiều thuộc tính cùng lúc. Cần khớp đúng tại mỗi bước, không học dần. Đây là lý do của GC-ILA.
+  \item Phần không khử được (sai lệch cục bộ) cần một \textbf{detector học được}: kết hợp nhiều tín hiệu yếu, đặc biệt là cách các góc nhìn cùng hỗ trợ một Gaussian, thay vì luật cứng theo một thuộc tính.
+  \item Can thiệp phải \textbf{sớm và mềm}: bắt đầu từ vài trăm vòng đầu và điều biến cập nhật, thay vì xoá cứng để bộ tối ưu tìm đường vòng. Đây là lý do của CAGS.
+\end{enumerate}

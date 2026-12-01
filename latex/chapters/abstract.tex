@@ -1,0 +1,21 @@
+\chapter*{Tóm tắt}
+\addcontentsline{toc}{chapter}{Tóm tắt}
+
+3D Gaussian Splatting (3DGS) tái tạo cảnh ba chiều từ tập ảnh có tư thế camera đã biết, với giả định ngầm rằng mọi ảnh huấn luyện nhất quán về trắc quang. Trong thực tế, phơi sáng tự động, cân bằng trắng và ánh xạ tông màu khác nhau giữa các lần chụp, cùng các thay đổi độ sáng cục bộ, làm giả định này bị vi phạm. Khi đó 3DGS thường sinh ra \emph{floater}: các Gaussian nằm trong không gian trống, xuất hiện thành vệt mờ hoặc mảng màu ở góc nhìn mới và làm sai hình học tái tạo.
+
+Đồ án nghiên cứu floater do sai lệch trắc quang giữa các ảnh trong bối cảnh ít góc nhìn (8 ảnh huấn luyện), trên bộ dữ liệu DTU có bề mặt tham chiếu. Nội dung gồm hai phần.
+
+\textbf{Phân tích nguyên nhân.} Nhóm xây dựng giao thức đo floater bằng hình học: chỉ số $\W$ là tỉ lệ trọng số kết xuất do các Gaussian cách bề mặt tham chiếu hơn 0.1, đo trên 16 góc nhìn kiểm định. Các mức sai lệch có kiểm soát gồm biến đổi ISP toàn cục theo ảnh và trường nhân thay đổi theo không gian. Trên pipeline 3DGS chuẩn, sai lệch ISP toàn cục làm $\W$ tăng ở cả 15/15 scan (45/45 cặp scan--seed). Các thí nghiệm can thiệp cho thấy:
+\begin{itemize}
+  \item yếu tố quyết định là \emph{sự khác nhau} của phép biến đổi giữa các camera cùng quan sát một vùng, không phải độ lệch so với ảnh gốc;
+  \item floater hình thành từ rất sớm (trước vòng lặp 1500), qua việc tăng độ mờ, phình kích thước và chỉnh màu của các Gaussian ngoài bề mặt; không có thuộc tính đơn lẻ nào giải thích toàn bộ hiện tượng.
+\end{itemize}
+
+\textbf{Phương pháp đề xuất.} Phương pháp kết hợp hai thành phần:
+\begin{itemize}
+  \item \emph{GC-ILA} khử nguồn gây floater: căn chỉnh affine theo ảnh trong miền log, giải dạng đóng tại mỗi bước và có ràng buộc gauge. Trên 15 scan, GC-ILA đưa mức tăng floater do sai lệch ISP về mức nhiễu ở cả 15 scan, giữ nguyên Chamfer và F-score. Đổi lại, PSNR trên ảnh sạch giảm trung vị 0.69~dB.
+  \item \emph{CAGS} nhận diện và kìm hãm floater trong lúc huấn luyện, theo gợi ý của giảng viên hướng dẫn: một mạng học được ước lượng rủi ro ngoài bề mặt của từng Gaussian từ trạng thái huấn luyện, rồi điều biến mềm quá trình cập nhật. Detector đạt AUROC 0.925 và AP 0.59 khi đánh giá chéo theo scan. Thông tin hữu ích chủ yếu đến từ cách các góc nhìn huấn luyện cùng hỗ trợ một Gaussian.
+\end{itemize}
+Thí nghiệm tích hợp CAGS vào huấn luyện và biến thể GC-ILA bền vững (giảm chi phí PSNR trên ảnh sạch) đang được thực hiện với các tiêu chí quyết định đã đặt trước.
+
+\medskip\noindent\textbf{Từ khoá:} 3D Gaussian Splatting, floater, sai lệch trắc quang, mô hình hoá ngoại hình, tái tạo ít góc nhìn, DTU.

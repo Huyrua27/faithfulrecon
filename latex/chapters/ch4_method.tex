@@ -1,0 +1,162 @@
+\chapter{Phương pháp đề xuất}
+\label{ch:method}
+
+Từ các kết luận ở Mục~\ref{sec:detect-signals}, phương pháp gồm hai thành phần bổ sung cho nhau (Hình~\ref{fig:overview}):
+\begin{itemize}
+  \item \textbf{GC-ILA} (Gauge-Constrained closed-form Inverse Log-Affine): khử phần sai lệch trắc quang toàn cục theo ảnh ngay tại mỗi bước tối ưu;
+  \item \textbf{CAGS}: nhận diện các Gaussian có rủi ro nằm ngoài bề mặt bằng detector học được, rồi kìm hãm chúng một cách mềm, sớm và liên tục.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw=bkblue,very thick,rounded corners=3pt,fill=bkblue!6,align=center,font=\small,minimum height=1.25cm,text width=3.2cm,inner sep=4pt},
+  gc/.style={box,draw=orange!80!black,fill=orange!8},
+  cg/.style={box,draw=okc,fill=okc!7},
+  arr/.style={-Stealth,thick}]
+  \node[box] (gs) {3DGS\\kết xuất $\hat I_k$};
+  \node[gc,right=0.6cm of gs] (gcila) {\textbf{GC-ILA}\\[1pt]{\footnotesize $\tilde I_k=e^{a_k\log\hat I_k+b_k}$}};
+  \node[box,right=0.6cm of gcila,text width=2.4cm] (loss) {Mất mát\\$\mathcal L(\tilde I_k,I'_k)$};
+  \node[box,right=0.9cm of loss,text width=2.6cm] (img) {Ảnh huấn luyện $I'_k$\\(sai lệch)};
+  \node[cg,below=2.3cm of gs] (probe) {\textbf{Probe đa góc nhìn}\\mỗi $K=100$ vòng};
+  \node[cg,right=0.6cm of probe] (det) {\textbf{Detector} $f_\theta$\\đặc trưng $\to$ rủi ro $r_i$};
+  \node[cg,right=0.6cm of det,text width=2.6cm] (act) {\textbf{Can thiệp mềm}\\gate / att / mod};
+  \draw[arr] (gs) -- (gcila);
+  \draw[arr] (gcila) -- (loss);
+  \draw[arr] (img) -- node[below,font=\footnotesize]{mục tiêu} (loss);
+  \draw[arr,dashed] (loss.north) to[bend right=25] node[above,font=\footnotesize]{gradient (không qua $a_k,b_k$)} (gs.north);
+  \draw[arr] (gs) -- node[left,font=\footnotesize]{trạng thái} (probe);
+  \draw[arr] (probe) -- (det);
+  \draw[arr] (det) -- (act);
+  \draw[arr,dashed,okc] (act.north) |- node[pos=0.7,below,font=\footnotesize,okc]{điều biến cập nhật, chặn nhân bản} ($(gs.south)+(0.9,-0.8)$) -- ($(gs.south)+(0.9,0)$);
+  \begin{scope}[on background layer]
+    \node[draw=orange!80!black,dashed,rounded corners,fit=(gcila),inner sep=5pt] (fg) {};
+    \node[draw=okc,dashed,rounded corners,fit=(probe)(det)(act),inner sep=5pt] (fc) {};
+  \end{scope}
+  \node[font=\footnotesize,orange!80!black,anchor=south] at (fg.north) {khử nguồn};
+  \node[font=\footnotesize,okc,anchor=north] at (fc.south) {CAGS: nhận diện và kìm hãm};
+\end{tikzpicture}
+\caption{Tổng quan phương pháp. GC-ILA nằm trên đường tính mất mát: ảnh kết xuất được biến đổi theo từng ảnh huấn luyện trước khi so với ảnh mục tiêu; khi kết xuất góc nhìn mới không áp biến đổi nào. CAGS chạy song song: định kỳ thăm dò mô hình, ước lượng rủi ro ngoài bề mặt của từng Gaussian, rồi điều biến cập nhật của các Gaussian có rủi ro cao.}
+\label{fig:overview}
+\end{figure}
+\figread Luồng trên là vòng huấn luyện 3DGS thông thường, chỉ chèn thêm khối GC-ILA giữa ảnh kết xuất và hàm mất mát. Nhờ đó phần chênh lệch độ sáng, màu của riêng từng ảnh được hấp thụ bởi hai hệ số $a_k,b_k$ thay vì bởi hình học. Luồng dưới là CAGS: mỗi $K=100$ vòng, mô hình được ``thăm dò'' để tính đặc trưng của từng Gaussian. Detector chuyển đặc trưng thành rủi ro, và rủi ro điều khiển ba hành động can thiệp. Hai thành phần độc lập, có thể bật riêng để đo đóng góp của từng phần.
+
+%=====================================================================
+\section{GC-ILA: khử sai lệch toàn cục theo ảnh}
+\label{sec:gcila}
+\subsection{Công thức}
+Với ảnh huấn luyện $k$ và kênh màu $c$, GC-ILA mô hình hoá sai lệch là một phép affine trong miền log cường độ, đúng với P-A khi không bị clip (Mục~\ref{sec:perturb}):
+\begin{equation}
+\log I'_{k,c}(\mathbf p)\approx a_{k,c}\,\log\hat I_{k,c}(\mathbf p)+b_{k,c}.
+\label{eq:logaff}
+\end{equation}
+Khác với affine học bằng gradient, hệ số được \textbf{giải dạng đóng tại mỗi bước} bằng bình phương tối thiểu có trọng số. Đặt $x=\log\hat I$, $y=\log I'$, và lấy trọng số $\omega(\mathbf p)=1$ trên pixel vật thể không bão hoà ($0.02<I'<0.98$). Khi đó
+\begin{equation}
+a_{k,c}=\operatorname{clip}_{[0.5,2]}\!\left(\frac{\operatorname{Cov}_\omega(x,y)+\lambda_a}{\operatorname{Var}_\omega(x)+\lambda_a}\right),\qquad
+b_{k,c}=\frac{\bar y_\omega-a_{k,c}\,\bar x_\omega}{1+\lambda_b},
+\label{eq:gcsolve}
+\end{equation}
+trong đó $\lambda_a$ kéo độ dốc về 1 và $\lambda_b$ co độ lệch về 0. Bản cơ sở dùng $\lambda_a=10^{-3}$, $\lambda_b=0$. Sau đó:
+\begin{enumerate}
+  \item \textbf{Làm mượt:} $(a,b)_k\leftarrow(1-\eta)(a,b)_k+\eta\,(a,b)_k^{\text{mới}}$, với $\eta=0.2$.
+  \item \textbf{Ràng buộc gauge:} chiếu lên $\prod_k a_{k,c}=1$ và $\sum_k b_{k,c}=0$ trên mọi ảnh huấn luyện.
+  \item \textbf{Áp lên ảnh kết xuất trong hàm mất mát:} $\tilde I_k=\exp(a_k\log\hat I_k+b_k)$ trong mặt nạ vật thể. Không lan truyền gradient qua $a,b$. Pixel bão hoà của ảnh mục tiêu bị loại khỏi mất mát.
+\end{enumerate}
+
+\subsection{Vì sao cần ràng buộc gauge và giải dạng đóng}
+\begin{itemize}
+  \item \textbf{Gauge.} Bài toán~\eqref{eq:logaff} có một bậc tự do thừa: nhân mọi $a_k$ với cùng một hằng số và chia màu cảnh tương ứng vẫn cho cùng ảnh. Thiếu ràng buộc gauge, màu tuyệt đối của cảnh trôi tự do. Phiên bản không gauge giảm floater nhưng làm PSNR trên ảnh kiểm định rơi xuống khoảng 12~dB. Ràng buộc gauge cố định màu cảnh ở ``trung bình hình học'' của các ảnh huấn luyện.
+  \item \textbf{Dạng đóng.} Hệ số luôn là nghiệm tối ưu \emph{cho hình học hiện tại}, nên phần sai lệch toàn cục bị khử ngay từ vòng đầu, trước khi hình học kịp hấp thụ nó. Điều này khớp với kết luận về thời điểm ở Mục~\ref{sec:cause-evidence}.
+  \item \textbf{Chi phí.} Mỗi bước chỉ cần vài phép rút gọn trên ảnh, không thêm tham số học.
+\end{itemize}
+
+\subsection{GC-ILA bền vững (đang thực nghiệm)}
+\label{sec:gcrobust}
+Điểm yếu của GC-ILA là chi phí trên ảnh sạch (Mục~\ref{sec:res-gc}): khi không có sai lệch, $(a,b)$ vẫn hấp thụ một phần shading phụ thuộc góc nhìn và sai số hình học. Nhóm đề xuất hai sửa đổi, cùng khôi phục đúng bản cơ sở khi tắt:
+\begin{itemize}
+  \item \textbf{IRLS với trọng số Cauchy.} Lặp lại~\eqref{eq:gcsolve} với trọng số
+  \[
+  \omega\leftarrow\omega\big/\bigl(1+(r/c)^2\bigr),\qquad r=y-(ax+b),\qquad c=2.385\cdot1.4826\cdot\operatorname{MAD}(r).
+  \]
+  Pixel có phần dư log lớn (đốm sáng cục bộ, đổ bóng, sai số hình học) ít ảnh hưởng tới hệ số. Trên dữ liệu tổng hợp với 20\% pixel bị lệch cục bộ, sai số tham số giảm từ 0.191 (bình phương tối thiểu) xuống 0.009.
+  \item \textbf{Co rút về phép đồng nhất} ($\lambda_a=0.05$, $\lambda_b=0.1$): khi ảnh không có sai lệch, hệ số ít bị kéo khỏi $(1,0)$.
+\end{itemize}
+
+%=====================================================================
+\section{CAGS: nhận diện và kìm hãm Gaussian rủi ro}
+\label{sec:cags}
+GC-ILA chỉ khử được sai lệch toàn cục theo ảnh. Với sai lệch thay đổi theo không gian (P-B, P-C), vẫn còn phần dư mà hình học có thể hấp thụ. CAGS xử lý phần này bằng cách can thiệp trực tiếp vào các Gaussian có khả năng nằm ngoài bề mặt.
+
+\subsection{Probe đa góc nhìn}
+Mỗi $K=100$ vòng, bắt đầu từ vòng $T_{\text{on}}=100$, CAGS kết xuất mỗi ảnh huấn luyện một lần, kèm $m$ kênh đặc trưng phụ $z_i\in\mathbb R^m$ khởi tạo bằng 0 cho mọi Gaussian. Với bản đồ trọng số $c(\mathbf p)$ tuỳ chọn, ta có:
+\begin{equation}
+\frac{\partial}{\partial z_{i}}\sum_{\mathbf p}c(\mathbf p)\,R(\mathbf p)=\sum_{\mathbf p}c(\mathbf p)\,w_{i}(\mathbf p).
+\label{eq:probe}
+\end{equation}
+Như vậy chỉ một lần lan truyền ngược là có, cho mọi Gaussian cùng lúc, các đại lượng sau:
+\begin{itemize}
+  \item tổng đóng góp $w_{ij}$ của Gaussian $i$ vào ảnh $j$ (khi $c=1$);
+  \item phần dư trong vùng chiếu của nó (khi $c=|r_j|$);
+  \item các thống kê có trọng số khác.
+\end{itemize}
+Đẳng thức đã được kiểm tra khớp chính xác với đóng góp trộn tính trực tiếp. Chi phí probe khoảng 5--10\% thời gian huấn luyện.
+
+\subsection{Đặc trưng}
+Mỗi Gaussian được mô tả bằng 31 đặc trưng không dùng GT, chia bốn nhóm (Bảng~\ref{tab:feats}). Các đặc trưng không bị chặn được chuẩn hoá theo thứ hạng trong từng cảnh, để bất biến với tỉ lệ cảnh và số Gaussian.
+
+\begin{table}[H]
+\centering\small
+\caption{Bốn nhóm đặc trưng của detector.}
+\label{tab:feats}
+\begin{tabularx}{\textwidth}{@{}p{3.3cm} Y@{}}
+\toprule
+Nhóm & Đặc trưng \\
+\midrule
+A -- thuộc tính (10) & độ mờ, log kích thước lớn nhất và nhỏ nhất, độ dị hướng, màu RGB, năng lượng SH, khoảng cách tới tâm cảnh, tỉ lệ độ sâu \\
+G -- hỗ trợ đa góc nhìn (9) & số góc nhìn quan sát, entropy và tỉ phần lớn nhất của phân bố $w_{i\cdot}$ trên các ảnh, tỉ lệ ``đứng trước bề mặt kết xuất'', log tổng đóng góp; trung bình $k$-NN của khoảng cách, độ mờ và tỉ phần \\
+P -- trắc quang (5) & phần dư tuyệt đối trong vùng chiếu, độ lệch chuẩn phần dư có dấu theo ảnh, xung đột gradient màu (DC, SH) giữa các ảnh, xung đột $k$-NN \\
+D -- động học (7) & tuổi, thế hệ trong cây clone/split, biến thiên độ mờ và kích thước, gradient tích luỹ, rủi ro của Gaussian cha, thời điểm chuẩn hoá \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Ý tưởng của nhóm G xuất phát từ cơ chế ở Hình~\ref{fig:parallax}. Gaussian trên bề mặt được nhiều ảnh ``đồng ý'' hỗ trợ: đóng góp phân bố đều và nhất quán với láng giềng. Gaussian bù trừ thì chủ yếu phục vụ một vài ảnh: phân bố đóng góp lệch, hay đứng trước bề mặt kết xuất.
+
+\subsection{Nhãn và huấn luyện detector}
+Nhãn chỉ dùng khi huấn luyện detector ngoại tuyến; GT không bao giờ điều khiển can thiệp khi chạy.
+\begin{itemize}
+  \item $y_{\text{geo}}=1$ nếu $d_i>0.1$.
+  \item $y_{\text{geo}}=0$ nếu $d_i<0.05$, hoặc nếu $d_i\le0.1$ và $d_i/\sigma_{n,i}<1$, với $\sigma_{n,i}$ là độ lệch chuẩn của Gaussian theo pháp tuyến bề mặt.
+  \item Các trường hợp còn lại là bất định và bị loại khỏi mất mát.
+\end{itemize}
+Dữ liệu huấn luyện là trạng thái của các run 3DGS gốc, ghi tại 10 mốc từ vòng 100 tới 10\,000. Tổng cộng 15 scan $\times$ 5 mức nhiễu $\times$ 2 seed, khoảng 14 triệu Gaussian.
+
+Detector là MLP 3 lớp ẩn, 128 chiều, LayerNorm và GELU, với đầu ra chính $p_{\text{geo}}$. Mất mát là focal BCE ($\gamma=2$), cân bằng lớp, có trọng số theo $\log(1+\text{đóng góp})$. Đánh giá bằng 5 fold \emph{chia theo scan}: mỗi fold giữ ra 3 scan chưa từng thấy.
+
+Phiên bản đầu có thêm một đầu ước lượng mức bù trừ trắc quang và dùng rủi ro kết hợp. Do kết quả ở Mục~\ref{sec:res-det}, phiên bản hiện tại dùng rủi ro hình học $q_i=p_{\text{geo},i}$.
+
+\subsection{Hiệu chỉnh, làm mượt và di truyền rủi ro}
+\begin{itemize}
+  \item \textbf{Hiệu chỉnh.} Đầu ra của detector được huấn luyện có cân bằng lớp, nên không phải xác suất hiệu chỉnh. Khi dùng trực tiếp, chỉ dưới 0.02\% Gaussian vượt ngưỡng tác động. Nhóm chọn ngưỡng $\tau$ trên dữ liệu huấn luyện của từng fold sao cho tập Gaussian bị gắn cờ có precision ngoài bề mặt $\ge0.8$, rồi đổi thang $\tilde q=\min(1,\,0.5\,q/\tau)$. Gaussian có $q=\tau$ bắt đầu bị tác động; $q\ge2\tau$ bị tác động tối đa.
+  \item \textbf{Làm mượt.} $r_i\leftarrow0.5\,r_i+0.5\,\tilde q_i$ qua các lần probe.
+  \item \textbf{Di truyền.} Gaussian con sinh ra khi clone/split nhận rủi ro của cha, nên floater không ``thoát'' bằng cách nhân bản.
+\end{itemize}
+
+\subsection{Can thiệp mềm}
+Với $m_i=\operatorname{clip}\bigl((r_i-0.5)/0.5,\,0,\,1\bigr)$ và chỉ cho tối đa 20\% Gaussian có rủi ro cao nhất, CAGS có ba hành động:
+\begin{itemize}
+  \item \textbf{gate}: không clone/split Gaussian có $r_i>0.5$. Chặn ở giai đoạn \emph{sinh mới}.
+  \item \textbf{att}: trần độ mờ $\alpha_i\le(1-m_i)^2$, áp ở mỗi vòng. Không tích luỹ, Adam không kéo lên lại được.
+  \item \textbf{mod}: điều biến bước cập nhật sau Adam cho màu, SH và kích thước, $\theta\leftarrow\theta_{\text{cũ}}+(1-m_i)(\theta_{\text{Adam}}-\theta_{\text{cũ}})$. Không đụng tới vị trí.
+\end{itemize}
+Thiết kế bám sát kết luận ở Chương~\ref{ch:cause}:
+\begin{itemize}
+  \item can thiệp bắt đầu từ vòng 100 vì floater hình thành sớm;
+  \item can thiệp tác động lên cả độ mờ, kích thước và màu vì floater dùng cả ba;
+  \item không xoá cứng, để bộ tối ưu không chuyển phần bù sang Gaussian khác;
+  \item không đóng băng vị trí, vì vị trí không phải đường dẫn chính.
+\end{itemize}
+
+\paragraph{Biến thể tối giản.} Theo kết quả đánh giá detector (Mục~\ref{sec:res-det}), nhóm thử thêm biến thể chỉ dùng đặc trưng A+G, rủi ro $p_{\text{geo}}$ và hai hành động gate+mod. Biến thể này đơn giản hơn và kiểm tra trực tiếp giá trị của tín hiệu hỗ trợ đa góc nhìn.
+
+\paragraph{Trần trên (oracle).} Để biết CAGS có thể đạt tối đa bao nhiêu, nhóm thay detector bằng nhãn GT (cùng hành động và lịch). So sánh với oracle tách được hai nguồn sai: sai do detector, và sai do bản thân cơ chế can thiệp.

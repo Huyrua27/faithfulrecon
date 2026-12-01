@@ -1,0 +1,36 @@
+\chapter{Kết luận và hướng phát triển}
+\label{ch:conclusion}
+
+\section{Kết luận}
+\begin{itemize}
+  \item \textbf{Hiện tượng.} Trên 3DGS chuẩn với 8 ảnh huấn luyện, sai lệch trắc quang theo ảnh làm tăng floater ở cả 15/15 scan DTU, kèm suy giảm F-score và PSNR. Mọi loại sai lệch đã thử, toàn cục lẫn thay đổi theo không gian, đều làm tăng floater.
+  \item \textbf{Nguyên nhân.}
+  \begin{itemize}
+    \item Floater xuất hiện khi các camera cùng quan sát một vùng nhận các phép biến đổi khác nhau. Một biến đổi chung không gây floater.
+    \item Mức xung đột giữa các camera chồng lấn quyết định độ lớn hiệu ứng.
+    \item Floater hình thành sớm, qua việc đồng thời tăng độ mờ, phình kích thước và chỉnh màu của Gaussian ngoài bề mặt.
+    \item Tăng dung lượng biểu diễn màu (SH, affine học) không đủ để loại floater.
+  \end{itemize}
+  \item \textbf{Phương pháp.}
+  \begin{itemize}
+    \item GC-ILA khử sai lệch toàn cục bằng căn chỉnh dạng đóng có ràng buộc gauge. Nó đưa mức tăng floater về mức nhiễu ở 15/15 scan và giữ hình học, với chi phí 0.69~dB PSNR (trung vị) trên ảnh sạch.
+    \item Detector của CAGS nhận diện Gaussian ngoài bề mặt với AUROC 0.925 trên scan chưa thấy; thông tin chủ yếu đến từ cách các góc nhìn hỗ trợ một Gaussian.
+  \end{itemize}
+\end{itemize}
+
+\section{Hạn chế}
+\begin{itemize}
+  \item Sai lệch là nhiễu tổng hợp; chưa kiểm tra trên ảnh có điều kiện chiếu sáng thực.
+  \item Khởi tạo SfM rất thưa (71--803 điểm), nên kết quả phụ thuộc mạnh vào mật độ hoá.
+  \item Các thí nghiệm can thiệp nhân quả mới có 4 scan; thí nghiệm cấu trúc xung đột mới có 2 scan.
+  \item Hiệu quả của CAGS khi tích hợp vào huấn luyện chưa được xác lập.
+  \item Chưa so sánh với các phương pháp mô hình hoá ngoại hình khác như Luminance-GS hay Bilateral Guided RF.
+\end{itemize}
+
+\section{Kế hoạch tiếp theo}
+\begin{enumerate}
+  \item Hoàn tất thí nghiệm tích hợp CAGS và áp dụng tiêu chí quyết định đã đặt trước. Nếu không đạt, CAGS được báo cáo như một kết quả âm có chẩn đoán.
+  \item Giảm chi phí PSNR trên ảnh sạch của GC-ILA bằng IRLS và co rút về phép đồng nhất.
+  \item Đo chỉ số xung đột cho mọi mức sai lệch để giải thích trường hợp P-AC.
+  \item Mở rộng GC-ILA cho sai lệch thay đổi theo không gian, đánh giá trên ảnh có nhiều điều kiện chiếu sáng thực, và so sánh với các phương pháp mô hình hoá ngoại hình hiện có.
+\end{enumerate}

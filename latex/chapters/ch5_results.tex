@@ -1,0 +1,176 @@
+\chapter{Thực nghiệm và kết quả}
+\label{ch:results}
+
+Chương này chỉ trình bày các kết quả trên pipeline 3DGS chuẩn, đo trên toàn bộ 15 scan hoặc đánh giá chéo theo scan. Các thí nghiệm sơ bộ trên pipeline nghiên cứu (SH bậc 0, khởi tạo ngẫu nhiên) chỉ được dùng ở Chương~\ref{ch:cause} để minh hoạ cơ chế và không được trình bày lại ở đây.
+
+\section{Thiết lập thực nghiệm}
+\label{sec:setup}
+\begin{itemize}
+  \item \textbf{Dữ liệu.} 15 scan chuẩn của DTU~\cite{dtu}: 24, 37, 40, 55, 63, 65, 69, 83, 97, 105, 106, 110, 114, 118, 122. Ảnh $400\times300$, nền trắng ngoài mặt nạ vật thể. 8 ảnh huấn luyện chọn bằng farthest-point sampling trên tâm camera. 16 ảnh kiểm định chọn ngoài 16 camera FPS đầu tiên, chung cho mọi cấu hình.
+  \item \textbf{Mô hình.} 3DGS chuẩn: renderer gsplat~\cite{gsplat}, SH bậc 3, 10\,000 vòng, mật độ hoá từ vòng 500 tới 5000. Khởi tạo bằng điểm triangulate từ 8 ảnh huấn luyện \emph{sạch} với pose đã biết, dùng chung cho mọi điều kiện. Số điểm rất thưa: 71--803 điểm tuỳ scan.
+  \item \textbf{Sai lệch.} Mục~\ref{sec:perturb}. Ở phần v2/v3, ``mild'' và ``strong'' là P-A với biên độ $(0.5, 0.05, 0.1)$ và $(1.0, 0.15, 0.2)$; ``strong'' trùng với P-A ở phần v5.
+  \item \textbf{Đánh giá.} Renderer PyTorch tính trọng số trộn chính xác cho $\W$ và $\W^{\text{cov}}$, với STL lọc chặt (Mục~\ref{sec:metric}). Chamfer và F-score tính trên đám mây điểm hợp nhất từ độ sâu kết xuất trên 24 góc nhìn. PSNR tính trên ảnh kiểm định sạch, kết xuất \emph{không} qua mô-đun ngoại hình.
+  \item \textbf{Thống kê.} 2--3 seed huấn luyện mỗi cấu hình. Mọi so sánh tính theo cặp (scan, seed). Dao động giữa các seed có thể lớn ($\dWc$ của scan63 mức P-C là 0.025 với seed 0 và 0.083 với seed 1), nên nhóm báo cáo số cặp tăng và trung vị theo scan thay vì một run đơn lẻ.
+  \item \textbf{Tiêu chí đặt trước.} Mọi tiêu chí quyết định được ghi trong notebook trước khi chạy thí nghiệm tương ứng.
+\end{itemize}
+
+%=====================================================================
+\section{Sai lệch trắc quang làm tăng floater trên 3DGS chuẩn}
+\label{sec:res-phen}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/t2_go.png}
+\caption{3DGS chuẩn trên 15 scan DTU, 3 seed. Trái: $\dW$ của hai mức P-A (mild, strong) so với ảnh sạch; thanh đen là độ lệch chuẩn theo seed. Phải: tỉ số $\W$ strong / $\W$ none (thang log).}
+\label{fig:t2}
+\end{figure}
+\figread Mỗi hàng là một scan, sắp theo mức tăng.
+\begin{itemize}
+  \item \textbf{Hình trái} cho thấy mức tăng floater luôn dương: thanh cam (strong) dài hơn thanh xanh (mild) ở mọi scan, tức floater tăng theo biên độ sai lệch. Độ lớn tuyệt đối khác nhau nhiều giữa các scan, từ $+0.014$ (scan122) tới $+0.549$ (scan114).
+  \item \textbf{Hình phải} cho thấy các scan có mức tăng tuyệt đối nhỏ thường có nền floater rất thấp. Tính theo tỉ lệ, $\W$ dưới nhiễu mạnh vẫn gấp 1.7 tới khoảng 38 lần mức sạch.
+\end{itemize}
+Hiện tượng vì vậy không giới hạn ở vài scan đặc biệt.
+
+\begin{itemize}
+  \item $\dW$ mức strong dương ở \textbf{15/15 scan (45/45 cặp scan--seed)}, trung vị $+0.096$; mức mild tăng ở 44/45 cặp.
+  \item Tiêu chí đặt trước ($\ge80\%$ scan dương và trung vị $\ge0.03$) đạt.
+\end{itemize}
+
+Bảng~\ref{tab:levels} mở rộng sang bốn loại sai lệch của phần v5 (15 scan $\times$ 2 seed), dùng chỉ số $\dWc$ chỉ tính trên vùng có bề mặt tham chiếu.
+
+\begin{table}[H]
+\centering\small
+\caption{Bốn loại sai lệch trắc quang trên 3DGS chuẩn, 15 scan $\times$ 2 seed. ``Cặp tăng'': số cặp (scan, seed) có $\W$ tăng so với ảnh sạch.}
+\label{tab:levels}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Mức & $\dWc$ (trung bình) & Cặp tăng & F-score@0.1 & PSNR (dB) \\
+\midrule
+none (ảnh sạch) & -- & -- & 0.70 & 23.3 \\
+P-A (ISP toàn cục) & 0.084 & 30/30 & 0.51 & 18.6 \\
+P-B (trường đa thức) & 0.024 & 25/30 & -- & -- \\
+P-C (đốm cục bộ) & 0.044 & 30/30 & 0.60 & 20.0 \\
+P-AC (P-A rồi P-C) & 0.043 & 29/30 & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+\interp Mọi loại sai lệch đều làm tăng floater, kèm suy giảm hình học (F-score) và chất lượng ảnh. Sai lệch toàn cục P-A có tác động lớn nhất. Trường đa thức trơn P-B có tác động nhỏ nhất: trường biến thiên chậm gần với một phép biến đổi chung, nên phần lớn được hấp thụ vào màu, nhất quán với Bảng~\ref{tab:global}.
+
+Một điểm chưa được giải thích: P-AC có $\dWc$ thấp hơn P-A dù chứa nguyên phép biến đổi của P-A. Một giả thuyết là phép clip sau khi tăng sáng làm bão hoà thêm nhiều pixel, các pixel này bị loại khỏi phần tạo xung đột. Nhóm đang đo chỉ số xung đột $I_{\text{conflict}}$ và tỉ lệ bão hoà cho cả bốn mức để kiểm tra trước khi dùng P-AC làm bằng chứng.
+
+%=====================================================================
+\section{GC-ILA loại bỏ floater do sai lệch toàn cục}
+\label{sec:res-gc}
+
+\begin{table}[H]
+\centering\small
+\caption{GC-ILA và affine học bằng gradient trên 15 scan $\times$ 3 seed (mức strong so với none, cùng cấu hình). ``Cặp tăng'': số cặp có $\dW>0$.}
+\label{tab:gc}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Cấu hình & $\W$ none & $\dW$ (cặp tăng) & $\Delta$Chamfer & $\Delta$F-score(0.01) & PSNR none & PSNR strong \\
+\midrule
+3DGS gốc & 0.042 & $+0.129$ (45/45) & $+0.0142$ & $-0.180$ & 23.30 & 18.61 \\
+Affine học, lr $10^{-2}$ & 0.039 & $+0.076$ (44/45) & $+0.0086$ & $-0.110$ & 22.80 & 19.49 \\
+\textbf{GC-ILA} & \textbf{0.037} & $\mathbf{-0.005}$ (19/45) & $\mathbf{-0.0002}$ & $\mathbf{-0.009}$ & 22.43 & \textbf{22.26} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/v3_gcila.png}
+\caption{Theo từng scan (mức strong): $\dW$ (trái) và thay đổi F-score tại ngưỡng 0.01 (phải) của 3DGS gốc, affine học và GC-ILA. Các scan sắp theo $\dW$ của 3DGS gốc.}
+\label{fig:gcscan}
+\end{figure}
+\figread Thanh xám là 3DGS gốc, thanh xanh là affine học, thanh cam là GC-ILA.
+\begin{itemize}
+  \item \textbf{Hình trái:} thanh cam gần như biến mất ở mọi scan, kể cả hai scan nặng nhất. scan114 giảm từ $+0.549$ về $0.000$; scan65 giảm từ $+0.400$ về $-0.048$. Thanh xanh vẫn còn khoảng 60\% chiều dài thanh xám.
+  \item \textbf{Hình phải:} kết quả tương tự về hình học. 3DGS gốc mất tới 0.42 F-score, affine học mất khoảng một nửa mức đó, còn GC-ILA dao động quanh 0.
+\end{itemize}
+Hình này cho thấy GC-ILA không chỉ làm ảnh đẹp hơn mà giữ được \emph{hình học}, đúng mục tiêu khử nguồn ở Chương~\ref{ch:method}.
+
+\begin{itemize}
+  \item GC-ILA đưa $\dW$ về mức nhiễu ở \textbf{15/15 scan}: tỉ lệ so với gốc có trung vị $-0.02$, mọi scan $\le0.21$. Dưới nhiễu mạnh, $\W$ của GC-ILA (0.032) còn thấp hơn mức sạch của 3DGS gốc (0.042).
+  \item $\Delta$Chamfer của GC-ILA nhỏ hơn của 3DGS gốc ở 15/15 scan.
+  \item Affine học chỉ loại được khoảng 40\% mức tăng, nhất quán với Mục~\ref{sec:cause-evidence}: tăng dung lượng ngoại hình là không đủ, cần khớp đúng tại mỗi bước.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig_gc_cost.png}
+\caption{Lợi ích và chi phí của GC-ILA theo từng scan. Trái: thay đổi PSNR trên ảnh sạch (huấn luyện không nhiễu) so với 3DGS gốc; nét đứt là trung vị. Phải: thay đổi PSNR khi huấn luyện với nhiễu strong (xanh lá) và thay đổi F-score trên ảnh sạch, nhân 100 (xanh dương).}
+\label{fig:gccost}
+\end{figure}
+\figread Hình trái cho thấy chi phí: khi ảnh huấn luyện vốn đã sạch, GC-ILA làm PSNR giảm ở hầu hết scan.
+\begin{itemize}
+  \item Trung vị giảm 0.69~dB; nhiều nhất ở scan65 ($-1.85$~dB), scan55 và scan106.
+  \item Hình phải cho thấy chi phí này không đến từ hình học: F-score trên ảnh sạch thay đổi rất ít, trung vị $+0.018$. Đây là chi phí về màu: hệ số $(a,b)$ hấp thụ một phần khác biệt màu phụ thuộc góc nhìn mà lẽ ra SH phải biểu diễn.
+  \item Khi có nhiễu, lợi ích lớn hơn nhiều: PSNR tăng trung vị 3.4~dB.
+\end{itemize}
+Tiêu chí đặt trước (tỉ lệ $\le0.3$ ở $\ge80\%$ scan; PSNR sạch giảm trung vị $\le1$~dB; F-score sạch không giảm quá 0.02) \textbf{đạt}. Giảm chi phí trên ảnh sạch là mục tiêu của biến thể GC-ILA bền vững (Mục~\ref{sec:gcrobust}).
+
+%=====================================================================
+\section{Đánh giá detector của CAGS}
+\label{sec:res-det}
+Detector được đánh giá bằng 5 fold chia theo scan (3 scan giữ ra mỗi fold), trên mọi mức nhiễu. Đối chứng là luật heuristic tốt nhất trên cùng đặc trưng.
+
+\begin{table}[H]
+\centering\small
+\caption{Nhận diện Gaussian ngoài bề mặt ($y_{\text{geo}}$), trung bình 5 fold chia theo scan.}
+\label{tab:det}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Mô hình & AUROC & AP \\
+\midrule
+Heuristic tốt nhất & -- & 0.46 \\
+MLP, nhóm A (thuộc tính) & -- & 0.39 \\
+MLP, nhóm A+G (thêm hỗ trợ đa góc nhìn) & -- & 0.58 \\
+MLP, nhóm A+G+P+D (đầy đủ) & \textbf{0.925} & \textbf{0.59} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\interp
+\begin{itemize}
+  \item \textbf{Nhận diện được bằng mạng học.} Detector đầy đủ đạt AUROC 0.925 và AP 0.59 trên scan chưa từng thấy, cao hơn heuristic tốt nhất (AP 0.46). Vậy có thể nhận diện Gaussian ngoài bề mặt chỉ từ trạng thái huấn luyện, không cần GT.
+  \item \textbf{Thông tin chủ yếu đến từ nhóm G.} Thêm đặc trưng hỗ trợ đa góc nhìn nâng AP từ 0.39 lên 0.58. Thêm đặc trưng trắc quang (P) và động học (D) chỉ tăng 0.01--0.02, nằm trong mức dao động giữa các fold. Kết quả này phù hợp với cơ chế ở Hình~\ref{fig:parallax}: dấu hiệu của floater nằm ở cách các ảnh cùng hỗ trợ (hoặc không hỗ trợ) một Gaussian.
+  \item \textbf{Giả thuyết ban đầu không được ủng hộ.} Nhóm từng giả thuyết rằng có thể nhận diện riêng các Gaussian ``bù trừ trắc quang'' (vừa ngoài bề mặt, vừa gánh phần sai lệch của ảnh). Kết quả không ủng hộ: AP cho nhãn này chỉ khoảng 0.12, và muốn precision 0.8 thì recall chỉ còn 0.4--2.3\%. Vì vậy phương pháp hiện tại dùng rủi ro hình học $p_{\text{geo}}$ và không gọi detector là bộ nhận diện bù trừ.
+\end{itemize}
+
+%=====================================================================
+\section{Kết quả định tính}
+\label{sec:qual}
+Hình~\ref{fig:qual} và Hình~\ref{fig:cloud} được sinh bằng cell trực quan hoá 7v của notebook thực nghiệm. File lưu ở thư mục \texttt{results/v5/vis} trên Drive của nhóm.
+
+\begin{figure}[H]
+\centering
+\figorplaceholder{vis_maps_scan63_pc.png}{0.95\textwidth}{Chép \texttt{maps\_scan63\_pc\_v*.png} từ \texttt{results/v5/vis} và đổi tên.}
+\caption{scan63, mức P-C, một góc nhìn kiểm định (seed 0). Hàng: 3DGS gốc và các biến thể. Cột: ảnh thật, ảnh kết xuất, sai số tuyệt đối, bản đồ floater (tỉ lệ trọng số kết xuất của Gaussian có $d>0.1$ tại mỗi pixel), độ sâu kết xuất, rủi ro CAGS.}
+\label{fig:qual}
+\end{figure}
+\figread
+\begin{itemize}
+  \item \textbf{Cột ảnh kết xuất và sai số:} floater xuất hiện dưới dạng vệt mờ hoặc mảng màu lệch phía trước vật thể.
+  \item \textbf{Cột bản đồ floater:} cho biết chính xác pixel nào bị Gaussian ngoài bề mặt chi phối (giá trị gần 1 là sáng).  \item \textbf{Cột độ sâu:} cho thấy cùng hiện tượng dưới dạng hình học, là các mảng có độ sâu nhỏ hơn bề mặt xung quanh.
+  \item \textbf{Cột rủi ro CAGS:} cho biết detector có tô sáng đúng các vùng đó hay không.
+\end{itemize}
+% TODO(nhóm): sau khi chèn hình, kiểm tra và bổ sung nhận xét cụ thể cho từng hàng (ví dụ biến thể nào còn vệt floater ở đâu).
+
+\begin{figure}[H]
+\centering
+\figorplaceholder{vis_cloud_scan63_pc.png}{0.95\textwidth}{Chép \texttt{cloud\_scan63\_pc.png} từ \texttt{results/v5/vis} và đổi tên.}
+\caption{Đám mây tâm Gaussian của scan63 mức P-C, chiếu lên hai trục chính của bề mặt tham chiếu (trên: nhìn từ trên xuống; dưới: nhìn từ bên). Xám: bề mặt tham chiếu; xanh: Gaussian gần bề mặt; đỏ: Gaussian có $d>0.1$; kích thước điểm tỉ lệ với độ mờ.}
+\label{fig:cloud}
+\end{figure}
+\figread Hình nhìn từ bên cho thấy rõ vị trí floater so với bề mặt: các điểm đỏ tạo thành lớp hoặc cụm tách khỏi bề mặt xám. Tiêu đề mỗi cột ghi tỉ lệ khối lượng độ mờ của Gaussian xa bề mặt. Đây là phiên bản không gian 3D của chỉ số $\W$, dùng để so sánh trực quan các biến thể.
+
+%=====================================================================
+\section{Trạng thái thí nghiệm tích hợp}
+\label{sec:res-status}
+Các thí nghiệm sau đang chạy với tiêu chí quyết định đặt trước. Kết quả sơ bộ của chúng không được dùng để kết luận trong báo cáo này.
+\begin{itemize}
+  \item \textbf{CAGS trong huấn luyện} (scan63, 83 $\times$ 2 seed $\times$ \{none, P-C, P-AC\}), gồm CAGS đầy đủ, biến thể tối giản, kết hợp với GC-ILA và oracle. Lần chạy đầu cho thấy rủi ro chưa hiệu chỉnh khiến CAGS gần như không tác động; ngưỡng đã được hiệu chỉnh như Mục~\ref{sec:cags}. Tiêu chí: trên nền GC-ILA, GC-ILA + CAGS giảm thêm $\dWc\ge15\%$ (trung vị theo scan $\times$ seed) ở cả P-C và P-AC, lớn hơn dao động giữa hai seed, và PSNR ảnh sạch giảm $\le0.3$~dB. Chỉ khi đạt mới mở rộng ra 15 scan.
+  \item \textbf{GC-ILA bền vững} (4 scan $\times$ \{none, P-A, P-C, P-AC\} $\times$ 2 seed). Tiêu chí: giữ $\ge90\%$ mức giảm floater của GC-ILA ở P-A và P-AC, đồng thời PSNR ảnh sạch giảm $\le0.3$~dB so với 3DGS gốc.
+\end{itemize}

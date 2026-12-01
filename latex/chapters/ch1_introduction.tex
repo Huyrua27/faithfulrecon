@@ -1,0 +1,61 @@
+\chapter{Giới thiệu}
+\label{ch:intro}
+
+\section{Tổng quan}
+Tổng hợp góc nhìn mới và tái tạo hình học từ ảnh là bài toán nền tảng của thị giác máy tính, với ứng dụng trong số hoá di sản, thực tế ảo, robot và bản đồ số. 3D Gaussian Splatting (3DGS)~\cite{kerbl3dgs} biểu diễn cảnh bằng hàng trăm nghìn hàm Gaussian ba chiều và kết xuất bằng phép trộn alpha khả vi. Nhờ đó, 3DGS đạt chất lượng ảnh cao với tốc độ kết xuất thời gian thực, và đã trở thành biểu diễn phổ biến thay cho các trường bức xạ thần kinh (NeRF).
+
+Giống các phương pháp tái tạo dựa trên tối ưu trắc quang khác, 3DGS dựa vào hai giả định ngầm:
+\begin{itemize}
+  \item mỗi vùng bề mặt được quan sát từ đủ nhiều góc nhìn;
+  \item cùng một điểm bề mặt có màu nhất quán trên mọi ảnh, sai khác chỉ đến từ hiệu ứng phụ thuộc hướng nhìn mà mô hình biểu diễn được.
+\end{itemize}
+Trong thực tế, giả định thứ hai thường bị vi phạm: camera tự động thay đổi phơi sáng, cân bằng trắng và ánh xạ tông màu giữa các lần chụp; ánh sáng môi trường có thể thay đổi cục bộ. Khi số ảnh ít, ràng buộc đa góc nhìn còn yếu hơn và mô hình có nhiều cách ``giải thích'' các ảnh mâu thuẫn nhau.
+
+Một hệ quả dễ thấy là \emph{floater}: các Gaussian nằm trong không gian trống trước hoặc quanh vật thể. Ở góc nhìn huấn luyện, chúng giúp khớp ảnh tốt hơn; ở góc nhìn mới, chúng xuất hiện thành vệt mờ, mảng sáng tối hoặc lớp sương, và làm sai hình học tái tạo. Các công trình về mô hình hoá ngoại hình~\cite{vastgaussian,bilarf,gaussiandk} ghi nhận floater gắn với sai lệch trắc quang, nhưng chủ yếu bằng hình minh hoạ định tính và chỉ số ảnh.
+
+\section{Phát biểu bài toán}
+Cho $n$ ảnh huấn luyện $\{I'_k\}_{k=1}^{n}$ với tư thế camera đã biết. Mỗi ảnh là ảnh lý tưởng $I_k$ đã đi qua một phép biến đổi trắc quang chưa biết $\phi_k$ (phơi sáng, cân bằng trắng, gamma; có thể kèm trường nhân thay đổi theo không gian):
+\[
+I'_k = \phi_k(I_k), \qquad \phi_j \neq \phi_k \text{ với } j\neq k.
+\]
+Đồ án tập trung vào hai câu hỏi:
+\begin{enumerate}[label=\textbf{Q\arabic*.}]
+  \item \textbf{Nguyên nhân.} Sai lệch trắc quang giữa các ảnh tạo ra floater qua cơ chế nào trong quá trình tối ưu 3DGS? Có thể đo lường floater một cách khách quan bằng hình học thay vì chỉ bằng chỉ số ảnh không?
+  \item \textbf{Giảm thiểu.} Có thể loại bỏ hoặc kìm hãm các floater này mà không làm giảm chất lượng tái tạo trên dữ liệu sạch không? Một mạng học được có nhận diện được Gaussian ngoài bề mặt trong lúc huấn luyện để can thiệp kịp thời không?
+\end{enumerate}
+
+\section{Mục tiêu và phạm vi}
+\paragraph{Mục tiêu.}
+\begin{itemize}
+  \item Xây dựng giao thức đo floater dựa trên bề mặt tham chiếu của DTU~\cite{dtu}, với sai lệch trắc quang tổng hợp có kiểm soát.
+  \item Xác định cơ chế hình thành floater bằng các thí nghiệm can thiệp có đối chứng: loại nhiễu nào gây floater, floater hình thành khi nào, qua thuộc tính nào của Gaussian.
+  \item Đề xuất phương pháp giảm floater: khử nguồn sai lệch bằng mô hình ngoại hình theo ảnh (GC-ILA), và nhận diện, kìm hãm Gaussian ngoài bề mặt bằng detector học được (CAGS).
+\end{itemize}
+
+\paragraph{Phạm vi.}
+\begin{itemize}
+  \item Dữ liệu: 15 scan chuẩn của DTU, 8 ảnh huấn luyện, 16 ảnh kiểm định.
+  \item Sai lệch trắc quang: tổng hợp, chỉ áp lên ảnh huấn luyện, trong mặt nạ vật thể. Gồm biến đổi ISP toàn cục theo ảnh và hai dạng trường nhân thay đổi theo không gian. Đồ án không xét mô hình vật lý của bóng đổ hay phản xạ.
+  \item Mô hình: 3DGS chuẩn (SH bậc 3, khởi tạo SfM, 10\,000 vòng lặp, renderer gsplat~\cite{gsplat}).
+\end{itemize}
+
+\section{Đóng góp}
+\begin{enumerate}[label=\textbf{C\arabic*.}]
+  \item \textbf{Giao thức đo floater bằng hình học.} Chỉ số $\W$ và biến thể $\W^{\text{cov}}$ chỉ tính trên vùng có bề mặt tham chiếu, đo theo cặp so với điều kiện không nhiễu cùng scan và seed. Giao thức kèm các mức sai lệch trắc quang có kiểm soát.
+  \item \textbf{Phân tích cơ chế.} Chuỗi thí nghiệm can thiệp cho thấy:
+  \begin{itemize}
+    \item điều kiện gây floater là xung đột trắc quang giữa các camera chồng lấn;
+    \item thời điểm hình thành là giai đoạn đầu của huấn luyện;
+    \item floater cần đồng thời độ mờ, kích thước và màu phù hợp.
+  \end{itemize}
+  \item \textbf{Phương pháp.} GC-ILA khử sai lệch ISP toàn cục và giữ hình học trên 15/15 scan. CAGS là khung nhận diện và kìm hãm floater trong lúc huấn luyện bằng detector học được, có tiêu chí đánh giá đặt trước.
+\end{enumerate}
+
+\section{Bố cục báo cáo}
+\begin{itemize}
+  \item \textbf{Chương~\ref{ch:related}} trình bày cơ sở lý thuyết của 3DGS và tổng quan các công trình liên quan.
+  \item \textbf{Chương~\ref{ch:cause}} phân tích nguyên nhân và cách phát hiện floater: mô hình sai lệch, chỉ số đo, cơ chế hình thành và các tín hiệu nhận diện.
+  \item \textbf{Chương~\ref{ch:method}} trình bày phương pháp đề xuất gồm GC-ILA và CAGS.
+  \item \textbf{Chương~\ref{ch:results}} trình bày thiết lập thực nghiệm và kết quả.
+  \item \textbf{Chương~\ref{ch:conclusion}} tổng kết và nêu kế hoạch tiếp theo.
+\end{itemize}
